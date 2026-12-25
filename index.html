@@ -40,7 +40,7 @@ label.f{display:block;margin:0 0 12px}label.f>span{display:block;font-size:14.5p
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px}@media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.stat .l{color:var(--muted);font-size:14.5px;line-height:1.4}.stat .v{font-size:28px;font-weight:800;color:var(--head);line-height:1.3;margin-top:4px}.stat .v small{font-size:15px;color:var(--muted)}.pbar{height:8px;background:#e4efe9;border-radius:99px;overflow:hidden;margin-top:6px}.pbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
 .tbl{width:100%;border-collapse:collapse;font-size:15px}.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:middle}.tbl th{color:var(--muted);background:#f6faf8;font-size:14px}.tbl .n{text-align:right;white-space:nowrap}.tbl tr[data-go]{cursor:pointer}.tbl tr[data-go]:hover td{background:#f1f7f4}.scroll{overflow-x:auto}
 @media(max-width:700px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:flex;gap:10px;border:0;padding:3px 0;align-items:center}.stack td::before{content:attr(data-l);flex:0 0 84px;font-size:14px;color:var(--muted)}.stack td>*{min-width:0}.stack td.t{display:block}.stack td.t::before{display:none}.stack td:empty{display:none}.stack .n{text-align:left}}
-.maprow select.in{min-height:46px;font-size:15px;padding:6px 10px;border-width:1.5px}.maprow td{vertical-align:middle}.maprow select.warn{border-color:#e7b973;background:#fffaf0}
+.maprow select.in{min-height:46px;font-size:15px;padding:6px 10px;border-width:1.5px}.maprow td{vertical-align:middle}.in{min-width:0;max-width:100%}.maprow .chip{white-space:normal}.maprow td{overflow-wrap:anywhere}.maprow select.in{width:100%}@media(max-width:700px){.maprow td>.grow{width:0}.maprow td>select.in{flex:1;width:0}}.maprow select.warn{border-color:#e7b973;background:#fffaf0}
 .hub-g{font-size:15px;color:var(--muted);margin:18px 0 8px}.hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:760px){.hub{grid-template-columns:repeat(3,minmax(0,1fr))}}.tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:16px;min-height:128px;background:#fff;border:1px solid var(--line);border-radius:var(--r);color:var(--head);text-decoration:none;box-shadow:0 10px 28px -20px rgba(11,79,73,.35)}.tile:hover{border-color:var(--accent)}.tic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--pri2);color:var(--pri);margin-bottom:6px}.tic svg.i{width:26px;height:26px}.tile.warn .muted{color:var(--warn);font-weight:700}
 .vbars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:200px}.vbars .col{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}.track{width:100%;max-width:72px;flex:1;background:#e9f1ed;border-radius:16px;display:flex;align-items:flex-end;overflow:hidden}.track i{width:100%;border-radius:16px;display:block}.vbars .lbl{font-size:13.5px;color:var(--muted);line-height:1.35;min-height:37px}
 .g5{background:var(--g5)}.g4{background:var(--g4)}.g3{background:var(--g3)}.g2{background:var(--g2)}.g1{background:var(--g1)}
@@ -321,7 +321,8 @@ const FORMS = [
     "t": "ພາວະຄວາມເປັນຜູ້ນຳ ແລະ ການພັດທະນາທີມ",
     "q": [
      "ນຳພາ, ສ້າງແຮງຈູງໃຈ ແລະ ຄຸ້ມຄອງທີມງານໃຫ້ເຮັດວຽກຮ່ວມກັນຢ່າງມີປະສິດທິພາບ ແລະ ຫຼຸດອັດຕາການລາອອກ",
-     "ການສຳພາດ, ຝຶກອົບຮົມ (Coaching) ແລະ ພັດທະນາສັກກະຍະພາບຂອງກັບຕັນ ແລະ ພະນັກງານໃນສາຂາ"
+     "ການສຳພາດ, ຝຶກອົບຮົມ (Coaching) ແລະ ພັດທະນາສັກກະຍະພາບຂອງກັບຕັນ ແລະ ພະນັກງານໃນສາຂາ",
+     "ການຕັດສິນໃຈແກ້ໄຂບັນຫາສຳຄັນ ແລະ ຄວາມເສຍສະຫຼະເພື່ອຜົນປະໂຫຍດລວມຂອງອົງກອນ"
     ]
    }
   ]
@@ -535,13 +536,15 @@ const LEVELS = [
   [5, 'ດີເລີດ', 'ເກີນຄາດໝາຍ ເປັນແບບຢ່າງໄດ້', 1], [4, 'ດີ', 'ປະຕິບັດໄດ້ຄົບຕາມຄາດໝາຍ', 0], [3, 'ພໍໃຊ້', 'ຢູ່ໃນລະດັບທີ່ຍອມຮັບໄດ້', 0],
   [2, 'ຕ້ອງປັບປຸງ', 'ຕ່ຳກວ່າຄາດໝາຍ ຕ້ອງການການຊ່ວຍເຫຼືອ', 1], [1, 'ບໍ່ຜ່ານ', 'ຕ່ຳກວ່າຄາດໝາຍຫຼາຍ', 1]];
 const GRADES = [[90, 'ດີເດັ່ນ', '90 – 100', 'g5'], [80, 'ດີ', '80 – 89.9', 'g4'], [65, 'ໄດ້ຕາມມາດຕະຖານ', '65 – 79.9', 'g3'], [50, 'ຕ້ອງປັບປຸງ', '50 – 64.9', 'g2'], [-1, 'ບໍ່ຜ່ານ', 'ຕ່ຳກວ່າ 50', 'g1']];
-const NQ = 20, DISPUTE_DAYS = 15, DAY = 86400000;
+const DISPUTE_DAYS = 15, DAY = 86400000;
 const needEv = v => v === 1 || v === 2 || v === 5;                 // 1, 2, 5 ຕ້ອງມີຫຼັກຖານ
 const gradeOf = sc => GRADES.find(g => sc >= g[0]);
 // ຄະແນນສະເລ່ຍ × 15 + 25 (ປັດ 1 ຕຳແໜ່ງ ຄືສູດໃນ Excel)
-function scoreOf(ans) {
+const nqOf = id => { const f = FORMS.find(f => f.id === id); return f ? f.secs.reduce((a, x) => a + x.q.length, 0) : 0; };   // ຜູ້ຈັດການ 21 ຂໍ້, ຟອມອື່ນ 20 ຂໍ້
+function scoreOf(ans, form) {
+  const NQ = nqOf(form);
   const v = (ans || []).filter(x => x >= 1 && x <= 5);
-  if (v.length !== NQ) return { n: v.length, avg: null, score: null, grade: '' };
+  if (!NQ || v.length !== NQ) return { n: v.length, avg: null, score: null, grade: '' };
   const avg = v.reduce((a, b) => a + b, 0) / NQ, score = Math.round((avg * 15 + 25) * 10 + 1e-9) / 10;
   return { n: NQ, avg, score, grade: gradeOf(score)[1] };
 }
@@ -635,7 +638,7 @@ function handle(req, env) {
     if (a.conflict) return fail('ທ່ານແຈ້ງວ່າມີຜົນປະໂຫຍດຂັດກັນ — ລໍຖ້າ HR ປ່ຽນຜູ້ປະເມີນ');
     const old = evOf(code);
     if (old && old.status !== 'draft') return fail('ສົ່ງຟອມນີ້ແລ້ວ — ຖ້າຕ້ອງແກ້ ໃຫ້ HR ເປີດຄືນໃຫ້');
-    const d = req.data || {}, L = x => (Array.isArray(x) ? x : []);
+    const NQ = nqOf(a.form), d = req.data || {}, L = x => (Array.isArray(x) ? x : []);
     const e = {
       code, form: a.form, by: me.code, status: 'draft', at: now,
       ans: Array.from({ length: NQ }, (_, i) => { const v = Number(L(d.ans)[i]); return Number.isInteger(v) && v >= 1 && v <= 5 ? v : null; }),
@@ -645,7 +648,7 @@ function handle(req, env) {
       hist: old && old.by === me.code ? old.hist || [] : []
     };
     if (!req.submit) { env.put('evals', e); return done('ບັນທຶກຮ່າງແລ້ວ'); }
-    const r = scoreOf(e.ans), m = evMissing(e.ans, e.ev);
+    const r = scoreOf(e.ans, e.form), m = evMissing(e.ans, e.ev);
     if (r.n < NQ) return fail('ຍັງໃຫ້ຄະແນນບໍ່ຄົບ: ' + r.n + '/' + NQ + ' ຂໍ້');
     if (m.length) return fail('ຍັງຂາດຫຼັກຖານ ຫຼື ວັນທີ ' + m.length + ' ຂໍ້ (ຄະແນນ 1, 2 ຫຼື 5)');
     if (!e.from || !e.to || e.from > e.to) return fail('ໃສ່ໄລຍະປະເມີນໃຫ້ຖືກຕ້ອງ');
@@ -758,8 +761,10 @@ function handle(req, env) {
       env.del('staff', orig);
     } else env.put('staff', s);
     if (!asg(code)) env.put('assign', { code, by: '', form: '', conflict: '' });
+    let freed = 0;                                                  // ຄົນອອກວຽກ: ຄືນລາຍການທີ່ຍັງບໍ່ສົ່ງ ໃຫ້ HR ເລືອກຜູ້ປະເມີນໃໝ່
+    if (s.active === '0') db.assign.filter(x => x.by === code && !(evOf(x.code) && evOf(x.code).status !== 'draft')).forEach(x => { if (evOf(x.code)) env.del('evals', x.code); env.put('assign', Object.assign({}, x, { by: '', conflict: '' })); freed++; });
     log(old ? 'ແກ້ພະນັກງານ' : 'ເພີ່ມພະນັກງານ', code, old && code !== orig ? orig + ' → ' + code : '');
-    return done('ບັນທຶກແລ້ວ');
+    return done('ບັນທຶກແລ້ວ' + (freed ? '\nມີ ' + freed + ' ຄົນ ຕ້ອງເລືອກຜູ້ປະເມີນໃໝ່' : ''));
   }
   if (act === 'pinReset') {
     const code = T(req.code, 20);
@@ -779,7 +784,7 @@ function handle(req, env) {
     for (const e of db.evals) {
       if (e.code === me.code) { if (e.status !== 'draft') evals.push(e); }                     // ຕົນເອງ: ຫຼັງສົ່ງແລ້ວ
       else if (e.by === me.code && (e.status !== 'draft' || duties.some(d => d.code === e.code && d.form === e.form))) { evals.push(e); see.add(e.code); }
-      else if (all) evals.push(e.status === 'draft' ? { code: e.code, form: e.form, by: e.by, status: 'draft', at: e.at, n: scoreOf(e.ans).n, hist: e.hist } : e);
+      else if (all) evals.push(e.status === 'draft' ? { code: e.code, form: e.form, by: e.by, status: 'draft', at: e.at, n: scoreOf(e.ans, e.form).n, hist: e.hist } : e);
     }
     const slim = s => (all || s.code === me.code ? s : { code: s.code, name: s.name, nick: s.nick, pos: s.pos, dept: s.dept, branch: s.branch, start: s.start });
     const set = {}; for (const k of ['org', 'round', 'director', 'approvalNo', 'approvalDate', 'from', 'to', 'open']) set[k] = S[k] || '';
@@ -850,7 +855,7 @@ function handle(req, env) {
     clearTimeout(tm); $('#busy').hidden = true; busy = 0;
     if (r.token) { A.tok = r.token; lss('laofe_tok', r.token); }
     if (r.B) A.B = r.B;
-    if (!r.ok) { if (r.relogin) { A.tok = null; A.B = null; lss('laofe_tok', null); } if (!(quiet && r.relogin)) toast(r.error || 'ຜິດພາດ', 'err'); } else if (r.msg) toast(r.msg, 'ok');
+    if (!r.ok) { if (r.relogin) { A.tok = null; A.B = null; lss('laofe_tok', null); } if (!(quiet && r.relogin)) toast(r.error || 'ຜິດພາດ', 'err'); if (r.relogin && !quiet) { A.login = null; A.map = A.W = null; render(true); } } else if (r.msg) toast(r.msg, 'ok');
     return r;
   }
   let tt; function toast(t, k) { const e = $('#toast'); e.textContent = t; e.className = 'show ' + (k || ''); clearTimeout(tt); tt = setTimeout(() => { e.className = ''; }, k === 'err' ? 5500 : 2800); }
@@ -957,7 +962,8 @@ function handle(req, env) {
     const f = F(d.form), at = e ? e.at : 0; let v = null;
     try { const x = JSON.parse(lsg(dkey(c, d.form))); if (x && x.at === at) v = x.v; } catch (x) { /* ບໍ່ມີຮ່າງ */ }
     if (!v) v = e ? JSON.parse(JSON.stringify(e)) : {};
-    A.f = { code: c, form: f, at, v: { ans: v.ans || Array(NQ).fill(null), ev: v.ev || Array.from({ length: NQ }, () => ({ t: '', d: '' })), good: v.good || '', improve: v.improve || '', plan: v.plan || '', start: v.start || s.start || '', from: v.from || A.B.set.from, to: v.to || A.B.set.to, talked: !!v.talked } };
+    const NQ = nqOf(f.id);
+    A.f = { code: c, form: f, at, v: { ans: Array.from({ length: NQ }, (_, i) => (v.ans || [])[i] || null), ev: Array.from({ length: NQ }, (_, i) => (v.ev || [])[i] || { t: '', d: '' }), good: v.good || '', improve: v.improve || '', plan: v.plan || '', start: v.start || s.start || '', from: v.from || A.B.set.from, to: v.to || A.B.set.to, talked: !!v.talked } };
     const V = A.f.v, ret = e && (e.hist || []).slice(-1)[0]; let q = 0;
     let h = `${back('home')}<div class="card"><div class="row" style="flex-wrap:nowrap"><div class="avatar lg" aria-hidden="true">${esc(ini(s.name))}</div><div class="grow">${chip('ຟອມ ' + esc(f.name), 'lime')}<h1 style="margin:4px 0 0">${esc(s.name)}</h1><div class="muted">${esc([s.code, s.pos, s.branch].join(' · '))}</div></div></div>
       ${ret && /ສົ່ງຄືນ/.test(ret.act) ? `<div class="alert bad" style="margin:12px 0 0"><b>ສົ່ງຄືນໃຫ້ແກ້:</b> <span class="pre">${esc(ret.msg)}</span></div>` : ''}
@@ -977,8 +983,8 @@ function handle(req, env) {
   }
   function live() {
     const f = A.f; if (!f || !$('#live')) return;
-    const V = f.v, r = scoreOf(V.ans), m = evMissing(V.ans, V.ev), g = r.score == null ? null : gradeOf(r.score);
-    $('#live').innerHTML = [['ໃຫ້ຄະແນນແລ້ວ', r.n, '/ 20 ຂໍ້'], ['ສະເລ່ຍ', r.avg == null ? '—' : r.avg.toFixed(2), '/ 5'], ['ຄະແນນເຕັມ 100', r.score == null || m.length ? '—' : r.score.toFixed(1), ''], ['ລະດັບຜົນ', r.score == null ? '—' : m.length ? '<span>ຕື່ມຫຼັກຖານກ່ອນ</span>' : g[1], '']].map(x => `<div class="ftile"><small>${x[0]}</small><b>${x[1]} <span>${x[2]}</span></b></div>`).join('');
+    const V = f.v, NQ = nqOf(f.form.id), r = scoreOf(V.ans, f.form.id), m = evMissing(V.ans, V.ev), g = r.score == null ? null : gradeOf(r.score);
+    $('#live').innerHTML = [['ໃຫ້ຄະແນນແລ້ວ', r.n, '/ ' + NQ + ' ຂໍ້'], ['ສະເລ່ຍ', r.avg == null ? '—' : r.avg.toFixed(2), '/ 5'], ['ຄະແນນເຕັມ 100', r.score == null || m.length ? '—' : r.score.toFixed(1), ''], ['ລະດັບຜົນ', r.score == null ? '—' : m.length ? '<span>ຕື່ມຫຼັກຖານກ່ອນ</span>' : g[1], '']].map(x => `<div class="ftile"><small>${x[0]}</small><b>${x[1]} <span>${x[2]}</span></b></div>`).join('');
     $$('.qrow[data-i]').forEach(el => {
       const i = +el.dataset.i, v = V.ans[i], need = needEv(v), bad = m.includes(i), b = $('.evb', el);
       $$('.rate button', el).forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.n === v)));
@@ -1001,7 +1007,7 @@ function handle(req, env) {
   }
   function vRes(c) {
     const e = E(c), own = c === A.B.me.code, to = own || !tabs().length ? 'home' : 'hr-results';
-    if (!e || e.status === 'draft') return own ? `<h1>ຜົນຂອງຂ້ອຍ</h1><div class="card"><p class="muted">ຍັງບໍ່ມີຜົນປະເມີນ. ຜົນຈະສະແດງຢູ່ນີ້ ເມື່ອຫົວໜ້າຂອງທ່ານສົ່ງຜົນແລ້ວ.</p></div>` : e ? `${back(to)}<div class="card"><h2>${esc(nm(c))}</h2><p>${stChip('draft')} ${esc(nm(e.by))} ໃຫ້ຄະແນນແລ້ວ ${e.n || 0}/20 ຂໍ້. ເຫັນຄະແນນໄດ້ ເມື່ອສົ່ງຜົນແລ້ວ.</p></div>` : notFound();
+    if (!e || e.status === 'draft') return own ? `<h1>ຜົນຂອງຂ້ອຍ</h1><div class="card"><p class="muted">ຍັງບໍ່ມີຜົນປະເມີນ. ຜົນຈະສະແດງຢູ່ນີ້ ເມື່ອຫົວໜ້າຂອງທ່ານສົ່ງຜົນແລ້ວ.</p></div>` : e ? `${back(to)}<div class="card"><h2>${esc(nm(c))}</h2><p>${stChip('draft')} ${esc(nm(e.by))} ໃຫ້ຄະແນນແລ້ວ ${e.n || 0}/${nqOf(e.form)} ຂໍ້. ເຫັນຄະແນນໄດ້ ເມື່ອສົ່ງຜົນແລ້ວ.</p></div>` : notFound();
     const s = P(c) || { name: c, code: c, pos: '', branch: '' }, f = F(e.form), g = gradeOf(e.score), dl = Number(e.sentAt) + DISPUTE_DAYS * DAY, inT = A.B.now <= dl, left = Math.max(0, Math.ceil((dl - A.B.now) / DAY));
     const ix = { sent: 1, dispute: 1, ack: 2, approved: 3, closed: 4 }[e.status], adm = (HR() || DIR()) && !own; let q = 0;
     let act = '';
@@ -1103,7 +1109,7 @@ function handle(req, env) {
     const dl = (id, k) => `<datalist id="${id}">${[...new Set(A.B.staff.map(x => x[k]).filter(Boolean))].map(x => `<option>${esc(x)}</option>`).join('')}</datalist>`;
     return `${back('hr-staff', 'ພະນັກງານ')}<h1>${c ? esc(s.name) : 'ເພີ່ມພະນັກງານ'}</h1><form class="card" data-submit="staff" data-orig="${esc(c || '')}"><div class="fgrid">${inp('s-code', 'ລະຫັດພະນັກງານ', s.code, 'required')}${inp('s-name', 'ຊື່ ແລະ ນາມສະກຸນ', s.name, 'required')}${inp('s-nick', 'ຊື່ຫຼິ້ນ', s.nick)}${inp('s-nameEn', 'ຊື່ພາສາອັງກິດ', s.nameEn)}${inp('s-pos', 'ຕຳແໜ່ງ', s.pos, 'list="dl1" required')}${inp('s-dept', 'ພະແນກ', s.dept, 'list="dl2"')}${inp('s-branch', 'ສາຂາ', s.branch, 'list="dl3" required')}${inp('s-shift', 'ກະ', s.shift)}${inp('s-start', 'ມື້ເລີ່ມວຽກ', s.start, 'type="date"')}<label class="f"><span>ສິດໃນລະບົບ</span><select class="in" id="s-role"><option value="">ພະນັກງານ / ຜູ້ປະເມີນ</option><option value="HR" ${s.role === 'HR' ? 'selected' : ''}>HR — ຈັດການທຸກຢ່າງ</option><option value="DIR" ${s.role === 'DIR' ? 'selected' : ''}>ຜູ້ອຳນວຍການ — ຮັບຮອງຜົນ</option></select></label></div>${dl('dl1', 'pos')}${dl('dl2', 'dept')}${dl('dl3', 'branch')}<label class="check"><input type="checkbox" id="s-active" ${s.active !== '0' ? 'checked' : ''}> ຍັງເຮັດວຽກຢູ່</label><div class="btns"><button class="btn pri">${ic('check')} ບັນທຶກ</button>${c && c !== A.B.me.code ? `<button type="button" class="btn" data-act="pinReset" data-code="${esc(c)}">ລ້າງ PIN (ລືມ PIN)</button>` : ''}</div></form>`;
   }
-  const vForms = () => hh('ຟອມ 7 ແບບ', 'ມາຈາກ 7 ຊີດໃນໄຟລ໌ Excel. ແຕ່ລະຟອມ ມີ 7 ໝວດ 20 ຂໍ້.') + `<div class="pc-grid">${FORMS.map(f => `<a class="pcard" href="#blank-${f.id}"><span class="tic" style="margin:0">${ic('file')}</span><span class="grow"><b>${esc(f.name)}</b><span class="muted small">ຜູ້ປະເມີນ: ${esc(f.by)}</span></span>${chip(A.B.assign.filter(a => a.form === f.id).length + ' ຄົນ', 'grey')}${ic('go')}</a>`).join('')}</div>`;
+  const vForms = () => hh('ຟອມ 7 ແບບ', 'ມາຈາກ 7 ຊີດໃນໄຟລ໌ Excel. ແຕ່ລະຟອມມີ 7 ໝວດ.') + `<div class="pc-grid">${FORMS.map(f => `<a class="pcard" href="#blank-${f.id}"><span class="tic" style="margin:0">${ic('file')}</span><span class="grow"><b>${esc(f.name)}</b><span class="muted small">${nqOf(f.id)} ຂໍ້ · ຜູ້ປະເມີນ: ${esc(f.by)}</span></span>${chip(A.B.assign.filter(a => a.form === f.id).length + ' ຄົນ', 'grey')}${ic('go')}</a>`).join('')}</div>`;
   const vLog = () => hh('ປະຫວັດການແກ້ໄຂ', '60 ລາຍການລ່າສຸດ') + `<div class="card">${A.B.logs.map(l => `<div class="item"><div class="grow"><b>${esc(l.act)}</b> ${l.target ? esc(P(l.target) ? nm(l.target) : l.target) : ''} <span class="muted small">${esc(l.detail)}</span><div class="muted small">${esc(l.who)} · ${esc(l.at)}</div></div></div>`).join('') || '<p class="muted">ຍັງບໍ່ມີ</p>'}</div>`;
   const notFound = () => `${back('home')}<div class="card"><h2>ບໍ່ພົບໜ້ານີ້</h2><p class="muted">ອາດບໍ່ມີສິດເບິ່ງ ຫຼື ລາຍການຖືກປ່ຽນແລ້ວ.</p></div>`;
 
@@ -1130,14 +1136,14 @@ function handle(req, env) {
     demoOn() { A.demo = true; lss('laofe_mode', 'demo'); render(true); },
     async demoAs(el) { const c = el.dataset.code, t = 'demo-' + c; demoLoad().ses = { [t]: c }; A.tok = t; lss('laofe_tok', t); A.W = A.map = null; await call('boot'); go('home'); },
     async demoReset() { if (await ask('ລ້າງຂໍ້ມູນທົດລອງ', 'ທຸກຢ່າງທີ່ລອງໄວ້ຈະຖືກລຶບ ແລະ ເລີ່ມໃໝ່.', 'ລ້າງ')) { lss(DK, null); try { Object.keys(localStorage).filter(k => k.startsWith('laofe_draft_')).forEach(k => localStorage.removeItem(k)); } catch (e) { /* - */ } mem = null; A.tok = null; A.B = null; if (BUILD !== 'preview') { A.demo = false; lss('laofe_mode', null); } go('home'); } },
-    demoFill() { const V = A.f.v, x = [3, 3, 4, 4, 4, 4, 5, 4, 3, 4, 4, 4, 4, 4, 5, 4, 4, 5, 3, 4]; x.forEach((n, i) => { V.ans[i] = n; if (needEv(n)) V.ev[i] = { t: 'ຕົວຢ່າງ: ຂຽນເຫດການຈິງບ່ອນນີ້', d: today() }; }); V.good = V.good || 'ຕົວຢ່າງ'; V.plan = V.plan || 'ຕົວຢ່າງ: ຝຶກອົບຮົມ 1 ຄັ້ງ ໃນປີ 2027'; V.talked = true; keep(); render(); },
+    demoFill() { const V = A.f.v, x = V.ans.map((_, i) => [3, 3, 4, 4, 4, 4, 5, 4, 3, 4, 4, 4, 4, 4, 5, 4, 4, 5, 3, 4][i] || 4); x.forEach((n, i) => { V.ans[i] = n; if (needEv(n)) V.ev[i] = { t: 'ຕົວຢ່າງ: ຂຽນເຫດການຈິງບ່ອນນີ້', d: today() }; }); V.good = V.good || 'ຕົວຢ່າງ'; V.plan = V.plan || 'ຕົວຢ່າງ: ຝຶກອົບຮົມ 1 ຄັ້ງ ໃນປີ 2027'; V.talked = true; keep(); render(); },
     rate(el) { const i = +el.dataset.i, n = +el.dataset.n; A.f.v.ans[i] = A.f.v.ans[i] === n ? null : n; keep(); live(); },
     async saveDraft() { const f = A.f, r = await call('evalSave', { code: f.code, data: f.v }); if (r.ok) { lss(dkey(f.code, f.form.id), null); render(); } },
     async submitForm() {
       const f = A.f, V = f.v; live(); const m = evMissing(V.ans, V.ev);
       $$('.qrow[data-i]').forEach(el => { const i = +el.dataset.i, no = !V.ans[i]; el.classList.toggle('miss', no || m.includes(i)); el.classList.toggle('noev', !no && m.includes(i)); });
       if (f.todo.length) { toast(f.todo.join(' · '), 'err'); const x = $('.qrow.miss') || (V.plan.trim() ? $('#v-talked') : $('#v-plan')); x.scrollIntoView({ block: 'center' }); return; }
-      const s = scoreOf(V.ans); if (!await ask('ສົ່ງຜົນປະເມີນ?', `${esc(nm(f.code))}: <b>${s.score.toFixed(1)} · ${s.grade}</b><br>ສົ່ງແລ້ວ ພະນັກງານຈະເຫັນຜົນ ແລະ ເຊັນຮັບຊາບ. ຈະແກ້ເອງບໍ່ໄດ້ອີກ.`, 'ສົ່ງຜົນ')) return;
+      const s = scoreOf(V.ans, f.form.id); if (!await ask('ສົ່ງຜົນປະເມີນ?', `${esc(nm(f.code))}: <b>${s.score.toFixed(1)} · ${s.grade}</b><br>ສົ່ງແລ້ວ ພະນັກງານຈະເຫັນຜົນ ແລະ ເຊັນຮັບຊາບ. ຈະແກ້ເອງບໍ່ໄດ້ອີກ.`, 'ສົ່ງຜົນ')) return;
       const r = await call('evalSave', { code: f.code, data: V, submit: true }); if (r.ok) { lss(dkey(f.code, f.form.id), null); go('home'); }
     },
     async conflict() { const c = A.f.code, m = await ask('ແຈ້ງ HR', 'HR ຈະໃຫ້ຫົວໜ້າຊັ້ນເໜືອປະເມີນແທນທ່ານ.', 'ແຈ້ງ', 'ເຫດຜົນ (ເຊັ່ນ: ເປັນຍາດພີ່ນ້ອງ)'); if (m && (await call('conflict', { code: c, msg: m })).ok) go('home'); },
