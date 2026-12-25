@@ -588,7 +588,8 @@ function handle(req, env) {
 
   // ---- ເຂົ້າລະບົບ ----
   if (act === 'login') {
-    const code = T(req.code, 20).toUpperCase(), s = live(code);
+    const raw = T(req.code, 20).toUpperCase(), key = c => c.replace(/[^A-Z0-9]/g, '');      // LF0005 = LF-0005
+    const same = db.staff.filter(x => x.active !== '0' && key(x.code) === key(raw)), s = live(raw) || (key(raw) && same.length === 1 ? same[0] : null), code = s ? s.code : raw;
     if (!s) return fail('ບໍ່ພົບລະຫັດພະນັກງານນີ້. ກວດຄືນ ຫຼື ຕິດຕໍ່ HR');
     const a = Object.assign({ code, salt: '', hash: '', fails: 0, lock: 0 }, authOf(code));
     if (Number(a.lock) > now) return fail('ໃສ່ຜິດຫຼາຍເທື່ອ. ລໍຖ້າ ' + Math.ceil((a.lock - now) / 60000) + ' ນາທີ ແລ້ວລອງໃໝ່');
@@ -901,7 +902,7 @@ function handle(req, env) {
     let h = `<div class="auth">${brand}<h1>${L.need === 'new' ? 'ຕັ້ງ PIN ຂອງທ່ານ' : 'ເຂົ້າລະບົບ'}</h1><form class="card" data-submit="login">`;
     if (L.need === 'new') h += `<div class="alert info">ທ່ານແມ່ນ <b>${esc(L.name)}</b> (${esc(L.pos)}) ບໍ? ຖ້າບໍ່ແມ່ນ ກົດກັບຄືນ ແລະ ແຈ້ງ HR.</div>${L.priv ? inp('setup', 'ລະຫັດເລີ່ມຕົ້ນ (6 ຕົວເລກ — ຢູ່ໃນ Google Sheet, ຊີດ Settings)', '', 'inputmode="numeric" maxlength="6" autocomplete="off" required') : ''}${pin('n1', 'PIN ໃໝ່ (4–6 ຕົວເລກ)', 'new-password')}${pin('n2', 'ໃສ່ PIN ໃໝ່ອີກເທື່ອ', 'new-password')}<button class="btn pri block">${ic('check')} ບັນທຶກ PIN</button><button type="button" class="link" data-act="loginBack">ກັບຄືນ</button>`;
     else if (L.need === 'pin') h += `<p>ລະຫັດ <b>${esc(L.code)}</b></p>${pin('p1', 'PIN', 'current-password')}<button class="btn pri block">ເຂົ້າລະບົບ ${ic('go')}</button><button type="button" class="link" data-act="loginBack">ປ່ຽນລະຫັດພະນັກງານ</button><p class="muted">ລືມ PIN? ຕິດຕໍ່ HR</p>`;
-    else h += `${inp('code', 'ລະຫັດພະນັກງານ', '', 'autocomplete="username" autocapitalize="characters" required placeholder="LF-0000"')}<button class="btn pri block">ເຂົ້າລະບົບ ${ic('go')}</button><p class="muted" style="margin-top:10px">ເຂົ້າຄັ້ງທຳອິດ ລະບົບຈະໃຫ້ຕັ້ງ PIN ເອງ. ລືມ PIN? ຕິດຕໍ່ HR</p>`;
+    else h += `${inp('code', 'ລະຫັດພະນັກງານ', '', 'autocomplete="username" autocapitalize="characters" required placeholder="LF-0000"')}<button class="btn pri block">ເຂົ້າລະບົບ ${ic('go')}</button><p class="muted" style="margin-top:10px">ບໍ່ຕ້ອງພິມຂີດ - ກໍ່ໄດ້ (LF0005 = LF-0005). ເຂົ້າຄັ້ງທຳອິດ ລະບົບຈະໃຫ້ຕັ້ງ PIN ເອງ. ລືມ PIN? ຕິດຕໍ່ HR</p>`;
     h += '</form>';
     if (A.demo && !L.need) {
       const s = demoLoad().db.staff.filter(x => x.active !== '0'), R = x => (x.role ? 0 : /ຜູ້ຈັດການ/.test(x.pos) ? 1 : /ກັບຕັນ/.test(x.pos) ? 2 : /^ຫົວໜ້າ/.test(x.pos) ? 3 : 4);
