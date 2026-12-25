@@ -811,7 +811,7 @@ function handle(req, env) {
   const ST = { none: ['ຍັງບໍ່ເລີ່ມ', 'grey'], draft: ['ກຳລັງກອກ', 'warn'], sent: ['ລໍພະນັກງານເຊັນ', ''], dispute: ['ຂໍທົບທວນ', 'bad'], ack: ['ລໍ ຜອ. ຮັບຮອງ', ''], approved: ['ຮັບຮອງແລ້ວ · ລໍ HR', 'ok'], closed: ['ຈົບ · ເຂົ້າແຟ້ມແລ້ວ', 'ok'] };
   const stChip = s => chip(...ST[s]);
   const inArtifact = !!(window.claude && window.claude.use);
-  const A = { B: null, tok: lsg('laofe_tok'), route: 'home', demo: BUILD === 'preview' || lsg('laofe_mode') === 'demo', api: API_URL || lsg('laofe_api') || '', login: null, W: null, map: null, q: '', br: '', dp: '', only: false, f: null, after: null };
+  const A = { B: null, tok: lsg('laofe_tok'), route: 'home', demo: BUILD === 'preview' || (!API_URL && lsg('laofe_mode') === 'demo'), api: API_URL || lsg('laofe_api') || '', login: null, W: null, map: null, q: '', br: '', dp: '', only: false, f: null, after: null };
   const F = id => FORMS.find(f => f.id === id), P = c => (A.B ? A.B.staff : []).find(s => s.code === c), nm = c => (P(c) || { name: c || '' }).name, E = c => A.B.evals.find(e => e.code === c), st = c => (E(c) || { status: 'none' }).status;
   const role = () => A.B.me.role, HR = () => role() === 'HR', DIR = () => role() === 'DIR', open = () => A.B.set.open === '1';
   const evaluees = () => A.B.staff.filter(s => s.active !== '0' && s.role !== 'DIR' && A.B.assign.some(a => a.code === s.code)), asg = c => A.B.assign.find(a => a.code === c) || { code: c, by: '', form: '' };
