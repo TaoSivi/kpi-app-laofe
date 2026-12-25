@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="lo"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ປະເມີນ KPI ລາວເຟ</title>
+<meta name="claude:search" content="ແອັບປະເມີນ KPI ພະນັກງານ ຮ້ານລາວເຟ ປີ 2026. HR ກຳນົດວ່າໃຜປະເມີນໃຜ ແລະ ໃຊ້ຟອມໃດ, ຫົວໜ້າໃຫ້ຄະແນນ 1–5 ຈຳນວນ 20 ຂໍ້, ພະນັກງານເຊັນຮັບຊາບ, ຜູ້ອຳນວຍການຮັບຮອງ. Employee performance evaluation app for a cafe, dark teal and lime.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef5f1;--card:#fff;--ink:#0f2623;--head:#07312d;--muted:#43544f;--line:#e6eeea;--line2:#d3dfd9;--pri:#0f5f57;--pri-d:#0b4f49;--pri2:#e3f2ec;--accent:#4fae80;--mint:#7cc79a;--lime:#d6ea71;--ok:#146c39;--ok2:#e1f3e8;--warn:#8a5300;--warn2:#fff4de;--bad:#b3261e;--bad2:#fdeaea;--r:20px;--rail:88px;--side:300px;--g1:#d64545;--g2:#ef8a2f;--g3:#e7b416;--g4:#7cbf3b;--g5:#1f8a4c;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--bg) linear-gradient(135deg,#dcefe5 0%,#eef5f1 38%,#f6f9f4 100%) fixed;font:500 17px/1.7 "Noto Sans Lao","Phetsarath OT",system-ui,sans-serif;padding-bottom:84px;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}h1,h2,h3{line-height:1.4;margin:0 0 8px;color:var(--head);font-weight:800}h1{font-size:clamp(22px,3.2vw,30px)}h2{font-size:18px}h3{font-size:16px}p{margin:0 0 8px}a{color:var(--pri)}b,th{font-weight:700}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+[hidden]{display:none!important}.muted{color:var(--muted);font-size:15px}.small{font-size:14px}.grow{flex:1;min-width:0}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.wrap{max-width:1120px;margin:0 auto;padding:14px 16px}:focus-visible{outline:3px solid #86cfa9;outline-offset:2px}
+#demo-bar{background:var(--warn2);color:var(--warn);font-size:15px}#demo-bar .wrap{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding-top:6px;padding-bottom:6px}#demo-bar select{flex:1 1 200px;padding:6px;border-radius:8px;border:1px solid #e0c48a;background:#fff;max-width:250px;min-height:40px}
+#top{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}.bar-in{display:flex;align-items:center;gap:10px;padding:8px 16px;min-height:60px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--head);text-decoration:none;white-space:nowrap}.mark{width:36px;height:36px;border-radius:12px;background:var(--pri);color:var(--lime);display:grid;place-items:center;flex:none}
+.who{display:flex;align-items:center;gap:10px;min-width:0;color:inherit;text-decoration:none}.who .nm{text-align:right;line-height:1.35}.who b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:38vw}.who span{font-size:14px;color:var(--muted)}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}.avatar.lg{width:56px;height:56px;font-size:22px}
+.out{border:0;background:var(--bad);color:#fff;border-radius:99px;min-height:46px;padding:0 16px;font-weight:700;font-size:15px;display:inline-flex;gap:6px;align-items:center;cursor:pointer}.out:hover{background:#8f1d17}
+@media(max-width:639px){.rchip{display:none!important}}@media(max-width:479px){.who .nm{display:none}}
+#nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;z-index:7;padding-bottom:env(safe-area-inset-bottom)}
+#nav a{flex:1;max-width:180px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 6px;text-decoration:none;color:var(--muted);font-size:13.5px;font-weight:700;min-height:58px;text-align:center;line-height:1.35}#nav a.on{color:var(--pri)}#nav a.on svg{background:var(--lime);box-sizing:content-box;padding:3px 14px;border-radius:99px}#nav .dsk,#nav .ng,#nav .brand{display:none}
+#side{display:none}
+@media(min-width:1024px){body.app{padding-bottom:0;padding-left:var(--rail)}#top .brand{display:none}#nav{top:0;right:auto;width:var(--rail);flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid var(--line);padding:18px 8px;gap:8px}#nav .brand{display:flex;flex:none;min-height:0;margin-bottom:8px}#nav a{flex:none;max-width:none;padding:10px 4px;border-radius:18px}#nav a:hover{background:#f1f7f4}#nav a.on{background:var(--pri2)}#nav a.on svg{background:none;padding:0}
+body.rail{--rail:236px}body.rail #nav{overflow-y:auto;padding:14px 10px;gap:2px}body.rail #nav a{flex-direction:row;gap:12px;min-height:46px;padding:8px 14px;border-radius:14px;font-size:15px;text-align:left}body.rail #nav .mob{display:none}body.rail #nav .dsk{display:flex}body.rail #nav .brand{justify-content:center}body.rail #nav .ng{display:block;margin:12px 8px 4px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:700;color:var(--muted)}.hr-back{display:none!important}}
+@media(min-width:1360px){body.app{padding-right:var(--side)}#top{display:none}#side{display:block;position:fixed;top:0;right:0;bottom:0;width:var(--side);overflow:auto;scrollbar-width:none;color:#fff;background:radial-gradient(circle at 20% 7%,#fff9 0 1px,transparent 1.6px),radial-gradient(circle at 74% 5%,#fff9 0 1.2px,transparent 1.8px),radial-gradient(circle at 46% 13%,#fff8 0 1px,transparent 1.6px),radial-gradient(circle at 88% 17%,#fff9 0 1px,transparent 1.6px),linear-gradient(180deg,#0b3b4d 0%,#0e5a62 38%,#2f8f78 72%,#5fb98c 100%)}}
+.side-in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 22px;min-height:100%}.side-in .avatar{width:84px;height:84px;font-size:34px;background:#fff;color:var(--pri);border:4px solid #fff6}.side-name{font-size:19px;font-weight:700;margin-top:10px}.side-in .out{margin-top:16px}.side-box{margin-top:26px;align-self:stretch;background:#0b3b4d80;border-radius:16px;padding:12px 14px;text-align:left}.side-box small{display:block;font-size:13px}.side-org{margin-top:auto;padding-top:30px;font-size:24px;font-weight:800;line-height:1.35}.side-in a{color:#fff}
+.card{background:var(--card);border-radius:var(--r);padding:18px 20px;margin:0 0 16px;border:1px solid var(--line);box-shadow:0 10px 28px -20px rgba(11,79,73,.35)}.card-h{display:flex;align-items:center;gap:8px;margin:0 0 10px}.card-h h2,.card-h h3{margin:0;flex:1}.card-h>svg.i{color:var(--pri)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:8px 22px;border-radius:999px;border:2px solid var(--line2);background:#fff;cursor:pointer;text-decoration:none;color:var(--ink);font-weight:700}.btn:hover{border-color:var(--accent)}.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff;box-shadow:0 8px 18px -10px rgba(11,79,73,.7)}.btn.pri:hover{background:var(--pri-d)}.btn.bad{border-color:var(--bad);color:var(--bad)}.btn.block{display:flex;width:100%}.btn.sm{min-height:44px;font-size:15px;padding:4px 16px}.btn[disabled]{opacity:.5;cursor:not-allowed}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.link{background:none;border:0;color:var(--pri);text-decoration:underline;cursor:pointer;padding:6px 0;min-height:40px;font-weight:700}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:1px 10px;border-radius:999px;font-size:13.5px;background:var(--pri2);color:var(--pri);white-space:nowrap;font-weight:700}.chip svg.i{width:15px;height:15px}.chip.ok{background:var(--ok2);color:var(--ok)}.chip.warn{background:var(--warn2);color:var(--warn)}.chip.bad{background:var(--bad2);color:var(--bad)}.chip.grey{background:#eef2f0;color:var(--muted)}.chip.lime{background:var(--lime);color:var(--head)}
+.alert{border-radius:14px;padding:10px 14px;margin:0 0 14px;background:var(--warn2);color:#5f3a00;border:1px solid #fde3b0}.alert.bad{background:var(--bad2);color:#7d1d14;border-color:#f7c9c4}.alert.ok{background:var(--ok2);color:#0f4f29;border-color:#bfe5cd}.alert.info{background:var(--pri2);color:#0b3a43;border-color:#cfe5da}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:6px 16px 6px 12px;margin:0 0 12px;border-radius:99px;background:#fff;border:2px solid var(--line2);color:var(--head);font-weight:700;text-decoration:none}.back:hover{border-color:var(--accent)}
+.hero{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,#0b4f49,#0f6a62);color:#fff;border-radius:24px;padding:20px 22px;margin:0 0 16px;box-shadow:0 18px 32px -20px rgba(11,79,73,.8);text-decoration:none}.hero.done{background:linear-gradient(135deg,#14703c,#1f8a4c)}.hero-ic{width:60px;height:60px;border-radius:20px;background:#fff3;color:var(--lime);display:grid;place-items:center;flex:none}.hero-ic svg.i{width:32px;height:32px}.hero-t{font-size:21px;font-weight:800;line-height:1.4}.hbar{height:8px;background:#fff4;border-radius:99px;overflow:hidden;margin-top:10px;max-width:420px}.hbar i{display:block;height:100%;background:var(--lime)}
+.hero .grow{min-width:190px}.item .chip{align-self:flex-start}.kp{break-inside:avoid}.sec-t{margin:20px 0 10px;font-size:19px}.pc-grid{display:grid;gap:12px;margin:0 0 16px}@media(min-width:900px){.pc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pcard{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 16px;color:inherit;text-decoration:none;box-shadow:0 10px 24px -20px rgba(11,79,73,.5)}.pcard:hover{border-color:var(--accent)}.pcard .avatar{background:var(--mint);color:var(--head);width:46px;height:46px;font-size:20px}.pcard b{display:block;line-height:1.4}.pcard .chip{white-space:normal}
+.step{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}.step:first-of-type{border-top:0}.step:hover b{color:var(--pri)}.snum{width:36px;height:36px;border-radius:12px;background:var(--pri);color:var(--lime);display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}.step.done .snum{background:var(--ok2);color:var(--ok)}.step b{display:block;line-height:1.4}
+label.f{display:block;margin:0 0 12px}label.f>span{display:block;font-size:14.5px;font-weight:700;color:var(--head);margin-bottom:4px}.in{width:100%;min-height:50px;padding:10px 14px;border:2px solid var(--line2);border-radius:14px;background:#fff;font-size:17px}textarea.in{min-height:92px;resize:vertical;field-sizing:content;max-height:320px}.in:focus{outline:3px solid #bfe3d0;border-color:var(--accent)}.in:disabled{background:#e9eeec;color:var(--muted);-webkit-text-fill-color:var(--muted);opacity:1}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.check input{width:22px;height:22px;accent-color:var(--pri);flex:none}.fgrid{display:grid;gap:0 14px}@media(min-width:760px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.asglist{max-height:360px;overflow-y:auto;border:2px solid var(--line);border-radius:14px;padding:0 12px}.asglist .check{border-bottom:1px solid var(--line);padding:6px 0;flex-wrap:wrap}.asglist .check:last-child{border:0}.asglist .grow{flex:1 1 190px;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.chip-btn{border:2px solid var(--line2);background:#fff;border-radius:999px;padding:4px 14px;font-weight:700;cursor:pointer;min-height:42px;font-size:15px}.chip-btn:hover{border-color:var(--accent)}.chip-btn.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px}@media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.stat .l{color:var(--muted);font-size:14.5px;line-height:1.4}.stat .v{font-size:28px;font-weight:800;color:var(--head);line-height:1.3;margin-top:4px}.stat .v small{font-size:15px;color:var(--muted)}.pbar{height:8px;background:#e4efe9;border-radius:99px;overflow:hidden;margin-top:6px}.pbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:middle}.tbl th{color:var(--muted);background:#f6faf8;font-size:14px}.tbl .n{text-align:right;white-space:nowrap}.tbl tr[data-go]{cursor:pointer}.tbl tr[data-go]:hover td{background:#f1f7f4}.scroll{overflow-x:auto}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:flex;gap:10px;border:0;padding:3px 0;align-items:center}.stack td::before{content:attr(data-l);flex:0 0 84px;font-size:14px;color:var(--muted)}.stack td>*{min-width:0}.stack td.t{display:block}.stack td.t::before{display:none}.stack td:empty{display:none}.stack .n{text-align:left}}
+.maprow select.in{min-height:46px;font-size:15px;padding:6px 10px;border-width:1.5px}.maprow td{vertical-align:middle}.maprow select.warn{border-color:#e7b973;background:#fffaf0}
+.hub-g{font-size:15px;color:var(--muted);margin:18px 0 8px}.hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:760px){.hub{grid-template-columns:repeat(3,minmax(0,1fr))}}.tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:16px;min-height:128px;background:#fff;border:1px solid var(--line);border-radius:var(--r);color:var(--head);text-decoration:none;box-shadow:0 10px 28px -20px rgba(11,79,73,.35)}.tile:hover{border-color:var(--accent)}.tic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--pri2);color:var(--pri);margin-bottom:6px}.tic svg.i{width:26px;height:26px}.tile.warn .muted{color:var(--warn);font-weight:700}
+.vbars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:200px}.vbars .col{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}.track{width:100%;max-width:72px;flex:1;background:#e9f1ed;border-radius:16px;display:flex;align-items:flex-end;overflow:hidden}.track i{width:100%;border-radius:16px;display:block}.vbars .lbl{font-size:13.5px;color:var(--muted);line-height:1.35;min-height:37px}
+.g5{background:var(--g5)}.g4{background:var(--g4)}.g3{background:var(--g3)}.g2{background:var(--g2)}.g1{background:var(--g1)}
+.fnote{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:14.5px;color:#0b4a44;background:var(--pri2);padding:8px 12px;border-radius:12px;line-height:1.6}.ftiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}.ftile{background:#f4faf7;border:1px solid var(--line);border-radius:14px;padding:8px 12px}.ftile small{display:block;color:var(--muted);font-size:13.5px;line-height:1.4}.ftile b{font-size:21px;color:var(--head);line-height:1.4}.ftile b span{font-size:14px;color:var(--muted)}
+.fsec{padding:16px 20px 8px}.fsec-h{display:flex;align-items:center;gap:12px}.fsec-h h2{margin:0;font-size:17px}.sprog{font-size:13.5px;font-weight:700;color:var(--pri);background:var(--pri2);border-radius:99px;padding:1px 10px;white-space:nowrap}.sprog.full{background:var(--lime);color:var(--head)}
+.qrow{display:grid;gap:10px;padding:14px 0;border-top:1px solid var(--line)}.fsec-h+.qrow{border-top:0}.qt{display:flex;gap:10px;font-weight:600;line-height:1.55}.qn{flex:none;min-width:36px;height:28px;border-radius:99px;background:#edf3f0;color:var(--muted);display:grid;place-items:center;font-size:14px;font-weight:700}.qrow.ans .qn{background:var(--lime);color:var(--head)}.qrow.miss{background:var(--bad2);box-shadow:inset 4px 0 0 var(--bad);border-radius:14px;padding:14px}.miss .qtx::after{content:" · ກະລຸນາໃຫ້ຄະແນນ";color:var(--bad);font-size:14px}.miss.noev .qtx::after{content:" · ຕື່ມຫຼັກຖານ ແລະ ວັນທີ"}
+.rate{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.rate button{min-height:58px;padding:4px 2px;border-radius:14px;border:2px solid var(--line2);background:#fff;cursor:pointer;line-height:1.3}.rate b{display:block;font-size:18px}.rate small{font-size:12.5px;display:block}.rate button:hover{border-color:var(--accent)}.rate button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.evb textarea.in{min-height:50px;font-size:16px}.evb .in{margin:0}.evd{display:none;align-items:center;gap:8px;margin-top:6px;font-size:14px;color:var(--muted);white-space:nowrap}.evd .in{min-height:44px;font-size:16px;padding:4px 10px}.evb.show .evd{display:flex}.evb.need textarea.in.e,.evb.need .in.e{border-color:#e0962f;background:#fff8ec}
+@media(min-width:900px){.qrow{grid-template-columns:minmax(0,1fr) 400px;gap:10px 20px;align-items:center}.evb{grid-column:2}}
+.fbar{position:sticky;bottom:72px;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:26px;padding:10px 12px 10px 20px;box-shadow:0 16px 32px -14px rgba(11,79,73,.45);margin:0 0 16px}.fbar .grow{min-width:170px}.fbar .t{font-size:14.5px;font-weight:600;color:var(--head);line-height:1.45}.btn.ready{box-shadow:0 0 0 4px rgba(214,234,113,.75)}@media(min-width:1024px){.fbar{bottom:12px}}@media(max-width:640px){.fbar{padding:10px 12px;border-radius:22px}.fbar .grow{flex:1 0 100%}.fbar .btn{flex:1;min-height:48px;padding:6px 10px}}
+.res{display:grid;gap:16px;margin-bottom:16px}@media(min-width:900px){.res{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.res .card{margin:0}}.big{font-size:52px;font-weight:800;line-height:1.15;color:var(--head)}.gradeb{display:inline-block;border-radius:14px;padding:6px 16px;font-weight:800;font-size:18px;color:#fff}.gradeb.g3{color:#3d2e00}.gradeb.g4{color:#1d3503}.gradeb.g2{color:#3f1f00}
+.radar{background:linear-gradient(160deg,#0b4f49,#136f64);border-radius:var(--r);padding:10px;color:#fff;display:grid;place-items:center}.radar svg{width:100%;max-width:440px;display:block;overflow:visible}.rg{fill:#ffffff0a;stroke:#ffffff38}.rg.o{stroke:#d6ea71d9;stroke-width:1.5}.rs{stroke:#ffffff29}.rd{fill:#7cc79a8c;stroke:var(--lime);stroke-width:2}.rl{fill:#fff;font-size:14px;font-family:inherit;font-weight:600}.rv{fill:var(--lime);font-weight:800}
+.sc{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff}.sc.g3{color:#3d2e00}.sc.g4{color:#1d3503}.sc.g2{color:#3f1f00}.item{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);line-height:1.55}.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line2)}.tl li{position:relative;padding:0 0 12px}.tl li::before{content:"";position:absolute;left:-25px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.track5{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px}.track5 div{border-top:5px solid #dfe9e4;padding-top:6px;font-size:13.5px;line-height:1.4;color:var(--muted)}.track5 .d{border-color:var(--accent);color:var(--head);font-weight:700}.track5 .c{border-color:var(--lime);color:var(--head);font-weight:700}
+.auth{max-width:500px;margin:0 auto}.auth-b{display:flex;align-items:center;gap:12px;margin:26px 0 14px}.auth-b .mark{width:52px;height:52px;border-radius:17px}.auth-b .mark svg.i{width:28px;height:28px}.auth-b b{font-size:20px;color:var(--head)}.lrow{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0;cursor:pointer;line-height:1.45}.lrow:last-child{border:0}.lrow:hover b{color:var(--pri)}
+.guide{padding:0;margin:0;list-style:none}.guide li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.guide li:first-child{border:0}
+#toast{position:fixed;left:50%;top:14px;transform:translateX(-50%);max-width:calc(100% - 32px);width:max-content;background:#0b3d38;color:#fff;padding:10px 18px;border-radius:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;white-space:pre-line}#toast.show{opacity:1}#toast.err{background:var(--bad)}#toast.ok{background:var(--ok)}
+#busy{position:fixed;inset:0;background:#fff8;z-index:30;display:grid;place-items:center}#busy span{width:42px;height:42px;border-radius:50%;border:4px solid var(--pri2);border-top-color:var(--accent);animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+dialog{border:0;border-radius:24px;padding:22px;max-width:480px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 30px 60px -20px #0008}dialog::backdrop{background:#0b3d3888}
+.paper{background:#fff;color:#000;padding:22px;border-radius:12px;border:1px solid var(--line2);font-size:13px;line-height:1.5}.paper h1{font-size:18px;color:#000;margin:0;text-align:center}.paper table{width:100%;border-collapse:collapse;margin:6px 0}.paper td,.paper th{border:1px solid #555;padding:3px 6px;text-align:left;vertical-align:top}.paper th{background:#e8efec}.paper .c{text-align:center;white-space:nowrap}.paper .sign td{height:88px;width:50%}.paper .h{background:#0f5f57;color:#fff;font-weight:700}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}#busy span{animation-duration:2.4s}}
+@media print{@page{size:A4;margin:11mm}body,body.app{background:#fff;padding:0}#top,#nav,#side,#demo-bar,#toast,.np{display:none!important}.wrap{max-width:none;padding:0}.paper{border:0;padding:0;font-size:10.5px;line-height:1.4}.paper tr{break-inside:avoid}.paper .h,.paper th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div id="demo-bar" hidden></div><header id="top" hidden></header><nav id="nav" aria-label="ເມນູ" hidden></nav><aside id="side" hidden></aside>
+<main id="app" class="wrap"><div class="auth"><div class="auth-b"><div><b>ປະເມີນ KPI</b><div class="muted">ລາວເຟ ຄາເຟ່ &amp; ເບຍ</div></div></div><p class="muted">ກຳລັງເປີດ…</p></div></main>
+<div id="busy" hidden><span></span></div><div id="toast" role="status" aria-live="polite"></div><dialog id="dlg"></dialog>
+<script>
+'use strict';
+// ຖ້າວາງໜ້ານີ້ໄວ້ GitHub Pages: ໃສ່ລິ້ງ Apps Script (…/exec) ໃສ່ບ່ອນນີ້. ຖ້າເປີດຜ່ານ Apps Script ເອງ ປະຫວ່າງໄວ້ໄດ້.
+const API_URL = '';
+const BUILD = 'live';
+const FORMS = [
+ {
+  "id": "captain",
+  "name": "ກັບຕັນ",
+  "by": "ຜູ້ຈັດການສາຂາ",
+  "pos": "ກັບຕັນ (Captain)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ການບໍລິຫານຮ້ານ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນມາດຕະຖານການບໍລິການ (SOP), ເມນູອາຫານ-ເຄື່ອງດື່ມ ແລະ ຂົງເຂດວຽກທີ່ຮັບຜິດຊອບ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ລະບົບ POS, ການຈັດໂຕະ ແລະ ເຄື່ອງມືປະຕິບັດງານຕ່າງໆ",
+     "ການຮຽນຮູ້ ແລະ ປັບຕົວກັບໂປຣໂມຊັນ, ເມນູໃໝ່ ຫຼື ຂໍ້ກຳນົດໃໝ່ຂອງຮ້ານໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ມາດຕະຖານການບໍລິການ",
+    "q": [
+     "ຄວາມຖືກຕ້ອງໃນການກວດກາອໍເດີ້, ການຈັດສົ່ງອາຫານ-ເຄື່ອງດື່ມ ແລະ ຄວາມສະອາດຂອງພື້ນທີ່ຮ້ານ",
+     "ການຮັກສາມາດຕະຖານການບໍລິການ ແລະ ພາບລັກຂອງຮ້ານໃຫ້ເປັນໄປຕາມທີ່ອົງກອນກຳນົດ",
+     "ການແກ້ໄຂບັນຫາ ແລະ ຂໍ້ຮ້ອງຮຽນຂອງລູກຄ້າໄດ້ຢ່າງມືອາຊີບ ແລະ ສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ ແລະ ການຈັດການເວລາ",
+    "q": [
+     "ການບໍລິຫານຈັດການຄິວ, ການຮັບ-ເສີບອາຫານ ແລະ ການປິດບິນໃຫ້ທັນເວລາໃນຊ່ວງເລັ່ງດ່ວນ (Peak Hour)",
+     "ການແບ່ງໜ້າທີ່ ແລະ ຄວບຄຸມປະລິມານວຽກໃນທີມໃຫ້ສຳເລັດຕາມເປົ້າໝາຍ",
+     "ການໃຊ້ເວລາ ແລະ ຊັບພະຍາກອນພະນັກງານໃນກະ (Shift) ຢ່າງມີປະສິດທິພາບ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ການເຮັດວຽກເປັນທີມ",
+    "q": [
+     "ການສື່ສານ ແລະ ປະສານງານລະຫວ່າງໜ້າບ້ານ (FOH) ກັບ ຫຼັງບ້ານ (BOH) ຢ່າງຊັດເຈນ",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອ ແລະ ຖ່າຍທອດຄວາມຮູ້ໃຫ້ພະນັກງານບໍລິການໃນທີມ",
+     "ການຮັບຟັງຄຳຕິຊົມ ແລະ ຄຳແນະນຳຈາກຜູ້ຈັດການ ແລະ ລູກຄ້າດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງຕໍ່ເວລາເຮັດວຽກ, ການເຂົ້າ-ອອກກະ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ, ການແຕ່ງກາຍ ແລະ ຂໍ້ກຳນົດຂອງບໍລິສັດ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ, ການຮັກສາຊັບສິນ ແລະ ຄວາມລັບຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ຍິ້ມແຍ້ມແຈ່ມໃສ ແລະ ຄວາມກະຕືລືລົ້ນ",
+     "ຄວາມລິເລີ່ມໃນການແກ້ໄຂບັນຫາໜ້າງານ ແລະ ສະເໜີແນວທາງປັບປຸງການບໍລິການ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ຄວາມພ້ອມໃນການພັດທະນາຕົນເອງ"
+    ]
+   },
+   {
+    "t": "ພາວະຄວາມເປັນຜູ້ນຳ",
+    "q": [
+     "ນຳພາທີມ, ຈັດແບ່ງວຽກ ແລະ ຄວບຄຸມພະນັກງານໃຫ້ປະຕິບັດວຽກສຳເລັດຢ່າງມີປະສິດທິພາບ",
+     "ເປັນທີ່ປຶກສາ, ຝຶກສອນພະນັກງານໃໝ່ ແລະ ແກ້ໄຂວຽກງານຊ່ວຍເພື່ອນຮ່ວມງານໄດ້"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "service",
+  "name": "ພະນັກງານບໍລິການ",
+  "by": "ກັບຕັນ",
+  "pos": "ພະນັກງານບໍລິການ (Service Staff)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ຂໍ້ມູນເມນູ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນໜ້າທີ່ການບໍລິການ, ລາຍລະອຽດເມນູອາຫານ-ເຄື່ອງດື່ມ ແລະ ລາຄາ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ອຸປະກອນ, ລະບົບຮັບອໍເດີ້ (POS/Tablet) ແລະ ເຄື່ອງມືໃນຮ້ານ",
+     "ການຮຽນຮູ້ເມນູໃໝ່, ໂປຣໂມຊັນ ແລະ ປັບຕົວກັບການປ່ຽນແປງໃນໜ້າວຽກໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ການດູແລລູກຄ້າ",
+    "q": [
+     "ຄວາມຖືກຕ້ອງໃນການຈົດອໍເດີ້, ການເສີບອາຫານ-ເຄື່ອງດື່ມ ແລະ ການທອນເງິນ",
+     "ການປະຕິບັດຕາມຂັ້ນຕອນການບໍລິການ (Greeting, Serving, Clearing) ຕາມມາດຕະຖານຮ້ານ",
+     "ການຮັກສາຄວາມສະອາດ, ຄວາມເປັນລະບຽບຂອງໂຕະ ແລະ ພື້ນທີ່ບໍລິການໂດຍສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ",
+    "q": [
+     "ຄວາມວ່ອງໄວໃນການຕ້ອນຮັບລູກຄ້າ, ຮັບອໍເດີ້, ເສີບອາຫານ ແລະ ເກັບໂຕະທັນເວລາ",
+     "ການຈັດການໜ້າວຽກຫຼາຍໂຕະພ້ອມກັນໄດ້ຄົບຕາມເປົ້າໝາຍໃນຊ່ວງເວລາຄົນຫຼາຍ",
+     "ການໃຊ້ເວລາໃນກະເຮັດວຽກຢ່າງມີປະສິດທິພາບ ແລະ ບໍ່ປ່ອຍໃຫ້ລູກຄ້າລໍຖ້ານານ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ທີມ",
+    "q": [
+     "ການສື່ສານກັບລູກຄ້າຢ່າງສຸພາບ, ອ່ອນນ້ອມ ແລະ ປະສານງານກັບກັບຕັນ/ຜູ້ຈັດການຢ່າງຊັດເຈນ",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອເພື່ອນຮ່ວມງານໃນໂຊນອື່ນ ແລະ ແບ່ງປັນຄວາມຮູ້ໃນທີມ",
+     "ການຮັບຄຳຕິຕຽນ ແລະ ຄຳສອນຈາກຫົວໜ້າດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງຕໍ່ເວລາເຮັດວຽກ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ, ສຸຂະອະນາໄມ ແລະ ການແຕ່ງກາຍຂອງບໍລິສັດ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ ແລະ ການຮັກສາຄວາມລັບຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ຍິ້ມແຍ້ມແຈ່ມໃສ ແລະ ມີໃຈຮັກການບໍລິການ (Service Mind)",
+     "ຄວາມລິເລີ່ມໃນການຊ່ວຍເຫຼືອລູກຄ້າ, ແນະນຳເມນູ (Upselling) ໂດຍບໍ່ຕ້ອງລໍຖ້າຄຳສັ່ງ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ຕ້ອງການພັດທະນາຕົນເອງ"
+    ]
+   },
+   {
+    "t": "ຄວາມຮັບຜິດຊອບ ແລະ ການສະໜັບສະໜູນທີມ",
+    "q": [
+     "ຄວາມຮັບຜິດຊອບຕໍ່ໜ້າທີ່ ແລະ ໂຊນບໍລິການທີ່ໄດ້ຮັບມອບໝາຍໃຫ້ສຳເລັດຢ່າງມີປະສິດທິພາບ",
+     "ການຊ່ວຍເຫຼືອ ແລະ ແນະນຳພະນັກງານໃໝ່ໃນໜ້າວຽກປະຈຳວັນ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "back",
+  "name": "ພະນັກງານຫລັງບ້ານ",
+  "by": "ຫົວໜ້າໂດຍກົງ",
+  "pos": "(ພະນັກງານຫຼັງບ້ານ)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນຂົງເຂດວຽກທີ່ໄດ້ຮັບມອບໝາຍ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ເຄື່ອງມື, ລະບົບ ແລະ ເຕັກນິກໃນວຽກ",
+     "ການຮຽນຮູ້ ແລະ ປັບຕົວກັບວຽກໃໝ່ໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ",
+    "q": [
+     "ຄວາມຖືກຕ້ອງ ແລະ ຄວາມລະອຽດຂອງງານທີ່ສ້າງ",
+     "ການປະຕິບັດງານໄດ້ຕາມມາດຕະຖານຂອງອົງກອນ",
+     "ການຮັກສາຄຸນນະພາບໂດຍສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ",
+    "q": [
+     "ການສຳເລັດວຽກທັນກຳນົດເວລາ",
+     "ຈຳນວນວຽກທີ່ສຳເລັດໄດ້ຕາມເປົ້າໝາຍ",
+     "ການໃຊ້ເວລາຢ່າງມີປະສິດທິພາບ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ທີມ",
+    "q": [
+     "ການສື່ສານກັບເພື່ອນຮ່ວມວຽກ ແລະ ຜູ້ຈັດການຢ່າງຊັດເຈນ",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອ ແລະ ແບ່ງປັນຄວາມຮູ້ໃນທີມ",
+     "ການຮັບຄຳຕິຕຽນ ແລະ ຄຳສອນດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງເວລາເຮັດວຽກ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ ແລະ ຂໍ້ກຳນົດຂອງບໍລິສັດ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ ແລະ ການຮັກສາຄວາມລັບຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ ແລະ ຄວາມກະຕືລືລົ້ນ",
+     "ຄວາມລິເລີ່ມໃນການຫາທາງອອກໃຫ້ບັນຫາໂດຍບໍ່ຕ້ອງລໍຖ້າຄຳສັ່ງ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ຕ້ອງການພັດທະນາຕົນເອງ"
+    ]
+   },
+   {
+    "t": "ຄວາມຮັບຜິດຊອບ ແລະ ການສະໜັບສະໜູນທີມ",
+    "q": [
+     "ຄວາມຮັບຜິດຊອບຕໍ່ໜ້າທີ່ ທີ່ໄດ້ຮັບມອບໝາຍ ໃຫ້ສຳເລັດຢ່າງມີປະສິດທິພາບ",
+     "ຊ່ວຍເຫຼືອ ແລະ ແນະນຳວຽກງານໃຫ້ເພື່ອນຮ່ວມງານໄດ້"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "manager",
+  "name": "ຜູ້ຈັດການ",
+  "by": "ຫົວໜ້າພະແນກ ປະຕິບັດການ",
+  "pos": "ຜູ້ຈັດການສາຂາ (Branch Manager)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ການບໍລິຫານຈັດການສາຂາ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນເປົ້າໝາຍທຸລະກິດ, ຍອດຂາຍ (Sales Target), ຕົ້ນທຶນ (Cost Control) ແລະ ມາດຕະຖານ SOP ທັງໝົດ",
+     "ຄວາມສາມາດໃນການບໍລິຫານລະບົບ POS, ລາຍງານການເງິນ-ບັນຊີສາຂາ, ສະຕັອກ ແລະ ເຄື່ອງມື HR",
+     "ການວິເຄາະຂໍ້ມູນຍອດຂາຍ, ພຶດຕິກຳລູກຄ້າ ແລະ ປັບຕົວກັບຍຸດທະສາດໃໝ່ຂອງບໍລິສັດໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ມາດຕະຖານການດຳເນີນງານ",
+    "q": [
+     "ການຄວບຄຸມຄຸນນະພາບອາຫານ-ເຄື່ອງດື່ມ, ການບໍລິການ, ຄວາມສະອາດ ແລະ ຄວາມປອດໄພໃຫ້ໄດ້ມາດຕະຖານທຸກກະ",
+     "ການບໍລິຫານຕົ້ນທຶນອາຫານ (Food Cost), ຄ່າແຮງງານ (Labor Cost) ແລະ ຫຼຸດຜ່ອນຂອງເສຍໃຫ້ຢູ່ໃນເປົ້າໝາຍ",
+     "ການແກ້ໄຂບັນຫາຮ້ອງຮຽນຂອງລູກຄ້າ ແລະ ຮັກສາຄວາມພໍໃຈຂອງລູກຄ້າ (Customer Satisfaction) ຢ່າງສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ ແລະ ການບັນລຸເປົ້າໝາຍ",
+    "q": [
+     "ການວາງແຜນ, ຈັດການກະເຮັດວຽກ (Shift Scheduling) ແລະ ແກ້ໄຂບັນຫາໜ້າງານໄດ້ທັນທ່ວງທີ",
+     "ການບັນລຸເປົ້າໝາຍຍອດຂາຍ, KPI ປະຈຳເດືອນ-ປະຈຳປີ ແລະ ການສົ່ງລາຍງານໃຫ້ສຳນັກງານໃຫຍ່/HR ທັນກຳນົດ",
+     "ການບໍລິຫານເວລາ ແລະ ຊັບພະຍາກອນພາຍໃນສາຂາໃຫ້ເກີດປະສິດທິພາບສູງສຸດ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ການປະສານງານ",
+    "q": [
+     "ການສື່ສານນະໂຍບາຍ, ເປົ້າໝາຍ ແລະ ຄຳແນະນຳຈາກບໍລິສັດລົງສູ່ທີມໜ້າບ້ານ-ຫຼັງບ້ານຢ່າງຊັດເຈນ",
+     "ການປະສານງານກັບພະແນກ HR, ບັນຊີ, ຈັດຊື້ ແລະ ສາຂາອື່ນໆຢ່າງລາບລື່ນ ແລະ ເປັນມືອາຊີບ",
+     "ການຮັບຟັງຄຳຄິດເຫັນຂອງພະນັກງານ, ຜູ້ບໍລິຫານ ແລະ ລູກຄ້າດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ ແລະ ຄວາມໂປ່ງໃສ",
+    "q": [
+     "ການເປັນແບບຢ່າງທີ່ດີໃນການກົງຕໍ່ເວລາເຮັດວຽກ ແລະ ຄວາມຮັບຜິດຊອບຕໍ່ໜ້າທີ່",
+     "ການກວດກາ ແລະ ບັງຄັບໃຊ້ລະບຽບ, ນະໂຍບາຍ ແລະ ຂໍ້ກຳນົດຂອງບໍລິສັດຢ່າງເປັນທຳ",
+     "ຄວາມຊື່ສັດ, ໂປ່ງໃສໃນການຄຸ້ມຄອງເງິນສົດ, ສະຕັອກ, ຊັບສິນ ແລະ ຄວາມລັບຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມຄິດລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ມີຄວາມອົດທົນ ແລະ ຄວບຄຸມອາລົມໄດ້ດີພາຍໃຕ້ຄວາມກົດດັນ",
+     "ຄວາມລິເລີ່ມໃນການສະເໜີແຜນການຕະຫຼາດ, ໂປຣໂມຊັນ ແລະ ແນວທາງເພີ່ມຍອດຂາຍ-ຫຼຸດຕົ້ນທຶນ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ການພັດທະນາທັກສະການບໍລິຫານຂອງຕົນເອງຢ່າງຕໍ່ເນື່ອງ"
+    ]
+   },
+   {
+    "t": "ພາວະຄວາມເປັນຜູ້ນຳ ແລະ ການພັດທະນາທີມ",
+    "q": [
+     "ນຳພາ, ສ້າງແຮງຈູງໃຈ ແລະ ຄຸ້ມຄອງທີມງານໃຫ້ເຮັດວຽກຮ່ວມກັນຢ່າງມີປະສິດທິພາບ ແລະ ຫຼຸດອັດຕາການລາອອກ",
+     "ການສຳພາດ, ຝຶກອົບຮົມ (Coaching) ແລະ ພັດທະນາສັກກະຍະພາບຂອງກັບຕັນ ແລະ ພະນັກງານໃນສາຂາ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kitchen",
+  "name": "ພະແນກຄົວ",
+  "by": "ຫົວໜ້າຄົວ (ຖ້າປະເມີນຫົວໜ້າຄົວ: ຜູ້ຈັດການສາຂາ)",
+  "pos": "(ພະແນກຄົວ)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ທັກສະໃນຄົວ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນສູດອາຫານ (Recipe), ມາດຕະຖານການປຸງແຕ່ງ ແລະ ການກຽມວັດຖຸດິບ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ເຄື່ອງຄົວ, ອຸປະກອນໄຟຟ້າ ແລະ ເຕັກນິກການຖະໜອມອາຫານຢ່າງປອດໄພ",
+     "ການຮຽນຮູ້ເມນູໃໝ່ ແລະ ປັບຕົວກັບຂັ້ນຕອນການເຮັດວຽກໃໝ່ໃນຄົວໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ສຸຂະອະນາໄມ",
+    "q": [
+     "ຄວາມຖືກຕ້ອງຂອງລົດຊາດ, ປະລິມານ (Portion) ແລະ ໜ້າຕາຂອງອາຫານກ່ອນອອກຈາກຄົວ",
+     "ການປະຕິບັດຕາມມາດຕະຖານຄວາມສະອາດ, ຄວາມປອດໄພທາງອາຫານ (Food Safety) ແລະ ລະບົບ FIFO",
+     "ການຮັກສາຄຸນນະພາບອາຫານ ແລະ ຫຼຸດຜ່ອນຂອງເສຍ (Food Waste) ຢ່າງສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ",
+    "q": [
+     "ການກະກຽມວັດຖຸດິບ ແລະ ການປຸງແຕ່ງອາຫານໃຫ້ສຳເລັດທັນຕາມເວລາທີ່ກຳນົດ",
+     "ປະລິມານອໍເດີ້ທີ່ສາມາດຮັບຜິດຊອບໄດ້ຕາມເປົ້າໝາຍໃນຊ່ວງເວລາເລັ່ງດ່ວນ (Peak Hour)",
+     "ການຈັດການສະຖານີຄົວ (Station) ແລະ ການໃຊ້ເວລາຢ່າງມີປະສິດທິພາບ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ທີມ",
+    "q": [
+     "ການສື່ສານກັບຫົວໜ້າຄົວ, ເພື່ອນຮ່ວມງານໃນຄົວ ແລະ ໜ້າບ້ານ (ກັບຕັນ/ເສີບ) ຢ່າງຊັດເຈນ",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອ ແລະ ແບ່ງປັນຄວາມຮູ້ໃນທີມຄົວ",
+     "ການຮັບຄຳຕິຕຽນ ແລະ ຄຳສອນຈາກຫົວໜ້າຄົວດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງຕໍ່ເວລາເຮັດວຽກ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ, ການແຕ່ງກາຍຄົວ ແລະ ມາດຕະຖານຄວາມປອດໄພ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ, ການຮັກສາວັດຖຸດິບ ແລະ ຄວາມລັບສູດອາຫານຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ອົດທົນ ແລະ ຄວາມກະຕືລືລົ້ນ",
+     "ຄວາມລິເລີ່ມໃນການແກ້ໄຂບັນຫາໜ້າງານ ແລະ ການເບິ່ງແຍງຄວາມສະອາດໂດຍບໍ່ຕ້ອງລໍຖ້າຄຳສັ່ງ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ຕ້ອງການພັດທະນາຝີມືຕົນເອງ"
+    ]
+   },
+   {
+    "t": "ຄວາມຮັບຜິດຊອບ ແລະ ການສະໜັບສະໜູນທີມ",
+    "q": [
+     "ຄວາມຮັບຜິດຊອບຕໍ່ສະຖານີຄົວ ແລະ ການກຽມພ້ອມກ່ອນ-ຫຼັງເປີດ/ປິດຮ້ານຢ່າງມີປະສິດທິພາບ",
+     "ຊ່ວຍເຫຼືອ, ເປັນທີ່ປຶກສາ ແລະ ແກ້ໄຂວຽກງານຊ່ວຍເພື່ອນຮ່ວມງານໃນຄົວໄດ້"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bar",
+  "name": "ພະແນກບາ",
+  "by": "ຫົວໜ້າບາ (ຖ້າປະເມີນຫົວໜ້າບາ: ຜູ້ຈັດການສາຂາ)",
+  "pos": "(ພະແນກບາ)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ທັກສະການຊົງເຄື່ອງດື່ມ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນສູດເຄື່ອງດື່ມ (ກາເຟ, ຊາ, ເຄື່ອງດື່ມປັ່ນ, ເບຍ/ຄັອກເທວ) ແລະ ການກຽມວັດຖຸດິບ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ເຄື່ອງຊົງກາເຟ, ເຄື່ອງປັ່ນ, ອຸປະກອນບາ ແລະ ການບຳລຸງຮັກສາເບື້ອງຕົ້ນ",
+     "ການຮຽນຮູ້ເມນູເຄື່ອງດື່ມໃໝ່, ໂປຣໂມຊັນ ແລະ ປັບຕົວກັບວຽກໃໝ່ໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ຄວາມສະອາດ",
+    "q": [
+     "ຄວາມຖືກຕ້ອງຂອງລົດຊາດ, ປະລິມານ (Recipe/Portion) ແລະ ການຕົກແຕ່ງເຄື່ອງດື່ມກ່ອນເສີບ",
+     "ການປະຕິບັດຕາມມາດຕະຖານຄວາມສະອາດ, ການຈັດເກັບວັດຖຸດິບ (FIFO) ແລະ ການຄວບຄຸມສະຕັອກບາ",
+     "ການຮັກສາຄຸນນະພາບເຄື່ອງດື່ມ ແລະ ຫຼຸດຜ່ອນການສູນເສຍວັດຖຸດິບຢ່າງສະໝ່ຳສະເໝີ"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ",
+    "q": [
+     "ການກຽມວັດຖຸດິບ ແລະ ການຊົງ/ເສີບເຄື່ອງດື່ມໃຫ້ທັນຕາມເວລາທີ່ກຳນົດ",
+     "ປະລິມານອໍເດີ້ເຄື່ອງດື່ມທີ່ສາມາດຮັບຜິດຊອບໄດ້ຕາມເປົ້າໝາຍໃນຊ່ວງເວລາເລັ່ງດ່ວນ (Peak Hour)",
+     "ການຈັດການພື້ນທີ່ເຄົາເຕີບາ ແລະ ການໃຊ້ເວລາຢ່າງມີປະສິດທິພາບ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ທີມ",
+    "q": [
+     "ການສື່ສານກັບໜ້າບ້ານ (ກັບຕັນ/ເສີບ), ພະແນກຄົວ ແລະ ຜູ້ຈັດການຢ່າງຊັດເຈນ",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອ ແລະ ແບ່ງປັນຄວາມຮູ້ໃນທີມບາ",
+     "ການຮັບຄຳຕິຕຽນ ແລະ ຄຳສອນຈາກຫົວໜ້າດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງຕໍ່ເວລາເຮັດວຽກ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ, ການແຕ່ງກາຍ ແລະ ສຸຂະອະນາໄມຂອງບໍລິສັດ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ, ການຮັກສາສະຕັອກເຄື່ອງດື່ມ ແລະ ຄວາມລັບສູດຂອງອົງກອນ"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ຍິ້ມແຍ້ມແຈ່ມໃສ ແລະ ຄວາມກະຕືລືລົ້ນ",
+     "ຄວາມລິເລີ່ມໃນການແກ້ໄຂບັນຫາໜ້າງານ ແລະ ສະເໜີໄອເດຍເມນູເຄື່ອງດື່ມໃໝ່",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ຕ້ອງການພັດທະນາຝີມືຕົນເອງ"
+    ]
+   },
+   {
+    "t": "ຄວາມຮັບຜິດຊອບ ແລະ ການສະໜັບສະໜູນທີມ",
+    "q": [
+     "ຄວາມຮັບຜິດຊອບຕໍ່ການກຽມຄວາມພ້ອມ, ກວດນັບສະຕັອກ ແລະ ປິດບາຢ່າງມີປະສິດທິພາບ",
+     "ຊ່ວຍເຫຼືອ, ເປັນທີ່ປຶກສາ ແລະ ແນະນຳພະນັກງານໃໝ່ໃນພະແນກບາໄດ້"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clean",
+  "name": "ພະແນກອະນາໄມ",
+  "by": "ກັບຕັນ",
+  "pos": "ພະນັກງານທຳຄວາມສະອາດ (ພະແນກອະນາໄມ)",
+  "secs": [
+   {
+    "t": "ຄວາມຮູ້ວຽກ ແລະ ວິທີການທຳຄວາມສະອາດ",
+    "q": [
+     "ຄວາມເຂົ້າໃຈໃນຂົງເຂດພື້ນທີ່ຮັບຜິດຊອບ, ຂັ້ນຕອນການອະນາໄມ ແລະ ມາດຕະຖານຄວາມສະອາດ",
+     "ຄວາມສາມາດໃນການນຳໃຊ້ອຸປະກອນ ແລະ ນ້ຳຢາທຳຄວາມສະອາດແຕ່ລະປະເພດຢ່າງຖືກຕ້ອງ ແລະ ປອດໄພ",
+     "ການຮຽນຮູ້ ແລະ ປັບຕົວກັບຕາຕະລາງການອະນາໄມ ຫຼື ຂໍ້ກຳນົດໃໝ່ໄດ້ໄວ"
+    ]
+   },
+   {
+    "t": "ຄຸນນະພາບວຽກ ແລະ ມາດຕະຖານສຸຂະອະນາໄມ",
+    "q": [
+     "ຄວາມສະອາດ, ຄວາມຮຽບຮ້ອຍ ແລະ ປາສະຈາກກິ່ນເໝັນຂອງພື້ນທີ່ຮ້ານ, ຫ້ອງນ້ຳ ແລະ ບໍລິເວນອ້ອມຂ້າງ",
+     "ການປະຕິບັດຕາມມາດຕະຖານສຸຂະອະນາໄມ ແລະ ການແຍກຂີ້ເຫຍື້ອຕາມທີ່ບໍລິສັດກຳນົດ",
+     "ການຮັກສາລະດັບຄວາມສະອາດໃຫ້ໄດ້ມາດຕະຖານຢ່າງສະໝ່ຳສະເໝີຕະຫຼອດມື້"
+    ]
+   },
+   {
+    "t": "ຄວາມວ່ອງໄວ",
+    "q": [
+     "ການທຳຄວາມສະອາດພື້ນທີ່, ຫ້ອງນ້ຳ ແລະ ເກັບຂີ້ເຫຍື້ອໄດ້ທັນຕາມຕາຕະລາງເວລາ",
+     "ການຕອບສະໜອງໄດ້ໄວເມື່ອມີເຫດສຸກເສີນ (ເຊັ່ນ: ນ້ຳຫົກ, ອາຫານເຮ່ຍ, ຫ້ອງນ້ຳຕ້ອງອະນາໄມດ່ວນ)",
+     "ການໃຊ້ເວລາ ແລະ ອຸປະກອນທຳຄວາມສະອາດຢ່າງມີປະສິດທິພາບ ແລະ ປະຢັດ"
+    ]
+   },
+   {
+    "t": "ທັກສະສື່ສານ ແລະ ທີມ",
+    "q": [
+     "ການສື່ສານກັບເພື່ອນຮ່ວມງານ ແລະ ຫົວໜ້າສາຍງານຢ່າງຊັດເຈນ (ເຊັ່ນ: ແຈ້ງເມື່ອນ້ຳຢາໝົດ ຫຼື ອຸປະກອນເປ່ເພ)",
+     "ການຮ່ວມມື, ຊ່ວຍເຫຼືອເພື່ອນຮ່ວມງານໃນການຮັກສາຄວາມສະອາດລວມຂອງຮ້ານ",
+     "ການຮັບຄຳຕິຕຽນ ແລະ ຄຳສອນດ້ວຍທັດສະນະທາງບວກ"
+    ]
+   },
+   {
+    "t": "ລະບຽບວິໄນ",
+    "q": [
+     "ການກົງຕໍ່ເວລາເຮັດວຽກ ແລະ ຄວາມສະໝ່ຳສະເໝີໃນການມາຮອດ",
+     "ການປະຕິບັດຕາມລະບຽບ, ນະໂຍບາຍ, ການແຕ່ງກາຍ ແລະ ຂໍ້ກຳນົດຄວາມປອດໄພຂອງບໍລິສັດ",
+     "ຄວາມຊື່ສັດ, ຈັນຍາບັນ, ການຮັກສາຊັບສິນ ແລະ ຄວາມລັບຂອງອົງກອນ (ລວມທັງການແຈ້ງເມື່ອພົບເຄື່ອງລູກຄ້າລືມໄວ້)"
+    ]
+   },
+   {
+    "t": "ທັດສະນະ ແລະ ຄວາມລິເລີ່ມ",
+    "q": [
+     "ທັດສະນະໃນການເຮັດວຽກໃນທາງບວກ, ມີຄວາມອົດທົນ ແລະ ຄວາມກະຕືລືລົ້ນ",
+     "ຄວາມລິເລີ່ມໃນການສັງເກດຈຸດທີ່ເປິເປື້ອນ ແລະ ທຳຄວາມສະອາດໂດຍບໍ່ຕ້ອງລໍຖ້າຄຳສັ່ງ",
+     "ຄວາມມຸ່ງໝາຍ, ຄວາມຕັ້ງໃຈ ແລະ ພ້ອມພັດທະນາການເຮັດວຽກໃຫ້ດີຂຶ້ນ"
+    ]
+   },
+   {
+    "t": "ຄວາມຮັບຜິດຊອບ ແລະ ການສະໜັບສະໜູນທີມ",
+    "q": [
+     "ຄວາມຮັບຜິດຊອບຕໍ່ພື້ນທີ່ ແລະ ອຸປະກອນອະນາໄມໃຫ້ພ້ອມໃຊ້ງານຢູ່ສະເໝີ",
+     "ຊ່ວຍເຫຼືອ ແລະ ແນະນຳຂັ້ນຕອນການທຳຄວາມສະອາດໃຫ້ເພື່ອນຮ່ວມງານໃໝ່ໄດ້"
+    ]
+   }
+  ]
+ }
+];
+const GUIDE = [{"t":"ກ່ອນເລີ່ມ","i":[[1,"ໃຫ້ຜູ້ອຳນວຍການໃຫຍ່ ອະນຸມັດການໃຊ້ຟອມນີ້ເປັນລາຍລັກອັກສອນ ແລ້ວຕື່ມເລກທີ ແລະ ວັນທີ ໃສ່ຫົວຟອມ."],[2,"ສຳເນົາໄຟລ໌ນີ້ 1 ໄຟລ໌ ຕໍ່ ພະນັກງານ 1 ຄົນ ແລ້ວໃຊ້ Sheet ທີ່ກົງກັບຕຳແໜ່ງ. ຈະພິມອອກຂຽນດ້ວຍມືກໍ່ໄດ້ (A4 2 ໜ້າ)."]]},{"t":"ການໃຫ້ຄະແນນ","i":[[3,"ຫົວໜ້າໂດຍກົງ ເປັນຜູ້ໃຫ້ຄະແນນ. ຖ້າເປັນຍາດພີ່ນ້ອງ ຫຼື ມີຜົນປະໂຫຍດຂັດກັນ ໃຫ້ຫົວໜ້າຊັ້ນເໜືອປະເມີນແທນ."],[4,"ໃຫ້ຄະແນນ 1 ຫາ 5 ທຸກຂໍ້. ຂໍ້ທີ່ໃຫ້ 1, 2 ຫຼື 5 ຕ້ອງຂຽນເຫດການຈິງ ພ້ອມວັນທີ. ຊ່ອງທີ່ຍັງຂາດຫຼັກຖານ ຈະເປັນສີສົ້ມ."],[5,"ຜົນຈະອອກເມື່ອໃຫ້ຄະແນນຄົບທຸກຂໍ້ ແລະ ມີຫຼັກຖານຄົບ. ຖ້າຂຽນດ້ວຍມື ໃຫ້ຄິດ: ຄະແນນສະເລ່ຍ × 15 + 25. ຕົວຢ່າງ 3.80 × 15 + 25 = 82.0 = ດີ."],[6,"ຫ້າມຫັກຄະແນນ ຍ້ອນການລາພັກຕາມກົດໝາຍ ຫຼື ຍ້ອນບໍ່ໄດ້ເຮັດວຽກລ່ວງເວລາ."]]},{"t":"ຫຼັງປະເມີນ","i":[[7,"ລົມຜົນກັບພະນັກງານແບບຕົວຕໍ່ຕົວ, ຂຽນແຜນປີ 2027 ແລ້ວໃຫ້ພະນັກງານເຊັນຮັບຊາບ. ຜູ້ບໍ່ເຫັນດີ ຂໍທົບທວນໄດ້ພາຍໃນ 15 ວັນ."],[8,"ສົ່ງໃຫ້ຜູ້ອຳນວຍການຮັບຮອງ ແລ້ວສົ່ງໃຫ້ພະແນກ ບຸກຄະລາກອນ & ຝຶກ. ຜົນປະເມີນເປັນຂໍ້ມູນລັບ."]]},{"t":"ການນຳໃຊ້ຜົນ","i":[[9,"ໃຊ້ເພື່ອໃຫ້ຄຳແນະນຳ, ວາງແຜນຝຶກ ແລະ ຕັ້ງເປົ້າໝາຍປີ 2027. ການໃຊ້ປະກອບການປັບເງິນເດືອນ ຫຼື ໂບນັດ ໃຫ້ເປັນໄປຕາມໃບອະນຸມັດ."],[10,"ບໍ່ໃຊ້ຜົນນີ້ເປັນເຫດຜົນດຽວ ໃນການບໍ່ຕໍ່ສັນຍາ, ເລີກຈ້າງ ຫຼື ລົງວິໄນ."],[11,"ແຕ່ປີ 2027 ໃຊ້ວິທີ ແລະ ແບບຟອມ ຕາມນະໂຍບາຍປະເມີນຜົນ LF-POL-HR-004."]]}];
+const SEED_STAFF = [
+{"code":"HR01","sex":"F","name":"ຕົວຢ່າງ ບຸກຄະລາກອນ","nick":"","nameEn":"","pos":"ວິຊາການບຸກຄະລາກອນ","posEn":"","shift":"","dept":"ບຸກຄະລາກອນ","branch":"ສາຂາຕົວຢ່າງ","role":"HR","start":"","active":"1"},
+{"code":"MG01","sex":"M","name":"ຕົວຢ່າງ ຜູ້ຈັດການ","nick":"","nameEn":"","pos":"ຜູ້ຈັດການຮ້ານ","posEn":"","shift":"","dept":"ຜູ້ຈັດການ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"CP01","sex":"F","name":"ຕົວຢ່າງ ກັບຕັນ","nick":"","nameEn":"","pos":"ກັບຕັນ","posEn":"","shift":"","dept":"ບໍລິການ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"BH01","sex":"M","name":"ຕົວຢ່າງ ຫົວໜ້າບາ","nick":"","nameEn":"","pos":"ຫົວໜ້າ ບາລິດຕ່າ-ບາເທັນເດີ","posEn":"","shift":"","dept":"ບາ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"SV01","sex":"F","name":"ຕົວຢ່າງ ເສີບ ໜຶ່ງ","nick":"","nameEn":"","pos":"ພະນັກງານເສີບ","posEn":"","shift":"","dept":"ເສີບ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"SV02","sex":"M","name":"ຕົວຢ່າງ ເສີບ ສອງ","nick":"","nameEn":"","pos":"ພະນັກງານເສີບ","posEn":"","shift":"","dept":"ເສີບ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"KT01","sex":"F","name":"ຕົວຢ່າງ ຄົວ","nick":"","nameEn":"","pos":"ຜູ້ຊ່ວຍຄົວ","posEn":"","shift":"","dept":"ຄົວ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"BA01","sex":"M","name":"ຕົວຢ່າງ ບາ","nick":"","nameEn":"","pos":"ຜູ້ຊ່ວຍ ບາລິດຕ່າ-ບາເທັນເດີ","posEn":"","shift":"","dept":"ບາ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"CL01","sex":"F","name":"ຕົວຢ່າງ ແມ່ບ້ານ","nick":"","nameEn":"","pos":"ແມ່ບ້ານ","posEn":"","shift":"","dept":"ອານາໄມ","branch":"ສາຂາຕົວຢ່າງ","role":"","start":"","active":"1"},
+{"code":"DIR01","sex":"F","name":"ຕົວຢ່າງ ຜູ້ອຳນວຍການ","nick":"","nameEn":"","pos":"ຜູ້ອຳນວຍການໃຫຍ່","posEn":"General Director","shift":"","dept":"ຄະນະອຳນວຍການ","branch":"ສຳນັກງານ","role":"DIR","start":"","active":"1"}];
+const SEED_SETTINGS = {"org":"ລາວເຟ ຄາເຟ່ & ເບຍ","round":"ປີ 2026 (ໄລຍະຂ້າມຜ່ານ)","director":"ຕົວຢ່າງ ຜູ້ອຳນວຍການ","approvalNo":"","approvalDate":"","from":"2026-01-01","to":"2026-12-31","open":"0"};
+
+// ===== ກົດລະບຽບຂອງລະບົບ (ໃຊ້ຮ່ວມກັນ: Apps Script ແລະ ໂໝດທົດລອງ) =====
+const LEVELS = [
+  [5, 'ດີເລີດ', 'ເກີນຄາດໝາຍ ເປັນແບບຢ່າງໄດ້', 1], [4, 'ດີ', 'ປະຕິບັດໄດ້ຄົບຕາມຄາດໝາຍ', 0], [3, 'ພໍໃຊ້', 'ຢູ່ໃນລະດັບທີ່ຍອມຮັບໄດ້', 0],
+  [2, 'ຕ້ອງປັບປຸງ', 'ຕ່ຳກວ່າຄາດໝາຍ ຕ້ອງການການຊ່ວຍເຫຼືອ', 1], [1, 'ບໍ່ຜ່ານ', 'ຕ່ຳກວ່າຄາດໝາຍຫຼາຍ', 1]];
+const GRADES = [[90, 'ດີເດັ່ນ', '90 – 100', 'g5'], [80, 'ດີ', '80 – 89.9', 'g4'], [65, 'ໄດ້ຕາມມາດຕະຖານ', '65 – 79.9', 'g3'], [50, 'ຕ້ອງປັບປຸງ', '50 – 64.9', 'g2'], [-1, 'ບໍ່ຜ່ານ', 'ຕ່ຳກວ່າ 50', 'g1']];
+const NQ = 20, DISPUTE_DAYS = 15, DAY = 86400000;
+const needEv = v => v === 1 || v === 2 || v === 5;                 // 1, 2, 5 ຕ້ອງມີຫຼັກຖານ
+const gradeOf = sc => GRADES.find(g => sc >= g[0]);
+// ຄະແນນສະເລ່ຍ × 15 + 25 (ປັດ 1 ຕຳແໜ່ງ ຄືສູດໃນ Excel)
+function scoreOf(ans) {
+  const v = (ans || []).filter(x => x >= 1 && x <= 5);
+  if (v.length !== NQ) return { n: v.length, avg: null, score: null, grade: '' };
+  const avg = v.reduce((a, b) => a + b, 0) / NQ, score = Math.round((avg * 15 + 25) * 10 + 1e-9) / 10;
+  return { n: NQ, avg, score, grade: gradeOf(score)[1] };
+}
+function evMissing(ans, ev) {
+  const m = [];
+  (ans || []).forEach((v, i) => { const e = (ev || [])[i] || {}; if (needEv(v) && (!String(e.t || '').trim() || !e.d)) m.push(i); });
+  return m;
+}
+// ແນະນຳຟອມ ແລະ ຜູ້ປະເມີນ ຕາມທີ່ຂຽນໄວ້ໃນຫົວຟອມແຕ່ລະຊີດ — HR ເປັນຜູ້ຕັດສິນ
+function suggestForm(s) {
+  const p = s.pos || '', d = s.dept || '';
+  if (s.role === 'DIR') return '';
+  if (/ຜູ້ຈັດການ/.test(p)) return 'manager';
+  if (/ກັບຕັນ/.test(p)) return 'captain';
+  if (/ອານາໄມ|ອະນາໄມ|ລ້າງຈານ/.test(d) || /ແມ່ບ້ານ|ລ້າງຈານ/.test(p)) return 'clean';
+  if (/^ບາ$|ພະແນກ ?ບາ/.test(d)) return 'bar';
+  if (/ຄົວ/.test(d)) return 'kitchen';
+  if (/ເສີບ|ແຄັດເຊຍ|ບໍລິການ/.test(d)) return 'service';
+  return 'back';
+}
+function suggestBy(s, form, staff) {
+  const near = staff.filter(x => x.active !== '0' && x.branch === s.branch && x.code !== s.code);
+  const one = (list, none, many) => list.length === 1 ? { by: list[0].code } : { by: '', why: list.length ? many + ' ' + list.length + ' ຄົນ — ໃຫ້ HR ເລືອກ' : none };
+  const mgr = () => one(near.filter(x => /ຜູ້ຈັດການ/.test(x.pos)), 'ບໍ່ມີຜູ້ຈັດການສາຂາໃນລາຍຊື່', 'ມີຜູ້ຈັດການ');
+  const head = /^ຫົວໜ້າ/.test(s.pos || '');
+  if (form === 'captain') return mgr();
+  if (form === 'service' || form === 'clean') return one(near.filter(x => /ກັບຕັນ/.test(x.pos)), 'ບໍ່ມີກັບຕັນໃນລາຍຊື່', 'ມີກັບຕັນ');
+  if (form === 'bar') return head ? mgr() : one(near.filter(x => /^ຫົວໜ້າ.*(ບາລິດຕ່າ|ບາ)/.test(x.pos)), 'ບໍ່ມີຫົວໜ້າບາໃນລາຍຊື່', 'ມີຫົວໜ້າບາ');
+  if (form === 'kitchen') return head ? mgr() : one(near.filter(x => /^ຫົວໜ້າ.*ຄົວ/.test(x.pos)), 'ບໍ່ມີຫົວໜ້າຄົວໃນລາຍຊື່', 'ມີຫົວໜ້າຄົວ');
+  if (form === 'manager') return one(staff.filter(x => x.active !== '0' && /^ຫົວໜ້າ.*ປະຕິບັດການ/.test(x.pos)), 'ບໍ່ມີຫົວໜ້າພະແນກປະຕິບັດການໃນລາຍຊື່', 'ມີຫົວໜ້າປະຕິບັດການ');
+  return { by: '', why: 'ໃຫ້ HR ເລືອກຫົວໜ້າໂດຍກົງ' };
+}
+
+// env: { db:{staff,assign,evals,auth,settings}, put(table,obj), del(table,key), log(who,act,target,detail), logs(), hash, uuid, now, session }
+function handle(req, env) {
+  const db = env.db, now = env.now(), S = db.settings;
+  const fail = (error, more) => Object.assign({ ok: false, error }, more);
+  const T = (v, n) => String(v == null ? '' : v).replace(/\r/g, '').trim().slice(0, n || 200);
+  const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
+  const staff = c => db.staff.find(s => s.code === c), live = c => { const s = staff(c); return s && s.active !== '0' ? s : null; };
+  const asg = c => db.assign.find(a => a.code === c), evOf = c => db.evals.find(e => e.code === c), authOf = c => db.auth.find(a => a.code === c);
+  const pinOk = p => /^\d{4,6}$/.test(p || '');
+  const act = String(req.act || '');
+
+  // ---- ເຂົ້າລະບົບ ----
+  if (act === 'login') {
+    const code = T(req.code, 20).toUpperCase(), s = live(code);
+    if (!s) return fail('ບໍ່ພົບລະຫັດພະນັກງານນີ້. ກວດຄືນ ຫຼື ຕິດຕໍ່ HR');
+    const a = Object.assign({ code, salt: '', hash: '', fails: 0, lock: 0 }, authOf(code));
+    if (Number(a.lock) > now) return fail('ໃສ່ຜິດຫຼາຍເທື່ອ. ລໍຖ້າ ' + Math.ceil((a.lock - now) / 60000) + ' ນາທີ ແລ້ວລອງໃໝ່');
+    const miss = msg => {
+      a.fails = Number(a.fails || 0) + 1; if (a.fails >= 5) { a.lock = now + 15 * 60000; a.fails = 0; }
+      env.put('auth', a); return fail(msg);
+    };
+    if (!a.hash) {                                                  // ເຂົ້າຄັ້ງທຳອິດ: ຕັ້ງ PIN ເອງ
+      const priv = !!s.role;                                        // HR / ຜອ. ຕ້ອງມີລະຫັດເລີ່ມຕົ້ນ
+      if (!req.newPin) return { ok: true, need: 'new', code, name: s.name, pos: s.pos, priv };
+      if (!pinOk(req.newPin)) return fail('PIN ຕ້ອງເປັນຕົວເລກ 4–6 ໂຕ');
+      if (priv && (!S.setupCode || T(req.setup, 20) !== String(S.setupCode))) return miss('ລະຫັດເລີ່ມຕົ້ນບໍ່ຖືກຕ້ອງ (ເບິ່ງໃນຊີດ Settings ແຖວ setupCode)');
+      a.salt = env.uuid(); a.hash = env.hash(a.salt + ':' + req.newPin); a.fails = 0; a.lock = 0;
+      env.put('auth', a); env.log(code, 'ຕັ້ງ PIN', code, '');
+    } else {
+      if (!req.pin) return { ok: true, need: 'pin', code };
+      if (env.hash(a.salt + ':' + req.pin) !== a.hash) return miss('PIN ບໍ່ຖືກຕ້ອງ');
+      if (Number(a.fails) || Number(a.lock)) { a.fails = 0; a.lock = 0; env.put('auth', a); }
+    }
+    const token = env.uuid() + env.uuid(); env.session.set(token, code);
+    return { ok: true, token, B: boot(s) };
+  }
+  const meCode = env.session.get(T(req.token, 100)), me = meCode && live(meCode);
+  if (!me) return fail('ໝົດເວລາໃຊ້ງານ — ເຂົ້າລະບົບອີກຄັ້ງ', { relogin: true });
+  if (act === 'logout') { env.session.del(req.token); return { ok: true }; }
+  const HR = me.role === 'HR', DIR = me.role === 'DIR', log = (a, t, d) => env.log(me.code, a, t || '', d || '');
+  const done = msg => ({ ok: true, msg, B: boot(me) });
+  if (act === 'boot') return done();
+
+  if (act === 'pin') {
+    const a = authOf(me.code);
+    if (!a || env.hash(a.salt + ':' + req.old) !== a.hash) return fail('PIN ເກົ່າບໍ່ຖືກຕ້ອງ');
+    if (!pinOk(req.newPin)) return fail('PIN ຕ້ອງເປັນຕົວເລກ 4–6 ໂຕ');
+    a.salt = env.uuid(); a.hash = env.hash(a.salt + ':' + req.newPin); env.put('auth', a); log('ປ່ຽນ PIN', me.code);
+    return done('ປ່ຽນ PIN ແລ້ວ');
+  }
+
+  // ---- ຜູ້ປະເມີນ ----
+  if (act === 'evalSave') {
+    const code = T(req.code, 20), a = asg(code), s = live(code);
+    if (!s || !a || a.by !== me.code || !FORMS.some(f => f.id === a.form)) return fail('ທ່ານບໍ່ໄດ້ຖືກມອບໝາຍໃຫ້ປະເມີນຄົນນີ້');
+    if (S.open !== '1') return fail('HR ຍັງບໍ່ໄດ້ເປີດຮອບປະເມີນ');
+    if (a.conflict) return fail('ທ່ານແຈ້ງວ່າມີຜົນປະໂຫຍດຂັດກັນ — ລໍຖ້າ HR ປ່ຽນຜູ້ປະເມີນ');
+    const old = evOf(code);
+    if (old && old.status !== 'draft') return fail('ສົ່ງຟອມນີ້ແລ້ວ — ຖ້າຕ້ອງແກ້ ໃຫ້ HR ເປີດຄືນໃຫ້');
+    const d = req.data || {}, L = x => (Array.isArray(x) ? x : []);
+    const e = {
+      code, form: a.form, by: me.code, status: 'draft', at: now,
+      ans: Array.from({ length: NQ }, (_, i) => { const v = Number(L(d.ans)[i]); return Number.isInteger(v) && v >= 1 && v <= 5 ? v : null; }),
+      ev: Array.from({ length: NQ }, (_, i) => { const x = L(d.ev)[i] || {}; return { t: T(x.t, 500), d: isDate(x.d) ? x.d : '' }; }),
+      good: T(d.good, 1500), improve: T(d.improve, 1500), plan: T(d.plan, 1500),
+      start: isDate(d.start) ? d.start : '', from: isDate(d.from) ? d.from : '', to: isDate(d.to) ? d.to : '', talked: !!d.talked,
+      hist: old && old.by === me.code ? old.hist || [] : []
+    };
+    if (!req.submit) { env.put('evals', e); return done('ບັນທຶກຮ່າງແລ້ວ'); }
+    const r = scoreOf(e.ans), m = evMissing(e.ans, e.ev);
+    if (r.n < NQ) return fail('ຍັງໃຫ້ຄະແນນບໍ່ຄົບ: ' + r.n + '/' + NQ + ' ຂໍ້');
+    if (m.length) return fail('ຍັງຂາດຫຼັກຖານ ຫຼື ວັນທີ ' + m.length + ' ຂໍ້ (ຄະແນນ 1, 2 ຫຼື 5)');
+    if (!e.from || !e.to || e.from > e.to) return fail('ໃສ່ໄລຍະປະເມີນໃຫ້ຖືກຕ້ອງ');
+    if (!e.plan) return fail('ຂຽນການຝຶກ ແລະ ເປົ້າໝາຍ ປີ 2027 ກ່ອນສົ່ງ');
+    if (!e.talked) return fail('ລົມຜົນກັບພະນັກງານແບບຕົວຕໍ່ຕົວກ່ອນ ແລ້ວຕິກຢືນຢັນ');
+    Object.assign(e, { status: 'sent', sentAt: now, avg: r.avg, score: r.score, grade: r.grade });
+    e.hist = e.hist.concat({ at: now, by: me.code, act: 'ສົ່ງຜົນປະເມີນ', msg: r.score.toFixed(1) + ' · ' + r.grade });
+    env.put('evals', e); log('ສົ່ງຜົນປະເມີນ', code, String(r.score));
+    return done('ສົ່ງແລ້ວ — ລໍຖ້າພະນັກງານເຊັນຮັບຊາບ');
+  }
+  if (act === 'conflict') {
+    const code = T(req.code, 20), a = asg(code), e = evOf(code), why = T(req.msg, 300);
+    if (!a || a.by !== me.code) return fail('ທ່ານບໍ່ໄດ້ຖືກມອບໝາຍໃຫ້ປະເມີນຄົນນີ້');
+    if (e && e.status !== 'draft') return fail('ສົ່ງຟອມນີ້ແລ້ວ');
+    if (!why) return fail('ຂຽນເຫດຜົນ');
+    env.put('assign', Object.assign({}, a, { conflict: why })); log('ແຈ້ງຜົນປະໂຫຍດຂັດກັນ', code, why);
+    return done('ແຈ້ງ HR ແລ້ວ — HR ຈະໃຫ້ຫົວໜ້າຊັ້ນເໜືອປະເມີນແທນ');
+  }
+
+  // ---- ຂັ້ນຕອນຫຼັງສົ່ງ ----
+  if (act === 'step') {
+    const code = T(req.code, 20), old = evOf(code), to = req.to, msg = T(req.msg, 1000), own = code === me.code;
+    if (!old) return fail('ບໍ່ພົບຜົນປະເມີນ');
+    const e = Object.assign({}, old), st = e.status, inTime = now <= Number(e.sentAt || 0) + DISPUTE_DAYS * DAY;
+    const put = (status, label, tell) => { e.status = status; e.at = now; e.hist = (e.hist || []).concat({ at: now, by: me.code, act: label, msg }).slice(-30); env.put('evals', e); log(label, code, msg); return done(tell); };
+    if (to === 'agree') {
+      if (!own || st !== 'sent') return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      e.ack = { agree: true, at: now, msg }; return put('ack', 'ຮັບຊາບ ແລະ ເຫັນດີກັບຜົນ', 'ຮັບຊາບແລ້ວ — ສົ່ງໃຫ້ຜູ້ອຳນວຍການຮັບຮອງ');
+    }
+    if (to === 'dispute') {
+      if (!own || !['sent', 'ack', 'approved'].includes(st) || e.upheld) return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      if (!inTime) return fail('ກາຍກຳນົດ ' + DISPUTE_DAYS + ' ວັນ ຂໍທົບທວນແລ້ວ');
+      if (!msg) return fail('ຂຽນເຫດຜົນທີ່ຂໍທົບທວນ');
+      e.ack = { agree: false, at: now, msg }; e.appr = null; return put('dispute', 'ຮັບຊາບ ແຕ່ບໍ່ເຫັນດີ ແລະ ຂໍທົບທວນ', 'ສົ່ງຄຳຂໍທົບທວນໃຫ້ HR ແລ້ວ');
+    }
+    if (own) return fail('ຈັດການຜົນປະເມີນຂອງຕົນເອງບໍ່ໄດ້');
+    if (to === 'reopen') {
+      if (!(HR || DIR) || st === 'draft') return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      if (!msg) return fail('ຂຽນເຫດຜົນທີ່ສົ່ງຄືນ');
+      Object.assign(e, { ack: null, appr: null, upheld: null, closed: null, talked: false }); return put('draft', 'ສົ່ງຄືນໃຫ້ຜູ້ປະເມີນແກ້', 'ສົ່ງຄືນໃຫ້ຜູ້ປະເມີນແລ້ວ');
+    }
+    if (to === 'uphold') {
+      if (!(HR || DIR) || st !== 'dispute') return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      if (!msg) return fail('ຂຽນຜົນການທົບທວນ');
+      e.upheld = { at: now, by: me.code, msg }; return put('ack', 'ທົບທວນແລ້ວ — ຢືນຢັນຜົນເດີມ', 'ຢືນຢັນຜົນເດີມແລ້ວ');
+    }
+    if (to === 'forward') {
+      if (!(HR || DIR) || st !== 'sent' || inTime) return fail('ສົ່ງຕໍ່ໄດ້ ເມື່ອພະນັກງານບໍ່ເຊັນພາຍໃນ ' + DISPUTE_DAYS + ' ວັນ');
+      e.ack = { agree: null, at: now, msg: '' }; return put('ack', 'ພະນັກງານບໍ່ໄດ້ເຊັນພາຍໃນກຳນົດ — HR ສົ່ງຕໍ່', 'ສົ່ງຕໍ່ໃຫ້ຜູ້ອຳນວຍການແລ້ວ');
+    }
+    if (to === 'approve') {
+      if (!DIR || st !== 'ack') return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      e.appr = { at: now, by: me.code }; return put('approved', 'ຜູ້ອຳນວຍການຮັບຮອງ', 'ຮັບຮອງແລ້ວ');
+    }
+    if (to === 'close') {
+      if (!(HR || DIR) || st !== 'approved') return fail('ເຮັດຂັ້ນຕອນນີ້ບໍ່ໄດ້');
+      e.closed = { at: now, by: me.code }; return put('closed', 'HR ຮັບເຂົ້າແຟ້ມ', 'ຮັບເຂົ້າແຟ້ມແລ້ວ');
+    }
+    return fail('ບໍ່ຮູ້ຈັກຄຳສັ່ງ');
+  }
+
+  // ---- HR ----
+  if (!HR) return fail('ສະເພາະ HR ເທົ່ານັ້ນ');
+  if (act === 'assign') {                                           // rows: [{code, by, form}]
+    const errs = []; let n = 0;
+    for (const r of (Array.isArray(req.rows) ? req.rows : []).slice(0, 500)) {
+      const code = T(r.code, 20), by = T(r.by, 20), form = T(r.form, 20), s = live(code), e = evOf(code), a = asg(code) || { code, by: '', form: '', conflict: '' };
+      if (!s) { errs.push(code + ': ບໍ່ພົບພະນັກງານ'); continue; }
+      if (by && !live(by)) { errs.push(s.name + ': ບໍ່ພົບຜູ້ປະເມີນ'); continue; }
+      if (by === code) { errs.push(s.name + ': ປະເມີນຕົນເອງບໍ່ໄດ້'); continue; }
+      if (form && !FORMS.some(f => f.id === form)) { errs.push(s.name + ': ບໍ່ມີຟອມນີ້'); continue; }
+      if (a.by === by && a.form === form) continue;
+      if (e && e.status !== 'draft') { errs.push(s.name + ': ສົ່ງຜົນແລ້ວ — ເປີດຄືນກ່ອນ ຈຶ່ງປ່ຽນໄດ້'); continue; }
+      if (e) env.del('evals', code);                                // ຮ່າງຂອງຜູ້ປະເມີນເກົ່າ / ຟອມເກົ່າ
+      env.put('assign', { code, by, form, conflict: a.by === by ? a.conflict : '' }); n++;
+    }
+    if (n) log('ມອບໝາຍ', '', n + ' ຄົນ');
+    if (errs.length && !n) return fail(errs.slice(0, 4).join('\n'));
+    return done('ບັນທຶກແລ້ວ ' + n + ' ຄົນ' + (errs.length ? '\nບໍ່ໄດ້ບັນທຶກ ' + errs.length + ': ' + errs.slice(0, 3).join(', ') : ''));
+  }
+  if (act === 'round') {
+    const d = req.data || {}, keep = ['org', 'director', 'approvalNo'], dates = ['approvalDate', 'from', 'to'], v = {};
+    for (const k of keep) if (k in d) v[k] = T(d[k], 120);
+    for (const k of dates) if (k in d) { if (d[k] && !isDate(d[k])) return fail('ວັນທີບໍ່ຖືກຕ້ອງ'); v[k] = d[k] || ''; }
+    if ('open' in d) v.open = d.open ? '1' : '0';
+    const N = Object.assign({}, S, v);
+    if (N.from && N.to && N.from > N.to) return fail('ວັນເລີ່ມ ຕ້ອງກ່ອນວັນສິ້ນສຸດ');
+    if (N.open === '1' && (!N.approvalNo || !N.approvalDate || !N.from || !N.to)) return fail('ກ່ອນເປີດຮອບ ຕ້ອງໃສ່ ເລກທີ ແລະ ວັນທີ ໃບອະນຸມັດ ພ້ອມໄລຍະປະເມີນ');
+    for (const k of Object.keys(v)) if (S[k] !== v[k]) { S[k] = v[k]; env.put('settings', { key: k, value: v[k] }); }
+    log('ຕັ້ງຄ່າຮອບປະເມີນ', '', 'open' in d ? (v.open === '1' ? 'ເປີດຮອບ' : 'ປິດຮອບ') : '');
+    return done('open' in d ? (v.open === '1' ? 'ເປີດຮອບປະເມີນແລ້ວ' : 'ປິດຮອບປະເມີນແລ້ວ') : 'ບັນທຶກແລ້ວ');
+  }
+  if (act === 'staff') {
+    const d = req.data || {}, orig = T(req.orig, 20), code = T(d.code, 20).toUpperCase(), old = orig ? staff(orig) : null;
+    if (orig && !old) return fail('ບໍ່ພົບພະນັກງານ');
+    if (!/^[A-Z0-9-]{2,20}$/.test(code)) return fail('ລະຫັດໃຊ້ໄດ້ສະເພາະ A–Z, 0–9 ແລະ -');
+    if (code !== orig && staff(code)) return fail('ລະຫັດ ' + code + ' ມີຄົນໃຊ້ແລ້ວ');
+    const s = Object.assign({ code: '', name: '', nick: '', nameEn: '', sex: '', pos: '', posEn: '', branch: '', dept: '', shift: '', start: '', role: '', active: '1' }, old);
+    for (const k of ['name', 'nick', 'nameEn', 'sex', 'pos', 'posEn', 'branch', 'dept', 'shift']) if (k in d) s[k] = T(d[k], 120);
+    if ('start' in d) s.start = isDate(d.start) ? d.start : '';
+    if ('role' in d) s.role = ['HR', 'DIR'].includes(d.role) ? d.role : '';
+    if ('active' in d) s.active = d.active ? '1' : '0';
+    s.code = code;
+    if (!s.name || !s.pos || !s.branch) return fail('ໃສ່ ຊື່, ຕຳແໜ່ງ ແລະ ສາຂາ');
+    if (orig === me.code && (s.role !== 'HR' || s.active !== '1' || code !== orig)) return fail('ປ່ຽນລະຫັດ ຫຼື ສິດ HR ຂອງຕົນເອງບໍ່ໄດ້');
+    if (old && code !== orig) {
+      env.put('staff', s);                                          // ລະຫັດໃໝ່ຕ້ອງມີໃນຊີດກ່ອນ (ກົດກວດຂໍ້ມູນຂອງຊີດ)                                     // ປ່ຽນລະຫັດ: ຍ້າຍຂໍ້ມູນທີ່ຜູກກັນ
+      for (const t of ['assign', 'evals', 'auth']) { const x = db[t].find(r => r.code === orig); if (x) { env.del(t, orig); env.put(t, Object.assign({}, x, { code })); } }
+      for (const t of ['assign', 'evals']) db[t].filter(r => r.by === orig).forEach(r => env.put(t, Object.assign({}, r, { by: code })));
+      env.del('staff', orig);
+    } else env.put('staff', s);
+    if (!asg(code)) env.put('assign', { code, by: '', form: '', conflict: '' });
+    log(old ? 'ແກ້ພະນັກງານ' : 'ເພີ່ມພະນັກງານ', code, old && code !== orig ? orig + ' → ' + code : '');
+    return done('ບັນທຶກແລ້ວ');
+  }
+  if (act === 'pinReset') {
+    const code = T(req.code, 20);
+    if (!staff(code)) return fail('ບໍ່ພົບພະນັກງານ');
+    if (code === me.code) return fail('ປ່ຽນ PIN ຂອງຕົນເອງ ຢູ່ເມນູ "ປ່ຽນ PIN"');
+    if (authOf(code)) env.del('auth', code);
+    log('ລ້າງ PIN', code); return done('ລ້າງ PIN ແລ້ວ — ເຂົ້າຄັ້ງຕໍ່ໄປ ລະບົບຈະໃຫ້ຕັ້ງໃໝ່');
+  }
+  return fail('ບໍ່ຮູ້ຈັກຄຳສັ່ງ');
+
+  // ສົ່ງໃຫ້ແຕ່ລະຄົນ ສະເພາະຂໍ້ມູນທີ່ມີສິດເຫັນ
+  function boot(me) {
+    const hr = me.role === 'HR', dir = me.role === 'DIR', all = hr || dir;
+    const duties = db.assign.filter(a => a.by === me.code && live(a.code) && FORMS.some(f => f.id === a.form)).map(a => ({ code: a.code, form: a.form, conflict: a.conflict || '' }));
+    const mineE = evOf(me.code), mineA = asg(me.code), see = new Set([me.code].concat(duties.map(d => d.code), mineA && mineA.by ? [mineA.by] : [], mineE ? [mineE.by] : []));
+    const evals = [];
+    for (const e of db.evals) {
+      if (e.code === me.code) { if (e.status !== 'draft') evals.push(e); }                     // ຕົນເອງ: ຫຼັງສົ່ງແລ້ວ
+      else if (e.by === me.code && (e.status !== 'draft' || duties.some(d => d.code === e.code && d.form === e.form))) { evals.push(e); see.add(e.code); }
+      else if (all) evals.push(e.status === 'draft' ? { code: e.code, form: e.form, by: e.by, status: 'draft', at: e.at, n: scoreOf(e.ans).n, hist: e.hist } : e);
+    }
+    const slim = s => (all || s.code === me.code ? s : { code: s.code, name: s.name, nick: s.nick, pos: s.pos, dept: s.dept, branch: s.branch, start: s.start });
+    const set = {}; for (const k of ['org', 'round', 'director', 'approvalNo', 'approvalDate', 'from', 'to', 'open']) set[k] = S[k] || '';
+    return {
+      me, set, duties, evals, now, staff: db.staff.filter(s => all || see.has(s.code)).map(slim),
+      assign: all ? db.assign : [], pins: hr ? db.auth.filter(a => a.hash).map(a => a.code) : [], logs: hr ? env.logs() : []
+    };
+  }
+}
+
+// ===== ໜ້າຈໍ =====
+(function () {
+  const $ = (q, r) => (r || document).querySelector(q), $$ = (q, r) => [...(r || document).querySelectorAll(q)];
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const lsg = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lss = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { /* ບໍ່ມີບ່ອນເກັບ */ } };
+  const p2 = n => String(n).padStart(2, '0');
+  const dstr = d => (d ? d.split('-').reverse().join('/') : ''), today = () => { const d = new Date(); return d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); };
+  const tstr = ms => { const d = new Date(Number(ms)); return p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear(); };
+  const IC = {
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>', list: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4M9 10h6M9 14h6"/>',
+    chart: '<path d="M4 20h16M7 20v-7M12 20V5M17 20v-10"/>', users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.5A6.5 6.5 0 0 1 21.5 20"/>',
+    pulse: '<path d="M3 12h4l3-8 4 16 3-8h4"/>', cal: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>', file: '<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>',
+    book: '<path d="M12 6c-2-1.5-5-2-9-2v14c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/>', gear: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>', check: '<path d="m4 12.5 5 5L20 6.5"/>',
+    go: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', out: '<path d="M14 4h5v16h-5M4 12h11M11 8l4 4-4 4"/>', send: '<path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/>', print: '<path d="M7 9V3h10v6M7 18H4V9h16v9h-3M7 14h10v7H7z"/>',
+    down: '<path d="M12 4v11M7 11l5 5 5-5M4 20h16"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', plus: '<path d="M12 5v14M5 12h14"/>', warn: '<path d="M12 3 2 20h20zM12 10v4M12 17v.1"/>', wand: '<path d="m4 20 11-11M14 4v3M19 9h-3M18 4l-2 2M20 13v2"/>'
+  };
+  const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+  const chip = (t, k) => `<span class="chip ${k || ''}">${t}</span>`;
+  const ST = { none: ['ຍັງບໍ່ເລີ່ມ', 'grey'], draft: ['ກຳລັງກອກ', 'warn'], sent: ['ລໍພະນັກງານເຊັນ', ''], dispute: ['ຂໍທົບທວນ', 'bad'], ack: ['ລໍ ຜອ. ຮັບຮອງ', ''], approved: ['ຮັບຮອງແລ້ວ · ລໍ HR', 'ok'], closed: ['ຈົບ · ເຂົ້າແຟ້ມແລ້ວ', 'ok'] };
+  const stChip = s => chip(...ST[s]);
+  const inArtifact = !!(window.claude && window.claude.use);
+  const A = { B: null, tok: lsg('laofe_tok'), route: 'home', demo: BUILD === 'preview' || lsg('laofe_mode') === 'demo', api: API_URL || lsg('laofe_api') || '', login: null, W: null, map: null, q: '', br: '', dp: '', only: false, f: null, after: null };
+  const F = id => FORMS.find(f => f.id === id), P = c => (A.B ? A.B.staff : []).find(s => s.code === c), nm = c => (P(c) || { name: c || '' }).name, E = c => A.B.evals.find(e => e.code === c), st = c => (E(c) || { status: 'none' }).status;
+  const role = () => A.B.me.role, HR = () => role() === 'HR', DIR = () => role() === 'DIR', open = () => A.B.set.open === '1';
+  const evaluees = () => A.B.staff.filter(s => s.active !== '0' && s.role !== 'DIR' && A.B.assign.some(a => a.code === s.code)), asg = c => A.B.assign.find(a => a.code === c) || { code: c, by: '', form: '' };
+  const ini = n => { const w = String(n || '').replace(/^(ນ\.|ທ\.|ທ່ານ|ນາງ|ທ້າວ)\s*/, ''); return (/^[ເແໂໄໃ]/.test(w) ? w[1] : w[0]) || '?'; };
+
+  // ---------- ໂໝດທົດລອງ: ເກັບໄວ້ໃນເຄື່ອງນີ້ ----------
+  const DK = 'laofe_demo_v1'; let mem = null;
+  function demoLoad() {
+    if (mem) return mem;
+    try { mem = JSON.parse(lsg(DK)); } catch (e) { mem = null; }
+    if (!mem || !mem.db) mem = { db: { staff: SEED_STAFF.map(s => Object.assign({}, s)), assign: SEED_STAFF.filter(s => s.role !== 'DIR').map(s => ({ code: s.code, by: '', form: '', conflict: '' })), evals: [], auth: [], settings: Object.assign({}, SEED_SETTINGS, { setupCode: '123456' }) }, logs: [], ses: {} };
+    return mem;
+  }
+  function demoEnv() {
+    const M = demoLoad(), K = t => (t === 'settings' ? 'key' : 'code');
+    return {
+      db: M.db, now: () => Date.now(), uuid: () => Math.random().toString(36).slice(2) + Date.now().toString(36), hash: s => { let h = 5381; for (const c of s) h = ((h << 5) + h + c.charCodeAt(0)) >>> 0; return h.toString(16); },
+      put(t, o) { if (t === 'settings') { M.db.settings[o.key] = o.value; return; } const L = M.db[t], j = L.findIndex(x => x[K(t)] === o[K(t)]); if (j < 0) L.push(o); else L[j] = o; },
+      del(t, k) { const L = M.db[t], j = L.findIndex(x => x.code === k); if (j >= 0) L.splice(j, 1); },
+      log(who, act, target, detail) { const d = new Date(); M.logs.unshift({ at: d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()), who: (M.db.staff.find(s => s.code === who) || { name: who }).name, act, target, detail }); M.logs.length = Math.min(M.logs.length, 200); },
+      logs: () => M.logs.slice(0, 60), session: { get: t => M.ses[t], set: (t, c) => { M.ses = { [t]: c }; }, del: t => { delete M.ses[t]; } }
+    };
+  }
+  async function send(req) {
+    if (A.demo) { const r = JSON.parse(JSON.stringify(handle(JSON.parse(JSON.stringify(req)), demoEnv()))); lss(DK, JSON.stringify(mem)); return r; }
+    if (window.google && google.script && google.script.run) return new Promise((ok, no) => google.script.run.withSuccessHandler(ok).withFailureHandler(no).api(req));
+    const r = await fetch(A.api, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(req) });
+    return r.json();
+  }
+  let busy = 0;
+  async function call(act, data, quiet) {
+    if (busy) return { ok: false };
+    busy = 1; const tm = setTimeout(() => { $('#busy').hidden = false; }, 150); let r;
+    try { r = await send(Object.assign({ act, token: A.tok }, data)); if (!r) throw 0; } catch (e) { r = { ok: false, error: 'ເຊື່ອມຕໍ່ບໍ່ໄດ້ — ກວດອິນເຕີເນັດ ແລ້ວລອງໃໝ່' }; }
+    clearTimeout(tm); $('#busy').hidden = true; busy = 0;
+    if (r.token) { A.tok = r.token; lss('laofe_tok', r.token); }
+    if (r.B) A.B = r.B;
+    if (!r.ok) { if (r.relogin) { A.tok = null; A.B = null; lss('laofe_tok', null); } if (!(quiet && r.relogin)) toast(r.error || 'ຜິດພາດ', 'err'); } else if (r.msg) toast(r.msg, 'ok');
+    return r;
+  }
+  let tt; function toast(t, k) { const e = $('#toast'); e.textContent = t; e.className = 'show ' + (k || ''); clearTimeout(tt); tt = setTimeout(() => { e.className = ''; }, k === 'err' ? 5500 : 2800); }
+  function ask(title, body, ok, text) {                             // text = ປ້າຍຊ່ອງຂຽນ (ບັງຄັບ)
+    return new Promise(res => {
+      const d = $('#dlg');
+      d.innerHTML = `<form method="dialog"><h2>${title}</h2><p>${body}</p>${text ? `<label class="f"><span>${text}</span><textarea class="in" id="dlg-t" maxlength="1000"></textarea></label>` : ''}<div class="btns"><button class="btn grow" value="no" type="button" id="dlg-x">ຍົກເລີກ</button><button class="btn pri grow" value="ok">${ok}</button></div></form>`;
+      const end = v => { d.close(); d.onclose = null; res(v); };
+      $('#dlg-x').onclick = () => end(null); d.onclose = () => res(null);
+      $('form', d).onsubmit = ev => { ev.preventDefault(); const t = text ? $('#dlg-t').value.trim() : true; if (!t) { $('#dlg-t').focus(); return; } end(t); };
+      d.showModal();
+    });
+  }
+  async function saveFile(name, text) {
+    if (inArtifact) { try { const d = await window.claude.use('downloads'); if (!d) throw 0; await d.save({ filename: name, data: text }); } catch (e) { toast('ດາວໂຫຼດບໍ່ສຳເລັດ', 'err'); } return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+
+  // ---------- ໂຄງໜ້າ ----------
+  const TABS = [['ການປະເມີນ', [['hr-assign', 'target', 'ມອບໝາຍ'], ['hr-map', 'users', 'ໃຜປະເມີນໃຜ'], ['hr-progress', 'pulse', 'ຕິດຕາມງານຄ້າງ'], ['hr-results', 'chart', 'ຜົນປະເມີນ']]], ['ຕັ້ງຄ່າ', [['hr-round', 'cal', 'ຮອບປະເມີນ'], ['hr-staff', 'users', 'ພະນັກງານ'], ['hr-forms', 'file', 'ຟອມ 7 ແບບ'], ['hr-log', 'clock', 'ປະຫວັດການແກ້ໄຂ']]]];
+  const tabs = () => (HR() ? TABS : DIR() ? [['ການປະເມີນ', TABS[0][1].slice(2)]] : []);
+  function chrome() {
+    const B = A.B, m = B.me, r = A.route, on = k => (r === k || (k !== 'hr' && r.startsWith(k + '-')) || (k === 'home' && /^(form|res)-/.test(r) && !(r.startsWith('res-') && (tabs().length || r === 'res-' + m.code))) || (k === 'hr-results' && r.startsWith('res-') && tabs().length && r !== 'res-' + m.code) || (k === 'hr-staff' && r === 'hr-new'));
+    ['#top', '#nav', '#side'].forEach(q => { $(q).hidden = false; }); document.body.className = 'app' + (tabs().length ? ' rail' : '');
+    const rd = chip(ic('cal') + ' ປີ 2026 · ' + (open() ? 'ເປີດປະເມີນ' : 'ຍັງບໍ່ເປີດ'), 'rchip'), out = `<button class="out" data-act="logout">${ic('out')} ອອກ</button>`;
+    $('#top').innerHTML = `<div class="bar-in"><a class="brand" href="#home"><span class="mark">${ic('target')}</span>ປະເມີນ KPI</a><span class="grow"></span>${rd}<a class="who" href="#pin"><div class="nm"><b>${esc(m.name)}</b><span>${esc(m.pos)} · ປ່ຽນ PIN</span></div><div class="avatar" aria-hidden="true">${esc(ini(m.name))}</div></a>${out}</div>`;
+    const L = (h, i, t, c) => `<a href="#${h}" class="${c || ''}${on(h) ? ' on' : ''}" ${on(h) ? 'aria-current="page"' : ''}>${ic(i)}<span>${t}</span></a>`;
+    $('#nav').innerHTML = `<a class="brand" href="#home" aria-label="ໜ້າຫຼັກ"><span class="mark">${ic('target')}</span></a>` + L('home', 'list', 'ວຽກຂອງຂ້ອຍ') +
+      (HR() ? L('hr-map', 'users', 'ໃຜປະເມີນໃຜ', 'mob') + L('hr', 'gear', 'ຈັດການ', 'mob') : DIR() ? L('hr-results', 'chart', 'ຜົນປະເມີນ', 'mob') + L('hr-progress', 'pulse', 'ຕິດຕາມ', 'mob') : L('res-' + m.code, 'chart', 'ຜົນຂອງຂ້ອຍ')) +
+      tabs().map(([g, l]) => `<div class="ng">${g}</div>` + l.map(x => L(x[0], x[1], x[2], 'dsk')).join('')).join('') + L('guide', 'book', 'ວິທີໃຊ້');
+    $('#side').innerHTML = `<div class="side-in"><div class="avatar">${esc(ini(m.name))}</div><div class="side-name">${esc(m.name)}</div><div class="small">${esc(m.pos)} · ${esc(m.branch)}</div><a class="small" href="#pin">ປ່ຽນ PIN</a>${out}
+      <div class="side-box"><small>ຮອບປະເມີນ</small><b>${esc(B.set.round)}</b><small style="margin-top:8px">ສະຖານະ</small><b>${open() ? 'ເປີດປະເມີນ' : 'ຍັງບໍ່ເປີດ'}</b>${B.set.from ? `<small style="margin-top:8px">ໄລຍະປະເມີນ</small><b>${dstr(B.set.from)} – ${dstr(B.set.to)}</b>` : ''}</div>
+      <div class="side-org">${esc(B.set.org)}</div><div class="small">ລະບົບປະເມີນ KPI ພະນັກງານ ປີ 2026</div></div>`;
+  }
+  function demoBar() {
+    const b = $('#demo-bar'); b.hidden = !A.demo; if (!A.demo) return;
+    const M = demoLoad(), by = new Set(M.db.assign.map(a => a.by).filter(Boolean)), s = M.db.staff.filter(x => x.active !== '0'), me = A.B && A.B.me.code;
+    const g = (t, l) => (l.length ? `<optgroup label="${t}">${l.map(x => `<option value="${esc(x.code)}" ${x.code === me ? 'selected' : ''}>${esc(x.name)} — ${esc(x.pos)}${x.branch ? ' (' + esc(x.branch) + ')' : ''}</option>`).join('')}</optgroup>` : '');
+    b.innerHTML = `<div class="wrap"><label for="demo-who"><b>ທົດລອງເປັນ:</b></label><select id="demo-who"><option value="">ເລືອກຄົນ</option>${g('HR ແລະ ຜູ້ອຳນວຍການ', s.filter(x => x.role))}${g('ຜູ້ປະເມີນ', s.filter(x => !x.role && by.has(x.code)))}${g('ພະນັກງານ', s.filter(x => !x.role && !by.has(x.code)))}</select>${/^form-/.test(A.route) && A.f ? '<button class="link" data-act="demoFill">ຕື່ມຕົວຢ່າງໃສ່ຟອມ</button>' : ''}<button class="link" data-act="demoReset">ລ້າງຂໍ້ມູນທົດລອງ</button></div>`;
+  }
+  const back = (h, t) => `<a class="back np" href="#${h}">${ic('back')} ${t || 'ກັບຄືນ'}</a>`;
+  const brand = `<div class="auth-b"><span class="mark">${ic('target')}</span><div><b>ປະເມີນ KPI</b><div class="muted">ລາວເຟ ຄາເຟ່ &amp; ເບຍ</div></div></div>`;
+  const inp = (id, t, v, o) => `<label class="f"><span>${t}</span><input class="in" id="${id}" value="${esc(v)}" ${o || ''}></label>`;
+
+  // ---------- ເຂົ້າລະບົບ ----------
+  function vLogin() {
+    const L = A.login || {}, pin = (id, t, ac) => inp(id, t, '', `type="password" inputmode="numeric" maxlength="6" autocomplete="${ac}" required`);
+    if (!A.demo && !A.api && !(window.google && google.script)) return `<div class="auth">${brand}<h1>ເຊື່ອມຕໍ່ລະບົບ</h1><form class="card" data-submit="setApi"><p class="muted">ວາງລິ້ງ Apps Script ຂອງບໍລິສັດ (ລົງທ້າຍດ້ວຍ /exec)</p>${inp('api', 'ລິ້ງ', '', 'inputmode="url" required placeholder="https://script.google.com/macros/s/…/exec"')}<button class="btn pri block">ເຊື່ອມຕໍ່</button></form><button class="btn block" data-act="demoOn">ລອງໃຊ້ກ່ອນ ດ້ວຍຂໍ້ມູນຕົວຢ່າງ</button></div>`;
+    let h = `<div class="auth">${brand}<h1>${L.need === 'new' ? 'ຕັ້ງ PIN ຂອງທ່ານ' : 'ເຂົ້າລະບົບ'}</h1><form class="card" data-submit="login">`;
+    if (L.need === 'new') h += `<div class="alert info">ທ່ານແມ່ນ <b>${esc(L.name)}</b> (${esc(L.pos)}) ບໍ? ຖ້າບໍ່ແມ່ນ ກົດກັບຄືນ ແລະ ແຈ້ງ HR.</div>${L.priv ? inp('setup', 'ລະຫັດເລີ່ມຕົ້ນ (6 ຕົວເລກ — ຢູ່ໃນ Google Sheet, ຊີດ Settings)', '', 'inputmode="numeric" maxlength="6" autocomplete="off" required') : ''}${pin('n1', 'PIN ໃໝ່ (4–6 ຕົວເລກ)', 'new-password')}${pin('n2', 'ໃສ່ PIN ໃໝ່ອີກເທື່ອ', 'new-password')}<button class="btn pri block">${ic('check')} ບັນທຶກ PIN</button><button type="button" class="link" data-act="loginBack">ກັບຄືນ</button>`;
+    else if (L.need === 'pin') h += `<p>ລະຫັດ <b>${esc(L.code)}</b></p>${pin('p1', 'PIN', 'current-password')}<button class="btn pri block">ເຂົ້າລະບົບ ${ic('go')}</button><button type="button" class="link" data-act="loginBack">ປ່ຽນລະຫັດພະນັກງານ</button><p class="muted">ລືມ PIN? ຕິດຕໍ່ HR</p>`;
+    else h += `${inp('code', 'ລະຫັດພະນັກງານ', '', 'autocomplete="username" autocapitalize="characters" required placeholder="LF-0000"')}<button class="btn pri block">ເຂົ້າລະບົບ ${ic('go')}</button><p class="muted" style="margin-top:10px">ເຂົ້າຄັ້ງທຳອິດ ລະບົບຈະໃຫ້ຕັ້ງ PIN ເອງ. ລືມ PIN? ຕິດຕໍ່ HR</p>`;
+    h += '</form>';
+    if (A.demo && !L.need) {
+      const s = demoLoad().db.staff.filter(x => x.active !== '0'), R = x => (x.role ? 0 : /ຜູ້ຈັດການ/.test(x.pos) ? 1 : /ກັບຕັນ/.test(x.pos) ? 2 : /^ຫົວໜ້າ/.test(x.pos) ? 3 : 4);
+      h += `<div class="card"><h3>ທົດລອງ — ກົດຊື່ເພື່ອເຂົ້າເປັນຄົນນັ້ນ</h3><p class="muted small">ເລີ່ມຈາກ HR. ຂໍ້ມູນທົດລອງຢູ່ໃນເຄື່ອງນີ້ເທົ່ານັ້ນ.</p>${s.slice().sort((a, b) => R(a) - R(b)).map(x => `<button class="lrow" data-act="demoAs" data-code="${esc(x.code)}"><span class="grow"><b>${esc(x.name)}</b><br><span class="muted">${esc(x.pos)} · ${esc(x.branch)}</span></span>${x.role ? chip(x.role === 'HR' ? 'HR' : 'ຜອ.', 'lime') : ''}${chip(esc(x.code), 'grey')}</button>`).join('')}</div>`;
+    }
+    return h + '</div>';
+  }
+  const vPin = () => `${back('home')}<h1>ປ່ຽນ PIN</h1><form class="card" data-submit="pin" style="max-width:520px">${[['po', 'PIN ເກົ່າ', 'current-password'], ['n1', 'PIN ໃໝ່ (4–6 ຕົວເລກ)', 'new-password'], ['n2', 'ໃສ່ PIN ໃໝ່ອີກເທື່ອ', 'new-password']].map(x => inp(x[0], x[1], '', `type="password" inputmode="numeric" maxlength="6" autocomplete="${x[2]}" required`)).join('')}<button class="btn pri block">ບັນທຶກ PIN</button></form>`;
+  const vGuide = () => `<h1>ວິທີໃຊ້</h1>${GUIDE.map(g => `<section class="card"><h2>${esc(g.t)}</h2><ol class="guide">${g.i.map(x => `<li><span class="snum">${x[0]}</span><span class="grow">${esc(x[1])}</span></li>`).join('')}</ol></section>`).join('')}`;
+
+  // ---------- ໜ້າຫຼັກ ----------
+  function person(c, href, right) { const s = P(c) || { name: c }; return `<a class="pcard" href="#${href}"><span class="avatar" aria-hidden="true">${esc(ini(s.name))}</span><span class="grow"><b>${esc(s.name)}</b><span class="muted small">${esc([s.pos, s.branch].filter(Boolean).join(' · '))}</span></span>${right}${ic('go')}</a>`; }
+  function vHome() {
+    const B = A.B, D = B.duties, fin = d => !['none', 'draft'].includes(st(d.code)), n = D.filter(fin).length, mine = E(B.me.code);
+    let h = `<h1>ສະບາຍດີ ${esc(B.me.name)}</h1>`;
+    if (mine && mine.status === 'sent') h += `<a class="hero" href="#res-${B.me.code}"><span class="hero-ic">${ic('file')}</span><span class="grow"><span class="hero-t">ຜົນປະເມີນຂອງທ່ານອອກແລ້ວ</span><br>ກົດເພື່ອອ່ານ ແລະ ເຊັນຮັບຊາບ</span>${ic('go')}</a>`;
+    if (D.length || (!tabs().length && !mine)) h += `<div class="hero${n === D.length ? ' done' : ''}"><div class="hero-ic">${ic(n === D.length ? 'check' : 'users')}</div><div class="grow"><div class="hero-t">${!D.length ? 'ທ່ານບໍ່ມີຄົນທີ່ຕ້ອງປະເມີນ' : n === D.length ? 'ປະເມີນຄົບແລ້ວ ຂອບໃຈ!' : `ທ່ານຕ້ອງປະເມີນ ${D.length} ຄົນ`}</div>${D.length ? `<div>${open() ? `ສົ່ງແລ້ວ ${n} / ${D.length} ຄົນ` : 'ລໍຖ້າ HR ເປີດຮອບປະເມີນ ຈຶ່ງກອກໄດ້'}</div><div class="hbar"><i style="width:${n / D.length * 100}%"></i></div>` : ''}</div></div>`;
+    if (HR()) h += hrTodo();
+    if (DIR()) {
+      const q = B.evals.filter(e => e.status === 'ack');
+      h += `<h2 class="sec-t">ລໍຖ້າທ່ານຮັບຮອງ (${q.length})</h2>` + (q.length ? `<div class="pc-grid">${q.map(e => person(e.code, 'res-' + e.code, chip(e.score.toFixed(1) + ' · ' + esc(e.grade)))).join('')}</div>` : '<div class="card muted">ຍັງບໍ່ມີຜົນທີ່ລໍຖ້າຮັບຮອງ. ຜົນຈະມາຮອດບ່ອນນີ້ ຫຼັງພະນັກງານເຊັນຮັບຊາບ.</div>');
+    }
+    if (D.length) h += `<h2 class="sec-t">ຄົນທີ່ຂ້ອຍຕ້ອງປະເມີນ</h2><div class="pc-grid">${D.slice().sort((a, b) => fin(a) - fin(b)).map(d => person(d.code, (fin(d) ? 'res-' : 'form-') + d.code, d.conflict ? chip('ແຈ້ງ HR ແລ້ວ', 'warn') : stChip(st(d.code)))).join('')}</div>`;
+    if (B.me.role !== 'DIR') h += `<div class="card"><div class="card-h">${ic('chart')}<h3>ຜົນປະເມີນຂອງຂ້ອຍ</h3>${mine ? stChip(mine.status) : ''}</div>${mine ? `<div class="row"><span class="big grow">${mine.score.toFixed(1)}</span><a class="btn sm" href="#res-${B.me.code}">ເບິ່ງລາຍລະອຽດ ${ic('go')}</a></div>` : '<p class="muted">ຜົນຈະສະແດງຢູ່ນີ້ ເມື່ອຫົວໜ້າຂອງທ່ານສົ່ງຜົນປະເມີນແລ້ວ.</p>'}</div>`;
+    return h;
+  }
+  function counts() {
+    const L = evaluees(), ok = L.filter(s => { const a = asg(s.code); return a.by && a.form; }), by = k => A.B.evals.filter(e => k.includes(e.status) && P(e.code) && P(e.code).active !== '0').length;
+    return { all: L.length, ok: ok.length, conf: A.B.assign.filter(a => a.conflict).length, sent: by(['sent', 'dispute', 'ack', 'approved', 'closed']), disp: by(['dispute']), ack: by(['ack', 'approved', 'closed']), appr: by(['approved']), closed: by(['closed']) };
+  }
+  function hrTodo() {
+    const c = counts(), S = (ok, i, t, sub, href) => `<a class="step${ok ? ' done' : ''}" href="#${href}"><span class="snum">${ok ? ic('check') : i}</span><span class="grow"><b>${t}</b><span class="muted small">${sub}</span></span>${ic('go')}</a>`;
+    let h = '';
+    if (c.disp) h += `<div class="alert bad row"><span class="grow"><b>ຂໍທົບທວນ ${c.disp} ຄົນ</b> — ອ່ານເຫດຜົນ ແລ້ວຕັດສິນ</span><a class="btn sm" href="#hr-progress">ເບິ່ງ</a></div>`;
+    if (c.conf) h += `<div class="alert row"><span class="grow"><b>ແຈ້ງຜົນປະໂຫຍດຂັດກັນ ${c.conf} ຄົນ</b> — ປ່ຽນໃຫ້ຫົວໜ້າຊັ້ນເໜືອປະເມີນ</span><a class="btn sm" href="#hr-map">ປ່ຽນ</a></div>`;
+    if (c.appr) h += `<div class="alert ok row"><span class="grow"><b>ຜອ. ຮັບຮອງແລ້ວ ${c.appr} ຄົນ</b> — ລໍ HR ຮັບເຂົ້າແຟ້ມ</span><a class="btn sm" href="#hr-progress">ເບິ່ງ</a></div>`;
+    return h + `<div class="card"><div class="card-h">${ic('list')}<h2>ຂັ້ນຕອນຂອງ HR</h2></div>
+      ${S(c.ok === c.all, 1, 'ກຳນົດວ່າໃຜປະເມີນໃຜ ແລະ ໃຊ້ຟອມໃດ', `ຄົບແລ້ວ ${c.ok} / ${c.all} ຄົນ`, 'hr-map')}
+      ${S(open(), 2, 'ໃສ່ເລກທີໃບອະນຸມັດ ແລ້ວເປີດຮອບປະເມີນ', open() ? 'ເປີດແລ້ວ · ໃບອະນຸມັດ ' + esc(A.B.set.approvalNo) : 'ຍັງບໍ່ເປີດ — ຜູ້ປະເມີນຍັງກອກບໍ່ໄດ້', 'hr-round')}
+      ${S(c.all && c.sent === c.all, 3, 'ຕິດຕາມໃຫ້ຜູ້ປະເມີນສົ່ງຄົບ', `ສົ່ງແລ້ວ ${c.sent} / ${c.all} ຄົນ`, 'hr-progress')}
+      ${S(c.all && c.closed === c.all, 4, 'ຮັບຜົນທີ່ ຜອ. ຮັບຮອງ ເຂົ້າແຟ້ມ', `ເຂົ້າແຟ້ມແລ້ວ ${c.closed} / ${c.all} ຄົນ`, 'hr-results')}</div>`;
+  }
+
+  // ---------- ຟອມໃຫ້ຄະແນນ ----------
+  const dkey = (c, f) => 'laofe_draft_' + A.B.me.code + '_' + c + '_' + f;
+  function vForm(c) {
+    const d = A.B.duties.find(x => x.code === c), s = P(c), e = E(c);
+    if (!d || !s) return notFound();
+    if (e && e.status !== 'draft') return vRes(c);
+    if (d.conflict) return `${back('home')}<div class="card"><h2>${esc(s.name)}</h2><div class="alert">ທ່ານແຈ້ງວ່າມີຜົນປະໂຫຍດຂັດກັນ: ${esc(d.conflict)}. ລໍຖ້າ HR ປ່ຽນຜູ້ປະເມີນ.</div></div>`;
+    if (!open()) return `${back('home')}<div class="card"><h2>${esc(s.name)}</h2><div class="alert info">HR ຍັງບໍ່ໄດ້ເປີດຮອບປະເມີນ. ຟອມຈະກອກໄດ້ ເມື່ອເປີດຮອບແລ້ວ.</div><a class="btn" href="#blank-${d.form}">ເບິ່ງຟອມ ${esc(F(d.form).name)}</a></div>`;
+    const f = F(d.form), at = e ? e.at : 0; let v = null;
+    try { const x = JSON.parse(lsg(dkey(c, d.form))); if (x && x.at === at) v = x.v; } catch (x) { /* ບໍ່ມີຮ່າງ */ }
+    if (!v) v = e ? JSON.parse(JSON.stringify(e)) : {};
+    A.f = { code: c, form: f, at, v: { ans: v.ans || Array(NQ).fill(null), ev: v.ev || Array.from({ length: NQ }, () => ({ t: '', d: '' })), good: v.good || '', improve: v.improve || '', plan: v.plan || '', start: v.start || s.start || '', from: v.from || A.B.set.from, to: v.to || A.B.set.to, talked: !!v.talked } };
+    const V = A.f.v, ret = e && (e.hist || []).slice(-1)[0]; let q = 0;
+    let h = `${back('home')}<div class="card"><div class="row" style="flex-wrap:nowrap"><div class="avatar lg" aria-hidden="true">${esc(ini(s.name))}</div><div class="grow">${chip('ຟອມ ' + esc(f.name), 'lime')}<h1 style="margin:4px 0 0">${esc(s.name)}</h1><div class="muted">${esc([s.code, s.pos, s.branch].join(' · '))}</div></div></div>
+      ${ret && /ສົ່ງຄືນ/.test(ret.act) ? `<div class="alert bad" style="margin:12px 0 0"><b>ສົ່ງຄືນໃຫ້ແກ້:</b> <span class="pre">${esc(ret.msg)}</span></div>` : ''}
+      <div class="fnote">${ic('target')}<span>ໃຫ້ຄະແນນ <b>1 ຫາ 5</b> ທຸກຂໍ້. ຂໍ້ທີ່ໃຫ້ <b>1, 2 ຫຼື 5</b> ຕ້ອງຂຽນເຫດການຈິງ ພ້ອມວັນທີ.</span></div>
+      <div class="ftiles" id="live"></div>
+      <div class="fgrid three" style="margin-top:14px">${inp('v-start', 'ມື້ເລີ່ມວຽກ', V.start, 'type="date" data-v="start"')}${inp('v-from', 'ໄລຍະປະເມີນ ແຕ່', V.from, 'type="date" data-v="from"')}${inp('v-to', 'ຫາ', V.to, 'type="date" data-v="to"')}</div>
+      <button class="link" data-act="conflict">ເປັນຍາດພີ່ນ້ອງ ຫຼື ມີຜົນປະໂຫຍດຂັດກັນ? ແຈ້ງ HR</button></div>`;
+    h += f.secs.map((x, si) => `<section class="card fsec" data-sec="${si}"><div class="fsec-h"><span class="snum">${si + 1}</span><h2 class="grow">${esc(x.t)}</h2><span class="sprog"></span></div>
+      ${si === 4 ? `<div class="fnote" style="margin-bottom:8px">${ic('warn')}<span>ຫ້າມຫັກຄະແນນ ຍ້ອນການລາພັກຕາມກົດໝາຍ ຫຼື ຍ້ອນບໍ່ໄດ້ເຮັດວຽກລ່ວງເວລາ.</span></div>` : ''}
+      ${x.q.map((t, qi) => { const i = q++; return `<div class="qrow" data-i="${i}"><div class="qt"><span class="qn">${si + 1}.${qi + 1}</span><span class="qtx">${esc(t)}</span></div>
+        <div class="rate" role="group" aria-label="ຄະແນນຂໍ້ ${si + 1}.${qi + 1}">${LEVELS.map(l => `<button type="button" data-act="rate" data-i="${i}" data-n="${l[0]}"><b>${l[0]}</b><small>${l[1]}</small></button>`).join('')}</div>
+        <div class="evb"><textarea class="in e" rows="1" maxlength="500" data-e="${i}" aria-label="ຫຼັກຖານຂໍ້ ${si + 1}.${qi + 1}">${esc(V.ev[i].t)}</textarea><label class="evd">ວັນທີເກີດເຫດ <input class="in e" type="date" max="${today()}" data-ed="${i}" value="${esc(V.ev[i].d)}"></label></div></div>`; }).join('')}</section>`).join('');
+    h += `<section class="card"><div class="fsec-h" style="margin-bottom:12px"><span class="snum">${ic('file')}</span><h2 class="grow">ຄຳເຫັນ ແລະ ແຜນພັດທະນາ ປີ 2027</h2></div>${[['good', 'ຈຸດເດັ່ນ'], ['improve', 'ຈຸດທີ່ຕ້ອງປັບປຸງ ແລະ ການຊ່ວຍເຫຼືອຈາກຫົວໜ້າ'], ['plan', 'ການຝຶກ ແລະ ເປົ້າໝາຍ ປີ 2027 (ຕ້ອງຂຽນ)']].map(x => `<label class="f"><span>${x[1]}</span><textarea class="in" id="v-${x[0]}" data-v="${x[0]}" maxlength="1500">${esc(V[x[0]])}</textarea></label>`).join('')}
+      <label class="check"><input type="checkbox" id="v-talked" data-v="talked" ${V.talked ? 'checked' : ''}><span>ຂ້ອຍໄດ້ລົມຜົນນີ້ກັບພະນັກງານ ແບບຕົວຕໍ່ຕົວແລ້ວ</span></label></section>
+      <div class="fbar"><div class="grow"><div class="t" id="fmsg"></div><div class="pbar"><i id="fpb"></i></div></div><button class="btn sm" data-act="saveDraft">ບັນທຶກຮ່າງ</button><button class="btn pri" id="fsub" data-act="submitForm">${ic('send')} ສົ່ງຜົນ</button></div>`;
+    A.after = live; return h;
+  }
+  function live() {
+    const f = A.f; if (!f || !$('#live')) return;
+    const V = f.v, r = scoreOf(V.ans), m = evMissing(V.ans, V.ev), g = r.score == null ? null : gradeOf(r.score);
+    $('#live').innerHTML = [['ໃຫ້ຄະແນນແລ້ວ', r.n, '/ 20 ຂໍ້'], ['ສະເລ່ຍ', r.avg == null ? '—' : r.avg.toFixed(2), '/ 5'], ['ຄະແນນເຕັມ 100', r.score == null || m.length ? '—' : r.score.toFixed(1), ''], ['ລະດັບຜົນ', r.score == null ? '—' : m.length ? '<span>ຕື່ມຫຼັກຖານກ່ອນ</span>' : g[1], '']].map(x => `<div class="ftile"><small>${x[0]}</small><b>${x[1]} <span>${x[2]}</span></b></div>`).join('');
+    $$('.qrow[data-i]').forEach(el => {
+      const i = +el.dataset.i, v = V.ans[i], need = needEv(v), bad = m.includes(i), b = $('.evb', el);
+      $$('.rate button', el).forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.n === v)));
+      el.classList.toggle('ans', !!v && !bad); if (v && !bad) el.classList.remove('miss', 'noev'); else if (v) el.classList.add('noev');
+      b.classList.toggle('need', bad); b.classList.toggle('show', need || !!V.ev[i].t); $('textarea', b).placeholder = need ? 'ຕ້ອງຂຽນ: ເຫດການຈິງທີ່ເກີດຂຶ້ນ' : 'ຫຼັກຖານ / ເຫດການ (ບໍ່ບັງຄັບ)';
+    });
+    $$('.fsec').forEach(x => { const a = $$('.qrow', x), k = a.filter(y => y.classList.contains('ans')).length, p = $('.sprog', x); p.textContent = k + '/' + a.length; p.classList.toggle('full', k === a.length); });
+    const L = []; if (r.n < NQ) L.push('ຍັງເຫຼືອ ' + (NQ - r.n) + ' ຂໍ້'); if (m.length) L.push('ຂາດຫຼັກຖານ ' + m.length + ' ຂໍ້'); if (!L.length && !V.plan.trim()) L.push('ຂຽນແຜນປີ 2027'); if (!L.length && !V.talked) L.push('ຕິກຢືນຢັນວ່າລົມຜົນແລ້ວ');
+    $('#fmsg').textContent = L.length ? L.join(' · ') : 'ຄົບແລ້ວ! ກົດ "ສົ່ງຜົນ" ໄດ້ເລີຍ'; $('#fpb').style.width = r.n / NQ * 100 + '%'; $('#fsub').classList.toggle('ready', !L.length); f.todo = L;
+  }
+  const keep = () => { if (A.f) lss(dkey(A.f.code, A.f.form.id), JSON.stringify({ at: A.f.at, v: A.f.v })); };
+
+  // ---------- ຜົນ ----------
+  const secAvg = e => { let i = 0; return F(e.form).secs.map(s => { const a = e.ans.slice(i, i += s.q.length); return a.reduce((x, y) => x + y, 0) / a.length; }); };
+  const SHORT = ['ຄວາມຮູ້ວຽກ', 'ຄຸນນະພາບ', 'ວ່ອງໄວ', 'ສື່ສານ-ທີມ', 'ວິໄນ', 'ທັດສະນະ'];
+  function radar(e) {
+    const a = secAvg(e), n = 7, R = 105, cx = 220, cy = 158, pt = (i, r) => { const t = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Math.cos(t) * r, cy + Math.sin(t) * r]; }, poly = f => a.map((_, i) => pt(i, f(i)).map(x => x.toFixed(1)).join()).join(' ');
+    const nms = SHORT.concat(/^(captain|manager)$/.test(e.form) ? 'ຜູ້ນຳ' : 'ຮັບຜິດຊອບ');
+    return `<div class="radar"><svg viewBox="0 0 440 310" role="img" aria-label="ຄະແນນສະເລ່ຍແຕ່ລະໝວດ: ${nms.map((x, i) => x + ' ' + a[i].toFixed(1)).join(', ')}">${[1, 2, 3, 4, 5].map(k => `<polygon class="rg${k === 5 ? ' o' : ''}" points="${poly(() => R * k / 5)}"/>`).join('')}${a.map((_, i) => { const p = pt(i, R); return `<line class="rs" x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}"/>`; }).join('')}<polygon class="rd" points="${poly(i => R * a[i] / 5)}"/>${a.map((x, i) => { const p = pt(i, R + 16), an = Math.abs(p[0] - cx) < 12 ? 'middle' : p[0] > cx ? 'start' : 'end'; return `<text class="rl" x="${p[0].toFixed(1)}" y="${(p[1] + (i ? 5 : 0)).toFixed(1)}" text-anchor="${an}">${nms[i]} <tspan class="rv">${x.toFixed(1)}</tspan></text>`; }).join('')}</svg></div>`;
+  }
+  function vRes(c) {
+    const e = E(c), own = c === A.B.me.code, to = own || !tabs().length ? 'home' : 'hr-results';
+    if (!e || e.status === 'draft') return own ? `<h1>ຜົນຂອງຂ້ອຍ</h1><div class="card"><p class="muted">ຍັງບໍ່ມີຜົນປະເມີນ. ຜົນຈະສະແດງຢູ່ນີ້ ເມື່ອຫົວໜ້າຂອງທ່ານສົ່ງຜົນແລ້ວ.</p></div>` : e ? `${back(to)}<div class="card"><h2>${esc(nm(c))}</h2><p>${stChip('draft')} ${esc(nm(e.by))} ໃຫ້ຄະແນນແລ້ວ ${e.n || 0}/20 ຂໍ້. ເຫັນຄະແນນໄດ້ ເມື່ອສົ່ງຜົນແລ້ວ.</p></div>` : notFound();
+    const s = P(c) || { name: c, code: c, pos: '', branch: '' }, f = F(e.form), g = gradeOf(e.score), dl = Number(e.sentAt) + DISPUTE_DAYS * DAY, inT = A.B.now <= dl, left = Math.max(0, Math.ceil((dl - A.B.now) / DAY));
+    const ix = { sent: 1, dispute: 1, ack: 2, approved: 3, closed: 4 }[e.status], adm = (HR() || DIR()) && !own; let q = 0;
+    let act = '';
+    const b = (to, t, k) => `<button class="btn ${k || ''}" data-act="step" data-to="${to}" data-code="${esc(c)}">${t}</button>`;
+    if (own && ['sent', 'ack', 'approved'].includes(e.status) && !e.upheld && (e.status === 'sent' || inT)) act = `<div class="card" style="border:2px solid var(--accent)"><h2>${e.status === 'sent' ? 'ເຊັນຮັບຊາບຜົນຂອງທ່ານ' : 'ປ່ຽນໃຈ ຢາກຂໍທົບທວນ?'}</h2><p class="muted">ການເຊັນ ໝາຍເຖິງຮັບຊາບຜົນ. ຖ້າບໍ່ເຫັນດີ ຂໍທົບທວນໄດ້ພາຍໃນ 15 ວັນ${inT ? ` (ຍັງເຫຼືອ ${left} ວັນ, ຮອດ ${tstr(dl)})` : ' — ກາຍກຳນົດແລ້ວ'}.</p>${e.status === 'sent' ? '<label class="f"><span>ຄຳເຫັນຂອງພະນັກງານ (ບໍ່ບັງຄັບ)</span><textarea class="in" id="ack-msg" maxlength="1000"></textarea></label>' : ''}<div class="btns">${e.status === 'sent' ? b('agree', ic('check') + ' ຮັບຊາບ ແລະ ເຫັນດີ', 'pri grow') : ''}${inT ? b('dispute', 'ຮັບຊາບ ແຕ່ບໍ່ເຫັນດີ — ຂໍທົບທວນ', 'bad grow') : ''}</div></div>`;
+    if (adm) {
+      let x = '';
+      if (e.status === 'dispute') x += b('uphold', 'ຢືນຢັນຜົນເດີມ', 'pri');
+      if (e.status === 'sent' && !inT) x += b('forward', 'ພະນັກງານບໍ່ເຊັນ — ສົ່ງຕໍ່ ຜອ.', 'pri');
+      if (e.status === 'ack' && DIR()) x += b('approve', ic('check') + ' ຮັບຮອງຜົນ', 'pri');
+      if (e.status === 'approved') x += b('close', ic('check') + ' ຮັບເຂົ້າແຟ້ມ', 'pri');
+      x += b('reopen', 'ສົ່ງຄືນໃຫ້ແກ້', 'bad');
+      act = `<div class="card" style="border:2px solid var(--accent)"><h2>${e.status === 'dispute' ? 'ພະນັກງານຂໍທົບທວນ' : e.status === 'closed' ? 'ເຂົ້າແຟ້ມແລ້ວ' : 'ຂັ້ນຕອນຕໍ່ໄປ'}</h2>${e.status === 'dispute' ? `<div class="alert bad pre">${esc(e.ack.msg)}</div>` : ''}<div class="btns" style="margin-top:0">${x}</div></div>`;
+    }
+    const cm = (t, v) => (v ? `<h3 style="margin-top:10px">${t}</h3><p class="pre">${esc(v)}</p>` : '');
+    return `${own && !tabs().length ? '' : back(to)}<div class="card"><div class="row"><div class="avatar lg" aria-hidden="true">${esc(ini(s.name))}</div><div class="grow" style="flex-basis:210px"><h1 style="margin:0">${esc(s.name)}</h1><div class="muted">${esc([s.code, s.pos, s.branch].filter(Boolean).join(' · '))}</div><div class="muted">ຟອມ ${esc(f.name)} · ຜູ້ປະເມີນ ${esc(nm(e.by))}</div></div><a class="btn sm" href="#print-${esc(c)}">${ic('print')} ພິມຟອມ</a></div>
+      <div class="track5">${['ສົ່ງຜົນ', e.status === 'dispute' ? 'ຂໍທົບທວນ' : 'ພະນັກງານເຊັນ', 'ຜອ. ຮັບຮອງ', 'HR ເຂົ້າແຟ້ມ'].map((t, i) => `<div class="${i < ix ? 'd' : i === ix ? 'c' : ''}">${t}</div>`).join('')}</div></div>${act}
+      <div class="res"><div class="card"><div class="muted">ຄະແນນເຕັມ 100</div><div class="big">${e.score.toFixed(1)}</div><p style="margin:8px 0 12px"><span class="gradeb ${g[3]}">${g[1]}</span></p><p class="muted">ສະເລ່ຍ ${e.avg.toFixed(2)} × 15 + 25 = ${e.score.toFixed(1)}</p><p class="muted">ໄລຍະປະເມີນ ${dstr(e.from)} – ${dstr(e.to)}<br>ວັນທີປະເມີນ ${tstr(e.sentAt)}</p></div>${radar(e)}</div>
+      <div class="card"><div class="card-h">${ic('file')}<h2>ຄຳເຫັນ ແລະ ແຜນປີ 2027</h2></div>${cm('ຈຸດເດັ່ນ', e.good)}${cm('ຈຸດທີ່ຕ້ອງປັບປຸງ ແລະ ການຊ່ວຍເຫຼືອຈາກຫົວໜ້າ', e.improve)}${cm('ການຝຶກ ແລະ ເປົ້າໝາຍ ປີ 2027', e.plan)}${cm('ຄຳເຫັນຂອງພະນັກງານ', e.ack && e.ack.msg)}</div>
+      ${f.secs.map((x, si) => `<section class="card fsec"><div class="fsec-h" style="margin-bottom:8px"><span class="snum">${si + 1}</span><h2 class="grow">${esc(x.t)}</h2></div>${x.q.map((t, k) => { const i = q++, v = e.ans[i]; return `<div class="item"><span class="sc g${v}">${v}</span><div class="grow"><b class="small">${si + 1}.${k + 1}</b> ${esc(t)}${e.ev[i].t ? `<div class="muted small pre">ຫຼັກຖານ: ${esc(e.ev[i].t)}${e.ev[i].d ? ' (' + dstr(e.ev[i].d) + ')' : ''}</div>` : ''}</div></div>`; }).join('')}</section>`).join('')}
+      <div class="card"><div class="card-h">${ic('clock')}<h2>ປະຫວັດ</h2></div><ul class="tl">${(e.hist || []).map(x => `<li><b>${esc(x.act)}</b><div class="muted small">${tstr(x.at)} · ${esc(nm(x.by))}</div>${x.msg ? `<div class="small pre">${esc(x.msg)}</div>` : ''}</li>`).join('')}</ul></div>`;
+  }
+  // ---------- ພິມ A4 (ຄືຟອມໃນ Excel) ----------
+  function vPrint(f, c) {
+    const e = c && E(c), s = c ? P(c) || {} : {}, D = '........................', S = A.B.set; let q = 0;
+    const o = (l, v) => l + ': <b>' + (v ? esc(v) : D) + '</b>', sg = (t, n, d) => `<td>${t}<br><br><br>ຊື່: ${n ? esc(n) : D} &nbsp; ວັນທີ: ${d || '....../....../............'}</td>`, box = x => (x ? '☑' : '☐');
+    return `<div class="row np">${back(c ? 'res-' + c : HR() ? 'hr-forms' : 'home')}<button class="btn pri sm" data-act="print" style="margin-bottom:12px">${ic('print')} ພິມ A4</button></div><div class="paper"><h1>ຟອມປະເມີນ KPI ພະນັກງານ ປີ 2026 · ${esc(f.name)}</h1><div style="text-align:center">EMPLOYEE EVALUATION FORM · ສະບັບໄລຍະຂ້າມຜ່ານ ໃຊ້ສະເພາະປີ 2026 · ໃບອະນຸມັດ ເລກທີ ${esc(S.approvalNo) || '................'} ລົງວັນທີ ${dstr(S.approvalDate) || '....../....../............'}</div>
+      <table><tr><td class="h" colspan="2">I. ຂໍ້ມູນທົ່ວໄປ</td></tr><tr><td>${o('ຊື່ ແລະ ນາມສະກຸນ', s.name)}</td><td>${o('ຕຳແໜ່ງ', s.pos || f.pos)}</td></tr><tr><td>${o('ມື້ເລີ່ມວຽກ', e ? dstr(e.start) : '')}</td><td>${o('ສາຂາ', s.branch)}</td></tr><tr><td>${o('ໄລຍະປະເມີນ', e ? dstr(e.from) + ' ຫາ ' + dstr(e.to) : '')}</td><td>${o('ວັນທີປະເມີນ', e ? tstr(e.sentAt) : '')}</td></tr><tr><td>${o('ຜູ້ປະເມີນ', e ? nm(e.by) : '')} (ຄື ${esc(f.by)})</td><td>${o('ຜູ້ອຳນວຍການ', S.director)}</td></tr></table>
+      <table><tr><td class="h" colspan="2">II. ລະດັບຄະແນນ ແລະ ຄວາມໝາຍ</td><td class="h c">ເຕັມ 100</td><td class="h">ລະດັບຜົນ</td></tr>${LEVELS.map((l, i) => `<tr><td class="c">${l[0]}</td><td>${l[1]} — ${l[2]}${l[3] ? ' (ຕ້ອງມີຫຼັກຖານ)' : ''}</td><td class="c">${l[0] * 15 + 25}</td><td>${GRADES[i][1]} ${GRADES[i][2]}</td></tr>`).join('')}</table>
+      <table><thead><tr><td class="h" colspan="4">III. ຟອມປະເມີນ — ໃຫ້ຄະແນນ 1 ຫາ 5 ທຸກຂໍ້. ຂໍ້ທີ່ໃຫ້ 1, 2 ຫຼື 5 ຕ້ອງຂຽນເຫດການຈິງ ພ້ອມວັນທີ</td></tr><tr><th>ລຳດັບ</th><th>ເນື້ອໃນ</th><th class="c">ຄະແນນ</th><th style="width:28%">ຫຼັກຖານ / ເຫດການ ພ້ອມວັນທີ</th></tr></thead>${f.secs.map((x, si) => `<tr><th colspan="4">${si + 1}. ${esc(x.t)}</th></tr>` + x.q.map((t, k) => { const i = q++; return `<tr><td class="c">${si + 1}.${k + 1}</td><td>${esc(t)}</td><td class="c"><b>${e ? e.ans[i] : ''}</b></td><td>${e && e.ev[i].t ? esc(e.ev[i].t) + (e.ev[i].d ? ' — ' + dstr(e.ev[i].d) : '') : ''}</td></tr>`; }).join('')).join('')}</table>
+      <table class="kp"><tr><td class="h" colspan="2">IV. ຜົນການປະເມີນ</td></tr><tr><td>ຄະແນນສະເລ່ຍ (ເຕັມ 5)</td><td class="c"><b>${e ? e.avg.toFixed(2) : ''}</b></td></tr><tr><td>ຄະແນນເຕັມ 100 = ຄະແນນສະເລ່ຍ × 15 + 25</td><td class="c"><b>${e ? e.score.toFixed(1) : ''}</b></td></tr><tr><td>ລະດັບຜົນປະເມີນ</td><td class="c"><b>${e ? e.grade : ''}</b></td></tr></table>
+      <table><tr><td class="h">V. ຄຳເຫັນ ແລະ ແຜນພັດທະນາ ປີ 2027</td></tr>${[['ຈຸດເດັ່ນ', e && e.good], ['ຈຸດທີ່ຕ້ອງປັບປຸງ ແລະ ການຊ່ວຍເຫຼືອຈາກຫົວໜ້າ', e && e.improve], ['ການຝຶກ ແລະ ເປົ້າໝາຍ ປີ 2027', e && e.plan], ['ຄຳເຫັນຂອງພະນັກງານ', e && e.ack && e.ack.msg]].map(x => `<tr><td class="pre" style="${e ? '' : 'height:52px'}">${x[0]}: ${esc(x[1] || '')}</td></tr>`).join('')}</table>
+      <table class="sign"><tr><td class="h" colspan="2" style="height:auto">VI. ການຮັບຊາບ ແລະ ລາຍເຊັນ</td></tr><tr><td colspan="2" style="height:auto">ພະນັກງານ: ${box(e && e.ack && e.ack.agree === true)} ຮັບຊາບ ແລະ ເຫັນດີກັບຜົນ &nbsp; ${box(e && e.ack && e.ack.agree === false)} ຮັບຊາບ ແຕ່ບໍ່ເຫັນດີ ແລະ ຂໍທົບທວນ<br>ການເຊັນ ໝາຍເຖິງຮັບຊາບຜົນ. ຜູ້ບໍ່ເຫັນດີ ຂໍທົບທວນຕໍ່ ຜອ.ບຸກຄະລາກອນ ໄດ້ ພາຍໃນ 15 ວັນ.</td></tr><tr>${sg('ຜູ້ປະເມີນ (ຫົວໜ້າໂດຍກົງ)', e && nm(e.by), e && tstr(e.sentAt))}${sg('ພະນັກງານ (ຮັບຊາບ)', s.name, e && e.ack && e.ack.agree != null ? tstr(e.ack.at) : '')}</tr><tr>${sg('ຜູ້ອຳນວຍການ', e && e.appr ? nm(e.appr.by) : S.director, e && e.appr ? tstr(e.appr.at) : '')}${sg('ພະແນກ ບຸກຄະລາກອນ & ຝຶກ', e && e.closed ? nm(e.closed.by) : '', e && e.closed ? tstr(e.closed.at) : '')}</tr></table></div>`;
+  }
+
+  // ---------- HR ----------
+  const hh = (t, sub) => `<a class="back hr-back np" href="#${HR() ? 'hr' : 'home'}">${ic('back')} ${HR() ? 'ຈັດການ' : 'ໜ້າຫຼັກ'}</a><h1>${t}</h1>${sub ? `<p class="muted">${sub}</p>` : ''}`;
+  function vHub() {
+    const c = counts(), n = { 'hr-assign': 'ເລືອກຫຼາຍຄົນພ້ອມກັນ', 'hr-map': `ຄົບ ${c.ok} / ${c.all} ຄົນ`, 'hr-progress': `ສົ່ງແລ້ວ ${c.sent} / ${c.all}`, 'hr-results': 'ລາຍຄົນ · ດາວໂຫຼດ', 'hr-round': open() ? 'ເປີດປະເມີນ' : 'ຍັງບໍ່ເປີດ', 'hr-staff': A.B.staff.filter(s => s.active !== '0').length + ' ຄົນ', 'hr-forms': 'ເບິ່ງ ແລະ ພິມຟອມເປົ່າ', 'hr-log': 'ໃຜແກ້ຫຍັງ ເມື່ອໃດ' };
+    return `<h1>ຈັດການ</h1>` + tabs().map(([g, l]) => `<h2 class="hub-g">${g}</h2><div class="hub">${l.map(x => `<a class="tile${(x[0] === 'hr-map' && c.ok < c.all) || (x[0] === 'hr-round' && !open()) ? ' warn' : ''}" href="#${x[0]}"><span class="tic">${ic(x[1])}</span><b>${x[2]}</b><span class="muted small">${n[x[0]]}</span></a>`).join('')}</div>`).join('');
+  }
+  const branches = () => [...new Set(evaluees().map(s => s.branch))], depts = () => [...new Set(evaluees().filter(s => !A.br || s.branch === A.br).map(s => s.dept))].sort();
+  const hit = (s, q) => !q || [s.name, s.nick, s.nameEn, s.code, s.pos, s.dept].join(' ').toLowerCase().includes(q.trim().toLowerCase());
+  function filters(only) { return `<div class="row" style="margin-bottom:12px"><input class="in grow" id="flt-q" style="flex-basis:220px" placeholder="ຄົ້ນຫາຊື່ / ລະຫັດ / ຕຳແໜ່ງ" aria-label="ຄົ້ນຫາ" value="${esc(A.q)}"><select class="in" id="flt-br" aria-label="ສາຂາ" style="width:auto"><option value="">ທຸກສາຂາ</option>${branches().map(b => `<option ${b === A.br ? 'selected' : ''}>${esc(b)}</option>`).join('')}</select><select class="in" id="flt-dp" aria-label="ພະແນກ" style="width:auto;max-width:100%"><option value="">ທຸກພະແນກ</option>${depts().map(b => `<option ${b === A.dp ? 'selected' : ''}>${esc(b)}</option>`).join('')}</select>${only ? `<label class="check"><input type="checkbox" id="flt-only" ${A.only ? 'checked' : ''}> ${only}</label>` : ''}</div>`; }
+  const flt = L => L.filter(s => (!A.br || s.branch === A.br) && (!A.dp || s.dept === A.dp) && hit(s, A.q));
+  const cand = () => A.B.staff.filter(s => s.active !== '0'), rk = s => (s.role === 'DIR' ? 0 : /ຜູ້ຈັດການ|ປະຕິບັດການ/.test(s.pos) ? 1 : /ກັບຕັນ/.test(s.pos) ? 2 : /^ຫົວໜ້າ/.test(s.pos) ? 3 : 9);
+
+  // ມອບໝາຍ: 1 ຜູ້ປະເມີນ → ຫຼາຍຄົນ → ຟອມ
+  function vAssign() {
+    const W = A.W || (A.W = { by: '', emps: [], form: '', q1: '', q2: '' }), all = cand().slice().sort((a, b) => rk(a) - rk(b)), ev = evaluees().filter(s => s.code !== W.by);
+    const stp = (n, t, c) => `<div class="card-h"><span class="snum">${n}</span><h2>${t}</h2>${c}</div>`, lock = c => !['none', 'draft'].includes(st(c));
+    const grp = [...new Set(ev.map(s => s.branch + '|' + s.dept))];
+    return hh('ມອບໝາຍ', 'ເລືອກຜູ້ປະເມີນ 1 ຄົນ, ຕິກຄົນທີ່ຈະຖືກປະເມີນ, ແລ້ວເລືອກຟອມຈາກຊີດໃນໄຟລ໌ Excel.') + `
+      <section class="card">${stp(1, 'ໃຜເປັນຄົນປະເມີນ', W.by ? chip(esc(nm(W.by))) : '')}<input class="in" id="w-q1" placeholder="ຄົ້ນຫາຜູ້ປະເມີນ" aria-label="ຄົ້ນຫາຜູ້ປະເມີນ" value="${esc(W.q1)}" style="margin-bottom:8px"><div class="asglist" id="w-l1">${all.map(s => `<label class="check" ${hit(s, W.q1) ? '' : 'hidden'}><input type="radio" name="w-by" value="${esc(s.code)}" ${W.by === s.code ? 'checked' : ''}><span class="grow">${esc(s.name)} <span class="muted small">${esc(s.pos)} · ${esc(s.branch)}</span></span></label>`).join('')}</div></section>
+      <section class="card">${stp(2, 'ປະເມີນໃຜ', chip(W.emps.length + ' ຄົນ', W.emps.length ? '' : 'grey'))}<div class="chips">${grp.map(g => { const [b, d] = g.split('|'), L = ev.filter(s => s.branch === b && s.dept === d && !lock(s.code)), on = L.length && L.every(s => W.emps.includes(s.code)); return L.length ? `<button class="chip-btn ${on ? 'on' : ''}" data-act="wGroup" data-g="${esc(g)}">${esc(b)} · ${esc(d)} (${L.length})</button>` : ''; }).join('')}</div><input class="in" id="w-q2" placeholder="ຄົ້ນຫາຜູ້ຖືກປະເມີນ" aria-label="ຄົ້ນຫາຜູ້ຖືກປະເມີນ" value="${esc(W.q2)}" style="margin-bottom:8px"><div class="asglist" id="w-l2">${ev.map(s => { const a = asg(s.code); return `<label class="check" ${hit(s, W.q2) ? '' : 'hidden'}><input type="checkbox" name="w-emp" value="${esc(s.code)}" ${W.emps.includes(s.code) ? 'checked' : ''} ${lock(s.code) ? 'disabled' : ''}><span class="grow">${esc(s.name)} <span class="muted small">${esc(s.pos)} · ${esc(s.branch)}</span></span>${lock(s.code) ? chip('ສົ່ງຜົນແລ້ວ', 'ok') : a.by ? chip((W.emps.includes(s.code) && W.by && a.by !== W.by ? 'ຈະແທນ ' : 'ປະເມີນໂດຍ ') + esc(nm(a.by)), 'grey') : ''}</label>`; }).join('')}</div></section>
+      <section class="card">${stp(3, 'ໃຊ້ຟອມໃດ', '')}<div class="asglist" style="max-height:none"><label class="check"><input type="radio" name="w-form" value="auto" ${W.form === 'auto' ? 'checked' : ''}><span class="grow"><b>ຟອມທີ່ແນະນຳຂອງແຕ່ລະຄົນ</b> <span class="muted small">ເລືອກຕາມຕຳແໜ່ງ ແລະ ພະແນກ</span></span></label>${FORMS.map(f => `<label class="check"><input type="radio" name="w-form" value="${f.id}" ${W.form === f.id ? 'checked' : ''}><span class="grow">${esc(f.name)} <span class="muted small">ຜູ້ປະເມີນ: ${esc(f.by)}</span></span></label>`).join('')}</div></section>
+      <div class="fbar"><div class="grow t">${W.by ? esc(nm(W.by)) : 'ຍັງບໍ່ເລືອກຜູ້ປະເມີນ'} → <b>${W.emps.length} ຄົນ</b> · ${W.form === 'auto' ? 'ຟອມແນະນຳ' : W.form ? esc(F(W.form).name) : 'ຍັງບໍ່ເລືອກຟອມ'}</div><button class="btn pri" data-act="wSave" ${W.by && W.emps.length && W.form ? '' : 'disabled'}>${ic('check')} ບັນທຶກ</button></div>`;
+  }
+  // ໃຜປະເມີນໃຜ: ຕາຕະລາງແກ້ທຸກຄົນ
+  function vMap() {
+    const M = A.map || (A.map = {}), val = s => Object.assign({}, asg(s.code), M[s.code]), full = s => { const v = val(s); return v.by && v.form; };
+    let L = flt(evaluees()); if (A.only) L = L.filter(s => !full(s) || M[s.code] || asg(s.code).conflict);
+    const nC = Object.keys(M).length, c = cand().slice().sort((a, b) => rk(a) - rk(b)), left = evaluees().filter(s => !full(s)).length;
+    const opt = (s, v) => { const o = x => `<option value="${esc(x.code)}" ${v.by === x.code ? 'selected' : ''}>${esc(x.name)} — ${esc(x.pos)}</option>`, h = c.filter(x => x.code !== s.code); return `<option value="">— ເລືອກຜູ້ປະເມີນ —</option><optgroup label="ຫົວໜ້າ">${h.filter(x => rk(x) < 9).map(o).join('')}</optgroup><optgroup label="ຄົນອື່ນ">${h.filter(x => rk(x) === 9).map(o).join('')}</optgroup>`; };
+    return hh('ໃຜປະເມີນໃຜ', 'HR ກຳນົດຜູ້ປະເມີນ ແລະ ຟອມຂອງແຕ່ລະຄົນ. ຊື່ຟອມແມ່ນຊື່ຊີດໃນໄຟລ໌ Excel.') + `
+      <div class="card"><div class="row"><div class="grow" style="flex-basis:240px"><b>ໃຫ້ລະບົບຊ່ວຍຕື່ມຊ່ອງທີ່ຍັງຫວ່າງ</b><div class="muted small">ຕາມຜູ້ປະເມີນທີ່ຂຽນໄວ້ໃນຫົວຟອມ. ຊ່ອງທີ່ບໍ່ແນ່ນອນ ຈະປະຫວ່າງໄວ້ໃຫ້ HR ເລືອກ. ຍັງບໍ່ບັນທຶກ ຈົນກວ່າທ່ານກົດ.</div></div><button class="btn sm" data-act="mapFill">${ic('wand')} ຕື່ມໃຫ້</button></div></div>
+      ${filters('ສະເພາະທີ່ຍັງບໍ່ຄົບ')}<div class="card"><table class="tbl stack maprow"><thead><tr><th style="width:34%">ຜູ້ຖືກປະເມີນ</th><th>ຜູ້ປະເມີນ</th><th style="width:26%">ຟອມ</th></tr></thead><tbody>${L.map(s => {
+        const v = val(s), x = st(s.code), lk = !['none', 'draft'].includes(x), sf = suggestForm(s), sg = !v.by && v.form ? suggestBy(s, v.form, A.B.staff) : {}, cf = asg(s.code).conflict && !(M[s.code] && M[s.code].by !== asg(s.code).by);
+        return `<tr><td class="t"><b>${esc(s.name)}</b> ${M[s.code] ? chip('ຍັງບໍ່ບັນທຶກ', 'warn') : ''}<div class="muted small">${esc(s.code)} · ${esc(s.pos)} · ${esc(s.dept)} · ${esc(s.branch)}</div>${cf ? `<div class="small" style="color:var(--bad)">ແຈ້ງຂັດກັນ: ${esc(asg(s.code).conflict)}</div>` : ''}${/ຄົວ/.test(s.pos) && s.dept === 'ບາ' ? '<div class="small" style="color:var(--warn)">ຕຳແໜ່ງຄົວ ແຕ່ພະແນກບາ — ກວດຟອມ</div>' : ''}</td>
+          <td data-l="ຜູ້ປະເມີນ">${lk ? esc(nm(v.by)) + ' ' + stChip(x) : `<div class="grow"><select class="in ${v.by ? '' : 'warn'}" data-m="by" data-code="${esc(s.code)}" aria-label="ຜູ້ປະເມີນຂອງ ${esc(s.name)}">${opt(s, v)}</select>${sg.why ? `<div class="muted small">${sg.why}</div>` : ''}</div>`}</td>
+          <td data-l="ຟອມ">${lk ? esc((F(v.form) || { name: '' }).name) : `<select class="in ${v.form ? '' : 'warn'}" data-m="form" data-code="${esc(s.code)}" aria-label="ຟອມຂອງ ${esc(s.name)}"><option value="">— ເລືອກຟອມ —</option>${FORMS.map(f => `<option value="${f.id}" ${v.form === f.id ? 'selected' : ''}>${esc(f.name)}${f.id === sf ? ' (ແນະນຳ)' : ''}</option>`).join('')}</select>`}</td></tr>`;
+      }).join('')}</tbody></table>${L.length ? '' : '<p class="muted">ບໍ່ມີລາຍການ</p>'}</div>
+      <div class="fbar"><div class="grow t">${nC ? `ແກ້ໄຂ <b>${nC} ຄົນ</b> ຍັງບໍ່ບັນທຶກ` : 'ບໍ່ມີການແກ້ໄຂ'} · ${left ? `ຍັງບໍ່ຄົບ ${left} ຄົນ` : 'ຄົບທຸກຄົນ'}</div>${nC ? '<button class="btn sm" data-act="mapUndo">ຍົກເລີກ</button>' : ''}<button class="btn pri" data-act="mapSave" ${nC ? '' : 'disabled'}>${ic('check')} ບັນທຶກ</button></div>`;
+  }
+  function vProgress() {
+    const L = evaluees(), c = counts(), S = (l, v, t) => `<div class="stat"><div class="l">${l}</div><div class="v">${v}<small> / ${t}</small></div><div class="pbar"><i style="width:${t ? v / t * 100 : 0}%"></i></div></div>`;
+    const by = {}; L.forEach(s => { const a = asg(s.code), e = E(s.code), k = e ? e.by : a.by; if (!k || !(a.form || e)) return; (by[k] = by[k] || []).push(s); });
+    const wait = s => ['none', 'draft'].includes(st(s.code)), sec = (t, k, href) => { const x = A.B.evals.filter(e => e.status === k && P(e.code)); return x.length ? `<h2 class="sec-t">${t} (${x.length})</h2><div class="pc-grid">${x.map(e => person(e.code, 'res-' + e.code, stChip(k))).join('')}</div>` : ''; };
+    return hh('ຕິດຕາມງານຄ້າງ') + `<div class="stats">${S('ກຳນົດຜູ້ປະເມີນແລ້ວ', c.ok, c.all)}${S('ຜູ້ປະເມີນສົ່ງແລ້ວ', c.sent, c.all)}${S('ພະນັກງານເຊັນແລ້ວ', c.ack, c.all)}${S('ເຂົ້າແຟ້ມແລ້ວ', c.closed, c.all)}</div>${sec('ຂໍທົບທວນ — ຕ້ອງຕັດສິນ', 'dispute')}${sec('ຜອ. ຮັບຮອງແລ້ວ — ລໍ HR ເຂົ້າແຟ້ມ', 'approved')}
+      <div class="card"><div class="card-h">${ic('users')}<h2>ຜູ້ປະເມີນ — ສົ່ງແລ້ວ / ທັງໝົດ</h2></div>${Object.keys(by).sort((a, b) => by[b].filter(wait).length - by[a].filter(wait).length).map(k => { const w = by[k].filter(wait); return `<div class="item"><div class="grow"><b>${esc(nm(k))}</b><div class="muted small">${w.length ? 'ຍັງຄ້າງ: ' + w.map(s => esc(s.name)).join(', ') : 'ສົ່ງຄົບແລ້ວ'}</div></div>${chip((by[k].length - w.length) + '/' + by[k].length, w.length ? 'warn' : 'ok')}</div>`; }).join('') || '<p class="muted">ຍັງບໍ່ໄດ້ກຳນົດຜູ້ປະເມີນ. <a href="#hr-map">ໄປກຳນົດ</a></p>'}</div>${sec('ລໍພະນັກງານເຊັນຮັບຊາບ', 'sent')}${sec('ລໍຜູ້ອຳນວຍການຮັບຮອງ', 'ack')}`;
+  }
+  function vResults() {
+    const L = flt(evaluees()), R = L.map(s => ({ s, e: E(s.code) })), dn = R.filter(x => x.e && x.e.status !== 'draft'), cnt = GRADES.map(g => dn.filter(x => x.e.grade === g[1]).length), mx = Math.max(1, ...cnt), av = dn.length ? dn.reduce((a, x) => a + x.e.score, 0) / dn.length : null;
+    return hh('ຜົນປະເມີນ') + `<div class="alert info">ຜົນປະເມີນເປັນຂໍ້ມູນລັບ. ບໍ່ໃຊ້ຜົນນີ້ເປັນເຫດຜົນດຽວ ໃນການບໍ່ຕໍ່ສັນຍາ, ເລີກຈ້າງ ຫຼື ລົງວິໄນ.</div>
+      <div class="card"><div class="card-h">${ic('chart')}<h2>ຈຳນວນຄົນ ຕາມລະດັບ</h2><span class="muted small">ມີຜົນ ${dn.length} / ${L.length} ຄົນ${av == null ? '' : ' · ສະເລ່ຍ ' + av.toFixed(1)}</span></div><div class="vbars">${GRADES.map((g, i) => `<div class="col"><b>${cnt[i]}</b><div class="track"><i class="${g[3]}" style="height:${cnt[i] / mx * 100}%"></i></div><div class="lbl">${g[1]}</div></div>`).join('')}</div></div>${filters()}
+      <div class="card"><div class="card-h"><h2>ລາຍຄົນ</h2><button class="btn sm" data-act="csv">${ic('down')} ດາວໂຫຼດ CSV (ເປີດໃນ Excel)</button></div><table class="tbl stack"><thead><tr><th>ພະນັກງານ</th><th>ຟອມ</th><th>ສະຖານະ</th><th class="n">ຄະແນນ</th><th>ລະດັບ</th></tr></thead><tbody>${R.sort((a, b) => (b.e && b.e.score || 0) - (a.e && a.e.score || 0)).map(({ s, e }) => { const ok = e && e.status !== 'draft', f = F(e ? e.form : asg(s.code).form); return `<tr ${e ? `data-go="res-${esc(s.code)}"` : ''}><td class="t">${e ? `<a href="#res-${esc(s.code)}"><b>${esc(s.name)}</b></a>` : `<b>${esc(s.name)}</b>`}<div class="muted small">${esc(s.pos)} · ${esc(s.branch)}</div></td><td data-l="ຟອມ">${f ? esc(f.name) : '<span class="muted">ຍັງບໍ່ກຳນົດ</span>'}</td><td data-l="ສະຖານະ">${stChip(e ? e.status : 'none')}</td><td class="n" data-l="ຄະແນນ">${ok ? '<b>' + e.score.toFixed(1) + '</b>' : ''}</td><td data-l="ລະດັບ">${ok ? esc(e.grade) : ''}</td></tr>`; }).join('')}</tbody></table></div>`;
+  }
+  function vRound() {
+    const S = A.B.set;
+    return hh('ຮອບປະເມີນ') + `<div class="hero${open() ? ' done' : ''}"><div class="hero-ic">${ic(open() ? 'check' : 'cal')}</div><div class="grow"><div class="hero-t">${esc(S.round)}</div><div>${open() ? 'ເປີດຢູ່ — ຜູ້ປະເມີນກອກ ແລະ ສົ່ງໄດ້' : 'ຍັງບໍ່ເປີດ — ຜູ້ປະເມີນຍັງກອກບໍ່ໄດ້'}</div></div><button class="btn" data-act="toggle">${open() ? 'ປິດຮອບ' : 'ເປີດຮອບປະເມີນ'}</button></div>
+      <form class="card" data-submit="round"><h2>ໃບອະນຸມັດ ແລະ ໄລຍະປະເມີນ</h2><p class="muted">ຜູ້ອຳນວຍການໃຫຍ່ ຕ້ອງອະນຸມັດການໃຊ້ຟອມເປັນລາຍລັກອັກສອນກ່ອນ. ຂໍ້ມູນນີ້ຈະຢູ່ໃນຫົວຟອມທຸກໃບ.</p><div class="fgrid">${inp('r-approvalNo', 'ໃບອະນຸມັດ ເລກທີ', S.approvalNo)}${inp('r-approvalDate', 'ລົງວັນທີ', S.approvalDate, 'type="date"')}${inp('r-from', 'ໄລຍະປະເມີນ ແຕ່', S.from, 'type="date"')}${inp('r-to', 'ຫາ', S.to, 'type="date"')}${inp('r-director', 'ຜູ້ອຳນວຍການ (ຊື່ໃນຟອມ)', S.director)}${inp('r-org', 'ຊື່ໜ່ວຍງານ', S.org)}</div><button class="btn pri">${ic('check')} ບັນທຶກ</button></form>`;
+  }
+  function vStaff() {
+    const L = A.B.staff.filter(s => hit(s, A.q) && (!A.br || s.branch === A.br) && (!A.dp || s.dept === A.dp)), pin = new Set(A.B.pins);
+    return hh('ພະນັກງານ') + `<div class="btns" style="margin:0 0 12px"><a class="btn pri sm" href="#hr-new">${ic('plus')} ເພີ່ມພະນັກງານ</a></div>${filters()}<div class="card"><table class="tbl stack"><thead><tr><th>ຊື່</th><th>ລະຫັດ</th><th>ພະແນກ</th><th>PIN</th></tr></thead><tbody>${L.map(s => `<tr data-go="hr-staff-${esc(s.code)}"><td class="t"><a href="#hr-staff-${esc(s.code)}"><b>${esc(s.name)}</b></a> ${s.role ? chip(s.role === 'HR' ? 'HR' : 'ຜອ.', 'lime') : ''}${s.active === '0' ? chip('ອອກແລ້ວ', 'grey') : ''}<div class="muted small">${esc([s.nick, s.pos].filter(Boolean).join(' · '))}</div></td><td data-l="ລະຫັດ">${esc(s.code)}</td><td data-l="ພະແນກ">${esc(s.dept)} · ${esc(s.branch)}</td><td data-l="PIN">${pin.has(s.code) ? chip('ຕັ້ງແລ້ວ', 'ok') : chip('ຍັງບໍ່ເຂົ້າ', 'grey')}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+  function vStaffEdit(c) {
+    const s = c ? P(c) : { active: '1', branch: branches()[0] }; if (!s) return notFound();
+    const dl = (id, k) => `<datalist id="${id}">${[...new Set(A.B.staff.map(x => x[k]).filter(Boolean))].map(x => `<option>${esc(x)}</option>`).join('')}</datalist>`;
+    return `${back('hr-staff', 'ພະນັກງານ')}<h1>${c ? esc(s.name) : 'ເພີ່ມພະນັກງານ'}</h1><form class="card" data-submit="staff" data-orig="${esc(c || '')}"><div class="fgrid">${inp('s-code', 'ລະຫັດພະນັກງານ', s.code, 'required')}${inp('s-name', 'ຊື່ ແລະ ນາມສະກຸນ', s.name, 'required')}${inp('s-nick', 'ຊື່ຫຼິ້ນ', s.nick)}${inp('s-nameEn', 'ຊື່ພາສາອັງກິດ', s.nameEn)}${inp('s-pos', 'ຕຳແໜ່ງ', s.pos, 'list="dl1" required')}${inp('s-dept', 'ພະແນກ', s.dept, 'list="dl2"')}${inp('s-branch', 'ສາຂາ', s.branch, 'list="dl3" required')}${inp('s-shift', 'ກະ', s.shift)}${inp('s-start', 'ມື້ເລີ່ມວຽກ', s.start, 'type="date"')}<label class="f"><span>ສິດໃນລະບົບ</span><select class="in" id="s-role"><option value="">ພະນັກງານ / ຜູ້ປະເມີນ</option><option value="HR" ${s.role === 'HR' ? 'selected' : ''}>HR — ຈັດການທຸກຢ່າງ</option><option value="DIR" ${s.role === 'DIR' ? 'selected' : ''}>ຜູ້ອຳນວຍການ — ຮັບຮອງຜົນ</option></select></label></div>${dl('dl1', 'pos')}${dl('dl2', 'dept')}${dl('dl3', 'branch')}<label class="check"><input type="checkbox" id="s-active" ${s.active !== '0' ? 'checked' : ''}> ຍັງເຮັດວຽກຢູ່</label><div class="btns"><button class="btn pri">${ic('check')} ບັນທຶກ</button>${c && c !== A.B.me.code ? `<button type="button" class="btn" data-act="pinReset" data-code="${esc(c)}">ລ້າງ PIN (ລືມ PIN)</button>` : ''}</div></form>`;
+  }
+  const vForms = () => hh('ຟອມ 7 ແບບ', 'ມາຈາກ 7 ຊີດໃນໄຟລ໌ Excel. ແຕ່ລະຟອມ ມີ 7 ໝວດ 20 ຂໍ້.') + `<div class="pc-grid">${FORMS.map(f => `<a class="pcard" href="#blank-${f.id}"><span class="tic" style="margin:0">${ic('file')}</span><span class="grow"><b>${esc(f.name)}</b><span class="muted small">ຜູ້ປະເມີນ: ${esc(f.by)}</span></span>${chip(A.B.assign.filter(a => a.form === f.id).length + ' ຄົນ', 'grey')}${ic('go')}</a>`).join('')}</div>`;
+  const vLog = () => hh('ປະຫວັດການແກ້ໄຂ', '60 ລາຍການລ່າສຸດ') + `<div class="card">${A.B.logs.map(l => `<div class="item"><div class="grow"><b>${esc(l.act)}</b> ${l.target ? esc(P(l.target) ? nm(l.target) : l.target) : ''} <span class="muted small">${esc(l.detail)}</span><div class="muted small">${esc(l.who)} · ${esc(l.at)}</div></div></div>`).join('') || '<p class="muted">ຍັງບໍ່ມີ</p>'}</div>`;
+  const notFound = () => `${back('home')}<div class="card"><h2>ບໍ່ພົບໜ້ານີ້</h2><p class="muted">ອາດບໍ່ມີສິດເບິ່ງ ຫຼື ລາຍການຖືກປ່ຽນແລ້ວ.</p></div>`;
+
+  // ---------- render ----------
+  function render(top) {
+    A.after = null; if (!/^form-/.test(A.route)) A.f = null;
+    let h; const r = A.route, sub = k => r.startsWith(k) && r.slice(k.length);
+    if (!A.B) { ['#top', '#nav', '#side'].forEach(q => { $(q).hidden = true; }); document.body.className = ''; h = vLogin(); }
+    else {
+      const hr = { hr: vHub, 'hr-assign': vAssign, 'hr-map': vMap, 'hr-round': vRound, 'hr-staff': vStaff, 'hr-new': () => vStaffEdit(''), 'hr-forms': vForms, 'hr-log': vLog }, both = { 'hr-progress': vProgress, 'hr-results': vResults };
+      if (r === 'pin') h = vPin(); else if (r === 'guide') h = vGuide(); else if (sub('form-')) h = vForm(sub('form-')); else if (sub('res-')) h = vRes(sub('res-'));
+      else if (sub('print-')) { const e = E(sub('print-')); h = e && e.score ? vPrint(F(e.form), e.code) : notFound(); } else if (sub('blank-')) h = F(sub('blank-')) ? vPrint(F(sub('blank-'))) : notFound();
+      else if (HR() && hr[r]) h = hr[r](); else if (tabs().length && both[r]) h = both[r](); else if (HR() && sub('hr-staff-')) h = vStaffEdit(sub('hr-staff-')); else h = r === 'home' ? vHome() : notFound();
+      chrome();
+    }
+    const y = scrollY; $('#app').innerHTML = h; demoBar(); if (A.after) A.after(); scrollTo(0, top ? 0 : y);
+  }
+  function go(r) { A.route = r || 'home'; try { if (location.hash.slice(1) !== A.route) history.pushState(null, '', '#' + A.route); } catch (e) { /* sandbox */ } render(true); }
+  async function leave() { return !(A.map && Object.keys(A.map).length && A.route === 'hr-map') || await ask('ຍັງບໍ່ໄດ້ບັນທຶກ', 'ການແກ້ໄຂໃນ "ໃຜປະເມີນໃຜ" ຈະຫາຍໄປ.', 'ອອກໂດຍບໍ່ບັນທຶກ') && (A.map = null, true); }
+
+  const ACT = {
+    async logout() { await call('logout'); A.tok = null; A.B = null; A.login = null; A.W = A.map = null; lss('laofe_tok', null); go('home'); },
+    loginBack() { A.login = null; render(); },
+    demoOn() { A.demo = true; lss('laofe_mode', 'demo'); render(true); },
+    async demoAs(el) { const c = el.dataset.code, t = 'demo-' + c; demoLoad().ses = { [t]: c }; A.tok = t; lss('laofe_tok', t); A.W = A.map = null; await call('boot'); go('home'); },
+    async demoReset() { if (await ask('ລ້າງຂໍ້ມູນທົດລອງ', 'ທຸກຢ່າງທີ່ລອງໄວ້ຈະຖືກລຶບ ແລະ ເລີ່ມໃໝ່.', 'ລ້າງ')) { lss(DK, null); try { Object.keys(localStorage).filter(k => k.startsWith('laofe_draft_')).forEach(k => localStorage.removeItem(k)); } catch (e) { /* - */ } mem = null; A.tok = null; A.B = null; if (BUILD !== 'preview') { A.demo = false; lss('laofe_mode', null); } go('home'); } },
+    demoFill() { const V = A.f.v, x = [3, 3, 4, 4, 4, 4, 5, 4, 3, 4, 4, 4, 4, 4, 5, 4, 4, 5, 3, 4]; x.forEach((n, i) => { V.ans[i] = n; if (needEv(n)) V.ev[i] = { t: 'ຕົວຢ່າງ: ຂຽນເຫດການຈິງບ່ອນນີ້', d: today() }; }); V.good = V.good || 'ຕົວຢ່າງ'; V.plan = V.plan || 'ຕົວຢ່າງ: ຝຶກອົບຮົມ 1 ຄັ້ງ ໃນປີ 2027'; V.talked = true; keep(); render(); },
+    rate(el) { const i = +el.dataset.i, n = +el.dataset.n; A.f.v.ans[i] = A.f.v.ans[i] === n ? null : n; keep(); live(); },
+    async saveDraft() { const f = A.f, r = await call('evalSave', { code: f.code, data: f.v }); if (r.ok) { lss(dkey(f.code, f.form.id), null); render(); } },
+    async submitForm() {
+      const f = A.f, V = f.v; live(); const m = evMissing(V.ans, V.ev);
+      $$('.qrow[data-i]').forEach(el => { const i = +el.dataset.i, no = !V.ans[i]; el.classList.toggle('miss', no || m.includes(i)); el.classList.toggle('noev', !no && m.includes(i)); });
+      if (f.todo.length) { toast(f.todo.join(' · '), 'err'); const x = $('.qrow.miss') || (V.plan.trim() ? $('#v-talked') : $('#v-plan')); x.scrollIntoView({ block: 'center' }); return; }
+      const s = scoreOf(V.ans); if (!await ask('ສົ່ງຜົນປະເມີນ?', `${esc(nm(f.code))}: <b>${s.score.toFixed(1)} · ${s.grade}</b><br>ສົ່ງແລ້ວ ພະນັກງານຈະເຫັນຜົນ ແລະ ເຊັນຮັບຊາບ. ຈະແກ້ເອງບໍ່ໄດ້ອີກ.`, 'ສົ່ງຜົນ')) return;
+      const r = await call('evalSave', { code: f.code, data: V, submit: true }); if (r.ok) { lss(dkey(f.code, f.form.id), null); go('home'); }
+    },
+    async conflict() { const c = A.f.code, m = await ask('ແຈ້ງ HR', 'HR ຈະໃຫ້ຫົວໜ້າຊັ້ນເໜືອປະເມີນແທນທ່ານ.', 'ແຈ້ງ', 'ເຫດຜົນ (ເຊັ່ນ: ເປັນຍາດພີ່ນ້ອງ)'); if (m && (await call('conflict', { code: c, msg: m })).ok) go('home'); },
+    async step(el) {
+      const to = el.dataset.to, code = el.dataset.code, T = { agree: ['ຮັບຊາບ ແລະ ເຫັນດີກັບຜົນ?', 'ນີ້ແມ່ນການເຊັນຮັບຊາບຂອງທ່ານ.', 'ເຊັນຮັບຊາບ'], dispute: ['ຂໍທົບທວນຜົນ', 'HR ຈະອ່ານເຫດຜົນ ແລະ ຕັດສິນ.', 'ສົ່ງຄຳຂໍ', 'ເຫດຜົນ'], reopen: ['ສົ່ງຄືນໃຫ້ຜູ້ປະເມີນແກ້', 'ລາຍເຊັນ ແລະ ການຮັບຮອງເກົ່າ ຈະຖືກລ້າງ. ພະນັກງານຕ້ອງເຊັນໃໝ່.', 'ສົ່ງຄືນ', 'ເຫດຜົນ'], uphold: ['ຢືນຢັນຜົນເດີມ', 'ພະນັກງານຈະຂໍທົບທວນອີກບໍ່ໄດ້.', 'ຢືນຢັນ', 'ຜົນການທົບທວນ'], forward: ['ສົ່ງຕໍ່ໃຫ້ຜູ້ອຳນວຍການ?', 'ຈະບັນທຶກວ່າ ພະນັກງານບໍ່ໄດ້ເຊັນພາຍໃນ 15 ວັນ.', 'ສົ່ງຕໍ່'], approve: ['ຮັບຮອງຜົນນີ້?', esc(nm(code)), 'ຮັບຮອງ'], close: ['ຮັບເຂົ້າແຟ້ມ?', esc(nm(code)), 'ຮັບເຂົ້າແຟ້ມ'] }[to];
+      const note = ($('#ack-msg') || {}).value || '', m = await ask(...T); if (!m) return;
+      if ((await call('step', { code, to, msg: m === true ? note : [m, note].filter(Boolean).join('\n') })).ok) (to === 'approve' && DIR()) || to === 'reopen' ? go(DIR() ? 'home' : 'hr-progress') : render();
+    },
+    wGroup(el) { const W = A.W, [b, d] = el.dataset.g.split('|'), L = evaluees().filter(s => s.code !== W.by && s.branch === b && s.dept === d && ['none', 'draft'].includes(st(s.code))).map(s => s.code), on = L.every(c => W.emps.includes(c)); W.emps = on ? W.emps.filter(c => !L.includes(c)) : [...new Set(W.emps.concat(L))]; reList(); },
+    async wSave() { const W = A.W, dr = W.emps.filter(c => st(c) === 'draft' && (asg(c).by !== W.by || (W.form !== 'auto' && asg(c).form !== W.form))); if (dr.length && !await ask('ມີຮ່າງທີ່ກຳລັງກອກ', 'ຮ່າງຂອງ ' + dr.map(c => esc(nm(c))).join(', ') + ' ຈະຖືກລຶບ.', 'ປ່ຽນ')) return; const r = await call('assign', { rows: W.emps.map(c => ({ code: c, by: W.by, form: W.form === 'auto' ? suggestForm(P(c)) : W.form })) }); if (r.ok) { A.W = null; render(true); } },
+    mapFill() { let n = 0, k = 0; for (const s of evaluees()) { if (!['none', 'draft'].includes(st(s.code))) continue; const v = Object.assign({}, asg(s.code), A.map[s.code]); if (v.by && v.form) continue; const form = v.form || suggestForm(s), by = v.by || suggestBy(s, form, A.B.staff).by; if (form !== v.form || by !== v.by) { A.map[s.code] = { by, form }; n++; } if (!by) k++; } render(); toast(n ? `ຕື່ມໃຫ້ ${n} ຄົນ. ຍັງຕ້ອງເລືອກຜູ້ປະເມີນເອງ ${k} ຄົນ. ກວດແລ້ວກົດບັນທຶກ.` : 'ບໍ່ມີຊ່ອງທີ່ຕື່ມໄດ້ອີກ'); },
+    mapUndo() { A.map = null; render(); },
+    async mapSave() { const dr = Object.keys(A.map).filter(c => st(c) === 'draft'); if (dr.length && !await ask('ມີຮ່າງທີ່ກຳລັງກອກ', 'ຮ່າງຂອງ ' + dr.map(c => esc(nm(c))).join(', ') + ' ຈະຖືກລຶບ.', 'ປ່ຽນ')) return; const r = await call('assign', { rows: Object.entries(A.map).map(([code, v]) => Object.assign({ code }, v)) }); if (r.ok) { A.map = null; render(); } },
+    async toggle() { const o = !open(), c = counts(); if (o && c.ok < c.all && !await ask('ເປີດຮອບປະເມີນ?', `ຍັງມີ ${c.all - c.ok} ຄົນ ທີ່ບໍ່ທັນກຳນົດຜູ້ປະເມີນ ຫຼື ຟອມ. ເປີດກ່ອນ ແລ້ວກຳນົດຕາມຫຼັງກໍ່ໄດ້.`, 'ເປີດຮອບ')) return; if (!o && !await ask('ປິດຮອບປະເມີນ?', 'ຜູ້ປະເມີນຈະກອກ ແລະ ສົ່ງບໍ່ໄດ້ ຈົນກວ່າເປີດຄືນ.', 'ປິດຮອບ')) return; const d = readRound(); d.open = o; if ((await call('round', { data: d })).ok) render(); },
+    async pinReset(el) { if (await ask('ລ້າງ PIN?', esc(nm(el.dataset.code)) + ' ຈະຕ້ອງຕັ້ງ PIN ໃໝ່ ເວລາເຂົ້າຄັ້ງຕໍ່ໄປ.', 'ລ້າງ PIN') && (await call('pinReset', { code: el.dataset.code })).ok) render(); },
+    print() { if (inArtifact) toast('ໜ້າທົດລອງນີ້ພິມບໍ່ໄດ້. ພິມໄດ້ໃນເວັບຈິງ ຫຼັງຕິດຕັ້ງແລ້ວ.'); else window.print(); },
+    csv() {
+      const q = v => { v = String(v == null ? '' : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+      const R = [['ລະຫັດ', 'ຊື່', 'ຕຳແໜ່ງ', 'ພະແນກ', 'ສາຂາ', 'ຟອມ', 'ຜູ້ປະເມີນ', 'ສະຖານະ', 'ສະເລ່ຍ', 'ຄະແນນ 100', 'ລະດັບ', 'ແຜນ 2027']].concat(flt(evaluees()).map(s => { const e = E(s.code), a = asg(s.code), ok = e && e.status !== 'draft'; return [s.code, s.name, s.pos, s.dept, s.branch, (F(e ? e.form : a.form) || { name: '' }).name, nm(e ? e.by : a.by), ST[e ? e.status : 'none'][0], ok ? e.avg.toFixed(2) : '', ok ? e.score.toFixed(1) : '', ok ? e.grade : '', ok ? e.plan : '']; }));
+      saveFile('KPI_LAOFE_2026.csv', '\ufeff' + R.map(r => r.map(q).join(',')).join('\r\n'));
+    }
+  };
+  const readRound = () => Object.fromEntries(['approvalNo', 'approvalDate', 'from', 'to', 'director', 'org'].map(k => [k, $('#r-' + k).value]));
+  const two = () => { const a = $('#n1').value; if (a !== $('#n2').value) { toast('PIN ສອງຊ່ອງບໍ່ກົງກັນ', 'err'); return null; } return a; };
+  const SUB = {
+    async login() { const L = A.login || {}, d = { code: L.code || $('#code').value }; if (L.need === 'new') { d.newPin = two(); if (!d.newPin) return; if ($('#setup')) d.setup = $('#setup').value; } if (L.need === 'pin') d.pin = $('#p1').value; const r = await call('login', d); if (!r.ok) return; if (r.need) { A.login = r; render(true); const i = $('#app input'); if (i) i.focus(); } else { A.login = null; go('home'); } },
+    async setApi() { const u = $('#api').value.trim(); if (!/^https:\/\/script\.google\.com\/.+\/exec$/.test(u)) return toast('ລິ້ງບໍ່ຖືກຮູບແບບ', 'err'); try { const r = await (await fetch(u + '?ping=1')).json(); if (r.app !== 'laofe-kpi') throw 0; } catch (e) { return toast('ເຊື່ອມຕໍ່ບໍ່ໄດ້ — ກວດລິ້ງ ແລະ ສິດເຂົ້າເຖິງ', 'err'); } A.api = u; lss('laofe_api', u); render(true); },
+    async pin() { const n = two(); if (n && (await call('pin', { old: $('#po').value, newPin: n })).ok) go('home'); },
+    async round() { if ((await call('round', { data: readRound() })).ok) render(); },
+    async staff(f) { const d = { role: $('#s-role').value, active: $('#s-active').checked }; ['code', 'name', 'nick', 'nameEn', 'pos', 'dept', 'branch', 'shift', 'start'].forEach(k => { d[k] = $('#s-' + k).value; }); if ((await call('staff', { orig: f.dataset.orig, data: d })).ok) go('hr-staff'); }
+  };
+  document.addEventListener('click', async ev => {
+    const a = ev.target.closest('a[href^="#"]'), b = ev.target.closest('[data-act]'), t = ev.target.closest('tr[data-go]');
+    if (a) { ev.preventDefault(); if (await leave()) go(a.getAttribute('href').slice(1)); } else if (b) ACT[b.dataset.act](b); else if (t) go(t.dataset.go);
+  });
+  document.addEventListener('submit', ev => { const f = ev.target.closest('[data-submit]'); if (f) { ev.preventDefault(); SUB[f.dataset.submit](f); } });
+  const reList = () => { const a = $('#w-l1').scrollTop, b = $('#w-l2').scrollTop; render(); $('#w-l1').scrollTop = a; $('#w-l2').scrollTop = b; };
+  document.addEventListener('input', ev => {
+    const e = ev.target, d = e.dataset, V = A.f && A.f.v;
+    if (V && d.e != null) { V.ev[d.e].t = e.value; keep(); live(); } else if (V && d.ed != null) { V.ev[d.ed].d = e.value; keep(); live(); } else if (V && d.v) { V[d.v] = e.type === 'checkbox' ? e.checked : e.value; keep(); live(); }
+    else if (e.id === 'w-q1' || e.id === 'w-q2') { A.W[e.id.slice(2)] = e.value; $$((e.id === 'w-q1' ? '#w-l1' : '#w-l2') + ' .check').forEach(l => { l.hidden = !hit(P($('input', l).value), e.value); }); }
+    else if (e.id === 'flt-q') { A.q = e.value; clearTimeout(e._t); e._t = setTimeout(() => { const p = e.selectionStart; render(); const x = $('#flt-q'); if (x) { x.focus(); x.setSelectionRange(p, p); } }, 250); }
+  });
+  document.addEventListener('change', ev => {
+    const e = ev.target, d = e.dataset;
+    if (e.id === 'demo-who') { if (e.value) ACT.demoAs({ dataset: { code: e.value } }); }
+    else if (e.id === 'flt-br') { A.br = e.value; A.dp = ''; render(); } else if (e.id === 'flt-dp') { A.dp = e.value; render(); } else if (e.id === 'flt-only') { A.only = e.checked; render(); }
+    else if (e.name === 'w-by') { A.W.by = e.value; A.W.emps = A.W.emps.filter(c => c !== e.value); reList(); } else if (e.name === 'w-emp') { A.W.emps = e.checked ? A.W.emps.concat(e.value) : A.W.emps.filter(c => c !== e.value); reList(); } else if (e.name === 'w-form') { A.W.form = e.value; reList(); }
+    else if (d.m) { const o = asg(d.code), v = Object.assign({ by: o.by, form: o.form }, A.map[d.code], { [d.m]: e.value }); if (d.m === 'by' && v.by && !v.form) v.form = suggestForm(P(d.code)); if (v.by === o.by && v.form === o.form) delete A.map[d.code]; else A.map[d.code] = v; render(); }
+  });
+  const sync = () => { const h = location.hash.slice(1) || 'home'; if (h !== A.route) { A.route = h; render(true); } };
+  addEventListener('popstate', sync); addEventListener('hashchange', sync);
+  A.route = location.hash.slice(1) || 'home';
+  if (A.tok && (A.demo || A.api || window.google)) call('boot', {}, true).then(() => render(true)); else render(true);
+})();
+</script></body></html>
